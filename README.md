@@ -5,7 +5,7 @@ Alle Wintersport-Weltcups und Weltmeisterschaften der Saison auf einer Seite: St
 **Seite:** https://borriglione.github.io/wintersport-tv/
 **Kalender zum Abonnieren:** `webcal://borriglione.github.io/wintersport-tv/wintersport.ics`
 
-Sportarten: Biathlon, Ski alpin, Skispringen, Nordische Kombination, Langlauf, Snowboard, Ski Freestyle, Rodeln, Bob, Skeleton, Eisschnelllauf – und Shorttrack und Eiskunstlauf, sobald ARD oder ZDF sie zeigen.
+Sportarten: Biathlon, Ski alpin, Skispringen, Nordische Kombination, Langlauf, Snowboard, Ski Freestyle, Rodeln, Bob, Skeleton, Eisschnelllauf, Shorttrack und Eiskunstlauf.
 
 ## So funktioniert es
 
@@ -18,6 +18,7 @@ Ein GitHub-Actions-Lauf ruft alle zwei Stunden die Quellen ab, führt sie zusamm
 | Bob, Skeleton | IBSF-Ergebnisliste (HTML) |
 | Rodeln | FIL-Ergebnisliste (HTML, nur Daten ohne Uhrzeit) |
 | Eisschnelllauf | ISU-Ergebnisdienst (api.isuresults.eu, JSON) |
+| Eiskunstlauf, Shorttrack | Veranstaltungsliste von isu-skating.com (front-api.isu.org, JSON); Eiskunstlauf-Uhrzeiten aus dem Zeitplan auf results.isu.org, sobald die ISU ihn anlegt |
 | TV Das Erste, ONE | ARD-Programm (etwa 8 Tage voraus) |
 | TV ZDF, ZDFinfo, ZDFneo, 3sat | ZDF-Programm (etwa 3 Wochen voraus) |
 | TV SRF | SRF-Programm (etwa 7 Tage voraus) |
@@ -29,7 +30,7 @@ Fällt eine Quelle aus, bleibt ihr letzter Stand aus `data/cache/` stehen, und d
 
 Eurosport ist nicht dabei: eurosport.de lässt keine automatischen Abrufe zu.
 
-`data/manual.json` enthält von Hand gepflegte Ergänzungen: Wettkämpfe ohne maschinenlesbare Quelle und Serien wie die Vierschanzentournee, die die Verbände nicht kennzeichnen.
+`data/manual.json` enthält nur Kennzeichen für Serien wie die Vierschanzentournee, die die Verbände in ihren Daten nicht markieren. Wettkämpfe kommen ausschließlich aus automatisch abrufbaren Quellen.
 
 ## Lokal
 

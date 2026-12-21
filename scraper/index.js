@@ -9,6 +9,7 @@ import { fetchIbu } from './sources/ibu.js';
 import { fetchIbsf } from './sources/ibsf.js';
 import { fetchFil } from './sources/fil.js';
 import { fetchIsu } from './sources/isu.js';
+import { fetchIsuEvents } from './sources/isuEvents.js';
 import { fetchArdBroadcasts } from './tv/ard.js';
 import { fetchZdfBroadcasts } from './tv/zdf.js';
 import { fetchSrfBroadcasts } from './tv/srf.js';
@@ -26,6 +27,7 @@ const sources = [
   { name: 'ibsf', label: 'IBSF (Bob, Skeleton)', kind: 'competitions', run: fetchIbsf },
   { name: 'fil', label: 'FIL (Rodeln)', kind: 'competitions', run: fetchFil },
   { name: 'isu', label: 'ISU (Eisschnelllauf)', kind: 'competitions', run: fetchIsu },
+  { name: 'isu-events', label: 'ISU (Eiskunstlauf, Shorttrack)', kind: 'competitions', run: fetchIsuEvents },
   { name: 'ard', label: 'ARD-Programm (Das Erste, ONE)', kind: 'segments', run: fetchArdBroadcasts },
   { name: 'zdf', label: 'ZDF-Programm (ZDF, ZDFinfo, ZDFneo, 3sat)', kind: 'segments', run: fetchZdfBroadcasts },
   { name: 'srf', label: 'SRF-Programm', kind: 'segments', run: fetchSrfBroadcasts },

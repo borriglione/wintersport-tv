@@ -93,7 +93,7 @@ const texts = {
     sourceFailed: time => `currently unreachable, data from ${time}`,
     unknown: 'unknown',
     gender: { Frauen: 'Women', Männer: 'Men', Mixed: 'Mixed' },
-    series: { WM: 'World Championships', EM: 'European Championships' },
+    series: { WM: 'World Championships', EM: 'European Championships', 'Vier Kontinente': 'Four Continents' },
     tags: { Vierschanzentournee: 'Four Hills Tournament' },
     switchTo: 'Deutsch',
   },
@@ -181,11 +181,15 @@ const broadcastEnd = broadcast => (broadcast.end ? new Date(broadcast.end) : new
 
 const isOnAir = (broadcast, now) => new Date(broadcast.start) <= now && now < broadcastEnd(broadcast);
 
-function broadcastChip(broadcast, now) {
+const formatShortDay = iso => new Intl.DateTimeFormat(t().locale, { timeZone, weekday: 'short', day: 'numeric', month: 'numeric' }).format(new Date(iso));
+
+const isMultiDay = competition => Boolean(competition.allDay && competition.endDate && competition.endDate !== competition.start.slice(0, 10));
+
+function broadcastChip(broadcast, now, withDay) {
   const item = element('li');
   const live = isOnAir(broadcast, now);
   const label = broadcast.streamOnly ? `${broadcast.channel} (${t().stream})` : broadcast.channel;
-  const timeText = `${broadcast.approx ? t().approx : ''}${formatTime(broadcast.start)}`;
+  const timeText = `${withDay ? `${formatShortDay(broadcast.start)} ` : ''}${broadcast.approx ? t().approx : ''}${formatTime(broadcast.start)}`;
   const titleParts = [broadcast.program, broadcast.geoBlocked ? t().swissOnly : null, broadcast.streamExact ? t().streamExact : t().streamOverview].filter(Boolean);
   const target = broadcast.streamUrl
     ? element('a', { href: broadcast.streamUrl, rel: 'noopener', target: '_blank', class: ['stream', live ? 'on-air' : ''].join(' ').trim(), title: titleParts.join(' · ') })
@@ -208,7 +212,7 @@ function rowFor(competition, broadcasts, now) {
   const time = row.querySelector('.time');
   if (competition.allDay) {
     time.textContent = '–';
-    time.append(element('small', {}, competition.endDate && competition.endDate !== competition.start.slice(0, 10) ? t().multiDay : t().timeOpen));
+    time.append(element('small', {}, isMultiDay(competition) ? t().multiDay : t().timeOpen));
   } else {
     time.textContent = formatTime(competition.start);
     if (competition.timeFromTv) time.append(element('small', {}, t().fromTv));
@@ -227,7 +231,7 @@ function rowFor(competition, broadcasts, now) {
     where.append(document.createTextNode(' · '), element('a', { href: competition.url, rel: 'noopener', target: '_blank' }, t().results));
   }
   const list = row.querySelector('.broadcasts');
-  for (const broadcast of broadcasts) list.append(broadcastChip(broadcast, now));
+  for (const broadcast of broadcasts) list.append(broadcastChip(broadcast, now, isMultiDay(competition)));
   if (!broadcasts.length && !competition.cancelled) list.replaceWith(element('div', { class: 'no-tv' }, t().noTv));
   return row;
 }
