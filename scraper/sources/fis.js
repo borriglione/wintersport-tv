@@ -69,11 +69,17 @@ function parseSummary(summary = '') {
   return { venue: match[1].trim(), country: match[2], title: match[3].trim() };
 }
 
+const earliestPlausibleLocalHour = 6;
+
+const startsAtNight = localTimes => localTimes.length > 0 && Number(localTimes[0].time.split(':')[0]) < earliestPlausibleLocalHour;
+
 function toCompetition(event, sector, category) {
   const description = parseDescription(event.DESCRIPTION);
   const summary = parseSummary(event.SUMMARY?.replace(/\\,/g, ','));
-  const start = parseIcsDate(event.DTSTART);
-  if (!start) return null;
+  const parsedStart = parseIcsDate(event.DTSTART);
+  if (!parsedStart) return null;
+  const start = parsedStart.timeKnown && startsAtNight(description.localTimes) ? { date: parsedStart.iso.slice(0, 10), timeKnown: false } : parsedStart;
+  if (!start.timeKnown) description.localTimes = [];
   const isTraining = /training/i.test(description.event ?? '');
   const isQualification = /qualification/i.test(description.event ?? '');
   return {
@@ -114,4 +120,4 @@ async function fetchFis(season) {
   return competitions;
 }
 
-export { fetchFis, parseIcsEvents, parseDescription, parseSummary };
+export { fetchFis, parseIcsEvents, parseDescription, parseSummary, toCompetition };
