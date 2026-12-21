@@ -28,7 +28,7 @@ const berlinTime = iso => new Intl.DateTimeFormat('de-DE', { timeZone: 'Europe/B
 function describe(competition) {
   const lines = [];
   for (const broadcast of competition.broadcasts ?? []) {
-    lines.push(`${broadcast.approx ? 'ca. ' : ''}${berlinTime(broadcast.start)} ${broadcast.channel}${broadcast.streamUrl ? ` – ${broadcast.streamUrl}` : ''}`);
+    lines.push(`${broadcast.approx ? 'ca. ' : ''}${berlinTime(broadcast.start)} ${broadcast.channel}${broadcast.geoBlocked ? ' (nur Schweiz)' : ''}${broadcast.streamUrl ? ` – ${broadcast.streamUrl}` : ''}`);
   }
   if (competition.note) lines.push(competition.note);
   if (competition.url) lines.push(competition.url);

@@ -4,29 +4,35 @@
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>Wintersport im TV – Weltcups, Sender und Livestreams</title>
-    <meta name="description" content="Alle Wintersport-Weltcups der Saison mit Startzeiten, TV-Sendern und offiziellen Livestreams von ARD, ZDF und SRF – ohne Werbung." />
-    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>⛷️</text></svg>" />
+    <meta name="description" content="Alle Wintersport-Weltcups der Saison mit Startzeiten, TV-Sendern und offiziellen Livestreams von ARD und ZDF – ohne Werbung. Winter sports World Cups with TV channels and official live streams." />
+    <link rel="icon" href="icons/ski-alpin.svg" type="image/svg+xml" />
     <link rel="stylesheet" href="style.css" />
   </head>
   <body>
     <header class="top">
       <div class="wrap">
-        <h1>Wintersport im TV</h1>
-        <p class="lead">Weltcups und Weltmeisterschaften mit Startzeit, Sender und offiziellem Livestream.</p>
-        <p class="meta"><span id="updated">Lädt …</span> · <a id="calendar-link" href="wintersport.ics">Kalender abonnieren</a></p>
+        <div class="top-row">
+          <h1 data-i18n="title">Wintersport im TV</h1>
+          <button type="button" class="language" id="language" lang="en">English</button>
+        </div>
+        <p class="lead" data-i18n="lead">Weltcups und Weltmeisterschaften mit Startzeit, Sender und offiziellem Livestream.</p>
+        <p class="meta"><span id="updated"></span> · <a id="calendar-link" href="wintersport.ics" data-i18n="subscribe">Kalender abonnieren</a></p>
       </div>
     </header>
 
-    <nav class="controls wrap" aria-label="Filter">
-      <div class="views" role="tablist" aria-label="Zeitraum">
-        <button type="button" role="tab" data-view="today">Heute</button>
-        <button type="button" role="tab" data-view="tomorrow">Morgen</button>
-        <button type="button" role="tab" data-view="weekend">Wochenende</button>
-        <button type="button" role="tab" data-view="week">7 Tage</button>
-        <button type="button" role="tab" data-view="season">Saison</button>
+    <nav class="controls wrap" id="controls">
+      <div class="views" role="tablist">
+        <button type="button" role="tab" data-view="today" data-i18n="today">Heute</button>
+        <button type="button" role="tab" data-view="tomorrow" data-i18n="tomorrow">Morgen</button>
+        <button type="button" role="tab" data-view="weekend" data-i18n="weekend">Wochenende</button>
+        <button type="button" role="tab" data-view="week" data-i18n="week">7 Tage</button>
+        <button type="button" role="tab" data-view="season" data-i18n="season">Saison</button>
       </div>
-      <div class="sports" id="sports" aria-label="Sportarten"></div>
-      <label class="toggle"><input type="checkbox" id="tv-only" /> nur mit TV oder Stream</label>
+      <div class="sports" id="sports"></div>
+      <div class="toggles">
+        <label class="toggle"><input type="checkbox" id="tv-only" /> <span data-i18n="tvOnly">nur mit TV oder Stream</span></label>
+        <label class="toggle"><input type="checkbox" id="show-swiss" /> <span data-i18n="showSwiss">Schweizer Sender (SRF) anzeigen</span></label>
+      </div>
     </nav>
 
     <main class="wrap">
@@ -35,18 +41,14 @@
     </main>
 
     <footer class="wrap footer">
-      <p>
-        <strong>Eurosport:</strong> Fast alle Weltcups laufen zusätzlich bei Eurosport 1/2 und im Stream bei HBO Max bzw. discovery+. Eurosport stellt sein Programm nicht zum Abruf bereit, daher fehlen dort die Sendezeiten:
-        <a href="https://www.eurosport.de/tv-programm.shtml" rel="noopener">Eurosport-Programm</a>.
-      </p>
-      <p>
-        Zeiten in deutscher Zeit. „ca.“ heißt: Zeit laut Sendeablauf, Änderungen möglich. SRF-Streams sind meist nur in der Schweiz abrufbar. Alle Angaben ohne Gewähr.
-      </p>
+      <p data-i18n-html="eurosport"></p>
+      <p data-i18n="timesNote"></p>
       <details>
-        <summary>Datenquellen</summary>
+        <summary data-i18n="sources">Datenquellen</summary>
         <ul id="sources"></ul>
       </details>
-      <p class="small">Kein Tracking, keine Werbung, keine Cookies. <a href="https://github.com/borriglione/wintersport-tv" rel="noopener">Quellcode auf GitHub</a></p>
+      <p class="small" data-i18n-html="iconsCredit"></p>
+      <p class="small"><span data-i18n="noTracking"></span> <a href="https://github.com/borriglione/wintersport-tv" rel="noopener" data-i18n="sourceCode">Quellcode auf GitHub</a></p>
     </footer>
 
     <template id="row-template">

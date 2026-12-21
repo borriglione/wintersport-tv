@@ -68,6 +68,7 @@ function compact(competition) {
   if (minor) result.minor = true;
   if (endDate) result.endDate = endDate;
   if (localTimes?.length > 1) result.localTimes = localTimes;
+  if (!result.disciplineEn || result.disciplineEn === result.discipline) delete result.disciplineEn;
   for (const key of ['note', 'url', 'country', 'series', 'gender']) if (!result[key]) delete result[key];
   if (!result.tags.length) delete result.tags;
   if (!result.cancelled) delete result.cancelled;

@@ -12,11 +12,26 @@ const disciplineNames = {
   SR: 'Single-Mixed-Staffel',
 };
 
+const disciplineNamesEn = {
+  SP: 'Sprint',
+  PU: 'Pursuit',
+  MS: 'Mass Start',
+  IN: 'Individual',
+  SI: 'Short Individual',
+  RL: 'Relay',
+  SR: 'Single Mixed Relay',
+};
+
 const genderNames = { SW: 'Frauen', SM: 'Männer', MX: 'Mixed' };
 
 function disciplineOf(race) {
   if (race.catId === 'MX' && race.DisciplineId === 'RL') return 'Mixed-Staffel';
   return disciplineNames[race.DisciplineId] ?? race.Description;
+}
+
+function disciplineEnOf(race) {
+  if (race.catId === 'MX' && race.DisciplineId === 'RL') return 'Mixed Relay';
+  return disciplineNamesEn[race.DisciplineId] ?? race.Description;
 }
 
 function seriesOf(event) {
@@ -38,6 +53,7 @@ async function fetchIbu(season) {
         sport: 'biathlon',
         series: seriesOf(event),
         discipline: disciplineOf(race),
+        disciplineEn: disciplineEnOf(race),
         gender: genderNames[race.catId] ?? '',
         venue: event.ShortDescription ?? event.Organizer ?? '',
         country: event.Nat ?? '',

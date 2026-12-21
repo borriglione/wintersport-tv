@@ -22,14 +22,16 @@ const decodeEntities = text =>
 function translateIbsfDiscipline(description) {
   const text = decodeEntities(description).trim();
   const gender = /women|ladies/i.test(text) ? 'Frauen' : /mixed/i.test(text) ? 'Mixed' : 'Männer';
-  let discipline = text;
-  if (/monobob/i.test(text)) discipline = 'Monobob';
-  else if (/2-?man|2-?woman|two/i.test(text)) discipline = 'Zweierbob';
-  else if (/4-?man|4-?woman|four/i.test(text)) discipline = 'Viererbob';
-  else if (/skeleton/i.test(text) && /team/i.test(text)) discipline = 'Skeleton Team';
-  else if (/skeleton/i.test(text)) discipline = 'Skeleton';
-  else if (/bobsleigh/i.test(text) && /team/i.test(text)) discipline = 'Team-Wettbewerb';
-  return { discipline, gender };
+  const names = [
+    [/monobob/i, 'Monobob', 'Monobob'],
+    [/2-?man|2-?woman|two/i, 'Zweierbob', 'Two-person bob'],
+    [/4-?man|4-?woman|four/i, 'Viererbob', 'Four-person bob'],
+    [/skeleton.*team|team.*skeleton/i, 'Skeleton Team', 'Skeleton team'],
+    [/skeleton/i, 'Skeleton', 'Skeleton'],
+    [/team/i, 'Team-Wettbewerb', 'Team event'],
+  ];
+  const match = names.find(([pattern]) => pattern.test(text));
+  return { discipline: match?.[1] ?? text, disciplineEn: match?.[2] ?? text, gender };
 }
 
 function parseRows(html, series) {
@@ -45,13 +47,14 @@ function parseRows(html, series) {
     const country = row.match(/Flags\/42x28\/([A-Z]{3})\.png/)?.[1] ?? '';
     const venueBlock = row.match(/Flags\/42x28\/[A-Z]{3}\.png[\s\S]*?<div class="text-small text-nowrap">\s*([^<]+?)\s*</);
     if (!utc || isTraining) continue;
-    const { discipline, gender } = translateIbsfDiscipline(description);
+    const { discipline, disciplineEn, gender } = translateIbsfDiscipline(description);
     rows.push({
       id: `ibsf-${match[1]}`,
       source: 'ibsf',
       sport: sportCode === 'SN' ? 'skeleton' : 'bob',
       series,
       discipline,
+      disciplineEn,
       gender,
       venue: decodeEntities(venueBlock?.[1] ?? ''),
       country,

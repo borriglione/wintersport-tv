@@ -82,6 +82,7 @@ function toCompetition(event, sector, category) {
     sport: sector.sport,
     series: category.series,
     discipline: translateDiscipline(description.event ?? summary.title),
+    disciplineEn: (description.event ?? summary.title).replace(/\s+/g, ' ').trim(),
     gender: translateGender(description.gender),
     venue: summary.venue,
     country: summary.country,

@@ -31,6 +31,7 @@ function parseEvents(html) {
       sport: 'rodeln',
       series,
       discipline: [/relay|team/i.test(title) ? 'Teamstaffel' : 'Weltcup-Wochenende', isNatural ? 'Naturbahn' : ''].filter(Boolean).join(', '),
+      disciplineEn: [/relay|team/i.test(title) ? 'Team relay' : 'World Cup weekend', isNatural ? 'natural track' : ''].filter(Boolean).join(', '),
       gender: '',
       venue: venueMatch?.[1] ?? place,
       country: venueMatch?.[2] ?? '',

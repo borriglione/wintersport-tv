@@ -41,6 +41,16 @@ npm run serve    # http://localhost:8080/
 npm test
 ```
 
+## Sprache und Einstellungen
+
+Die Seite gibt es auf Deutsch und Englisch. Ohne eigene Wahl entscheidet die Browsersprache: Deutsch bei `de`, sonst Englisch. Die Wahl über den Sprachknopf, die Sportarten-Filter und die Schalter werden im `localStorage` des Browsers gespeichert.
+
+SRF-Sendungen sind standardmäßig ausgeblendet, weil sie in Deutschland meist nicht zu sehen sind: Die Streams sind auf die Schweiz beschränkt, der Satellitenempfang ist verschlüsselt.
+
+## Piktogramme
+
+Die Sportarten-Piktogramme unter `public/icons/` stammen von Parutakupiu (Entwurf) und Thadius856 (SVG) und sind gemeinfrei (Public Domain), siehe [Wikimedia Commons](https://commons.wikimedia.org/wiki/Category:Olympic_sport_pictograms), z. B. [Biathlon pictogram.svg](https://commons.wikimedia.org/wiki/File:Biathlon_pictogram.svg).
+
 ## Hinweise
 
 Die Programmdaten stammen aus den Schnittstellen, die die Webseiten der Sender selbst verwenden. Es gibt dafür keine offizielle Lizenz. Die Seite verlinkt nur auf die offiziellen Angebote der Sender und zeigt keine fremden Streams. Alle Angaben ohne Gewähr.
