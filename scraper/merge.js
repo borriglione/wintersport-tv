@@ -57,7 +57,8 @@ function runStarts(competition) {
 const multiRunSports = new Set(['bob', 'skeleton', 'rodeln']);
 
 function scoreCandidate(competition, item) {
-  if (competition.sport !== item.sport || competition.cancelled) return null;
+  const itemSports = item.sports ?? [item.sport];
+  if (!itemSports.includes(competition.sport) || competition.cancelled) return null;
   const sameDay = competition.timeKnown
     ? berlinDate(competition.start) === berlinDate(item.start)
     : berlinDate(item.start) >= competition.start.slice(0, 10) && berlinDate(item.start) <= (competition.endDate ?? competition.start.slice(0, 10));
@@ -68,7 +69,7 @@ function scoreCandidate(competition, item) {
   const isQualification = /quali/i.test(text);
   if (isQualification !== /qualifikation/i.test(competition.discipline)) return null;
   const hasVenue = venueMatches(competition.venue, `${item.venue ?? ''} ${item.title}`) || (item.venue && venueMatches(item.venue, competition.venue));
-  if (item.venue && !hasVenue) return null;
+  if ((item.venue || itemSports.length > 1) && !hasVenue) return null;
   const starts = runStarts(competition);
   if (starts.length && multiRunSports.has(competition.sport)) {
     const sinceStart = (new Date(item.start) - new Date(competition.start)) / 60000;

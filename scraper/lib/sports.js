@@ -30,12 +30,21 @@ const sportKeywords = [
   ['ski-alpin', /ski alpin|alpine?r? ski|ski-weltcup|skiweltcup|abfahrt|slalom|super-g|super g|riesenslalom|alpine kombination|parallel-?rennen/i],
 ];
 
+const sharedFreestyleDisciplines = /big ?air|slopestyle|halfpipe/i;
+
 function detectSport(text) {
   if (!text) return null;
   const match = sportKeywords.find(([, pattern]) => pattern.test(text));
   return match ? match[0] : null;
 }
 
+function detectSports(text) {
+  const sport = detectSport(text);
+  if (sport) return [sport];
+  if (sharedFreestyleDisciplines.test(text ?? '')) return ['snowboard', 'ski-freestyle'];
+  return [];
+}
+
 const sportLabel = id => sports.find(sport => sport.id === id)?.label ?? id;
 
-export { sports, detectSport, sportLabel };
+export { sports, detectSport, detectSports, sportLabel };

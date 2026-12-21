@@ -94,3 +94,30 @@ test('turns an unmatched broadcast into its own entry', () => {
   assert.equal(merged[0].source, 'tv');
   assert.equal(merged[0].sport, 'eiskunstlauf');
 });
+
+const bigAir = overrides => ({
+  id: 'fis-SB1',
+  source: 'fis',
+  sport: 'snowboard',
+  series: 'Weltcup',
+  discipline: 'Big Air',
+  gender: 'Männer',
+  venue: 'Kreischberg',
+  start: '2027-01-08T00:00:00Z',
+  timeKnown: false,
+  cancelled: false,
+  tags: [],
+  ...overrides,
+});
+
+const bigAirStream = { id: 's2', provider: 'ARD', channel: 'ARD', title: 'Big Air in Kreischberg', sport: 'snowboard', sports: ['snowboard', 'ski-freestyle'], umbrella: false, start: '2027-01-08T16:45:00.000Z', url: 'https://www.ardmediathek.de/video/big-air' };
+
+test('links a Big Air stream to the Big Air competition at the venue in its title, whichever sport it is', () => {
+  const merged = mergeProgram({
+    competitions: [bigAir({ id: 'fis-FS1', sport: 'ski-freestyle' }), bigAir({ id: 'fis-SB2', venue: 'Klagenfurt' })],
+    segments: [],
+    streams: [bigAirStream],
+  });
+  assert.equal(merged.find(entry => entry.id === 'fis-FS1').broadcasts.length, 1);
+  assert.equal(merged.find(entry => entry.id === 'fis-SB2').broadcasts.length, 0);
+});

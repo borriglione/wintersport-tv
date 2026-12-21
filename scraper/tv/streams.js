@@ -1,5 +1,5 @@
 import { fetchJson, fetchText } from '../lib/http.js';
-import { detectSport } from '../lib/sports.js';
+import { detectSports } from '../lib/sports.js';
 import { wintersportLivePage } from './zdf.js';
 
 const ardWintersportPage = 'https://api.ardmediathek.de/page-gateway/pages/ard/editorial/sport-wintersport?embedded=true';
@@ -9,6 +9,11 @@ const ardWidgetPage = (widgetId, pageNumber) =>
 
 const ardVideoUrl = teaser => `https://www.ardmediathek.de/video/${teaser.id}`;
 
+function sportsOf(title) {
+  const sports = detectSports(title);
+  return { sport: sports[0] ?? null, sports };
+}
+
 function ardStreamFromTeaser(teaser) {
   const title = teaser.longTitle ?? teaser.mediumTitle ?? teaser.shortTitle ?? '';
   return {
@@ -16,7 +21,7 @@ function ardStreamFromTeaser(teaser) {
     provider: 'ARD',
     channel: teaser.publicationService?.name ?? 'ARD',
     title,
-    sport: detectSport(title),
+    ...sportsOf(title),
     umbrella: /^wintersport\b/i.test(title),
     start: new Date(teaser.broadcastedOn).toISOString(),
     url: ardVideoUrl(teaser),
@@ -59,7 +64,7 @@ async function fetchZdfStreams() {
       provider: 'ZDF',
       channel: 'ZDF',
       title,
-      sport: detectSport(title),
+      ...sportsOf(title),
       umbrella: /^wintersport\b/i.test(title),
       start: new Date(editorialDate).toISOString(),
       url,

@@ -1,4 +1,4 @@
-import { detectSport } from '../lib/sports.js';
+import { detectSports } from '../lib/sports.js';
 import { berlinDate, zonedToUtcIso } from '../lib/time.js';
 
 const personLine = /^(reporter|reporterin|kommentator|kommentatorin|moderation|moderator|moderatorin|experte|expertin|co-kommentator|co-kommentatorin|live-reporter|mit\b)/i;
@@ -31,12 +31,13 @@ function parseOnlineNotices(line, blockStart) {
   const match = line.match(onlineNotice);
   if (!match) return [];
   const [, header, site, description] = match;
-  const sport = detectSport(`${header} ${description}`);
-  if (!sport) return [];
+  const sports = detectSports(`${header} ${description}`);
+  if (!sports.length) return [];
   const venue = description.match(/\saus\s+([^/,]+?)(?:\/|,|\s+mit\s|$)/i)?.[1]?.trim() ?? '';
   const title = description.replace(/\s+aus\s+.*$/i, '').replace(/\s+mit\s+.*$/i, '').replace(/\s+ab\s+\d.*$/i, '').trim();
   return [...description.matchAll(noticeTime)].map(([, run, hours, minutes]) => ({
-    sport,
+    sport: sports[0],
+    sports,
     start: berlinTimeOnDay(blockStart, hours, minutes),
     approx: false,
     header,
@@ -60,10 +61,10 @@ function parseSegmentLines(lines, blockStart) {
     if (timeMatch[4]) rest.unshift(timeMatch[4]);
   }
   const text = rest.join('\n');
-  const sport = detectSport(text);
-  if (!sport) return null;
+  const sports = detectSports(text);
+  if (!sports.length) return null;
   const isSummary = /zusammenfassung|highlights|rückblick/i.test(text) && !/übertragung aus/i.test(text);
-  return { sport, start, approx: Boolean(start), ...describeLines(rest), summary: isSummary };
+  return { sport: sports[0], sports, start, approx: Boolean(start), ...describeLines(rest), summary: isSummary };
 }
 
 function splitBlocks(text) {
@@ -88,9 +89,9 @@ function parseSportBlock({ text, title, subtitle, blockStart, blockEnd }) {
   const segments = onAir
     .filter(segment => (segment.start ? segment.start >= blockStart && segment.start < blockEnd : !isContinuation))
     .map(segment => ({ ...segment, start: segment.start ?? blockStart }));
-  const sportFromTitle = detectSport(`${title} ${subtitle ?? ''}`);
-  if (!segments.length && !onAir.length && sportFromTitle) {
-    segments.push({ sport: sportFromTitle, start: blockStart, approx: false, header: '', title: subtitle || title, venue: '', summary: /zusammenfassung|highlights/i.test(`${title} ${subtitle}`) });
+  const sportsFromTitle = detectSports(`${title} ${subtitle ?? ''}`);
+  if (!segments.length && !onAir.length && sportsFromTitle.length) {
+    segments.push({ sport: sportsFromTitle[0], sports: sportsFromTitle, start: blockStart, approx: false, header: '', title: subtitle || title, venue: '', summary: /zusammenfassung|highlights/i.test(`${title} ${subtitle}`) });
   }
   return { segments, notices: isContinuation ? [] : notices };
 }

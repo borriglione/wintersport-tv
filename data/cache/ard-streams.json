@@ -1,5 +1,5 @@
 {
- "fetchedAt": "2026-12-21T10:50:26.919Z",
+ "fetchedAt": "2026-12-21T11:36:42.213Z",
  "items": [
   {
    "id": "ard-stream-Y3JpZDovL3Nwb3J0c2NoYXUuZGUvZTdhZjc3ODctYjhmYy00MTFhLWI2OTEtMTRlZmRjZjVlODIy",
@@ -7,6 +7,9 @@
    "channel": "Das Erste",
    "title": "Die Vierschanzentournee aus Garmisch-Partenkirchen",
    "sport": "skispringen",
+   "sports": [
+    "skispringen"
+   ],
    "umbrella": false,
    "start": "2026-12-31T12:30:00.000Z",
    "url": "https://www.ardmediathek.de/video/Y3JpZDovL3Nwb3J0c2NoYXUuZGUvZTdhZjc3ODctYjhmYy00MTFhLWI2OTEtMTRlZmRjZjVlODIy"
@@ -17,6 +20,7 @@
    "channel": "Das Erste",
    "title": "Wintersport im Ersten",
    "sport": null,
+   "sports": [],
    "umbrella": true,
    "start": "2027-01-01T13:00:00.000Z",
    "url": "https://www.ardmediathek.de/video/Y3JpZDovL3Nwb3J0c2NoYXUuZGUvYzg4NDEyYTItNjdmNi00M2JjLWIyZGItODYzOWJiNTQwZDBh"
@@ -27,6 +31,9 @@
    "channel": "Das Erste",
    "title": "Springen der Frauen und Qualifikation der Männer in Innsbruck",
    "sport": "skispringen",
+   "sports": [
+    "skispringen"
+   ],
    "umbrella": false,
    "start": "2027-01-02T16:00:00.000Z",
    "url": "https://www.ardmediathek.de/video/Y3JpZDovL3Nwb3J0c2NoYXUuZGUvY2YwNmM5MmMtYmQyMC00ZGUwLTgxMjctY2VjOWQwYzM0YjZk"
@@ -37,6 +44,9 @@
    "channel": "Das Erste",
    "title": "Springen der Männer in Innsbruck",
    "sport": "skispringen",
+   "sports": [
+    "skispringen"
+   ],
    "umbrella": false,
    "start": "2027-01-03T15:00:00.000Z",
    "url": "https://www.ardmediathek.de/video/Y3JpZDovL3Nwb3J0c2NoYXUuZGUvMWNhNDY3MjktMTQ5Ny00M2Y0LThmZjItYTA2ZWQ1YzlmZWE1"
@@ -46,7 +56,11 @@
    "provider": "ARD",
    "channel": "Das Erste",
    "title": "Big Air in Kreischberg",
-   "sport": null,
+   "sport": "snowboard",
+   "sports": [
+    "snowboard",
+    "ski-freestyle"
+   ],
    "umbrella": false,
    "start": "2027-01-08T16:45:00.000Z",
    "url": "https://www.ardmediathek.de/video/Y3JpZDovL3Nwb3J0c2NoYXUuZGUvZDRmMDM5NjMtOGI3NS00NTMyLWI3Y2MtOGNmMWVmZmFmM2Y5"
@@ -57,6 +71,9 @@
    "channel": "Das Erste",
    "title": "Rodeln der Frauen",
    "sport": "rodeln",
+   "sports": [
+    "rodeln"
+   ],
    "umbrella": false,
    "start": "2027-01-09T10:22:00.000Z",
    "url": "https://www.ardmediathek.de/video/Y3JpZDovL3Nwb3J0c2NoYXUuZGUvMWQ2ZDE4OWUtYmJiNi00YmI0LThlMjEtYTAyMDBmZTQzMTg5"
@@ -67,6 +84,9 @@
    "channel": "Das Erste",
    "title": "Skispringen der Frauen",
    "sport": "skispringen",
+   "sports": [
+    "skispringen"
+   ],
    "umbrella": false,
    "start": "2027-01-09T13:30:00.000Z",
    "url": "https://www.ardmediathek.de/video/Y3JpZDovL3Nwb3J0c2NoYXUuZGUvYzM5OGY0NTItYjFlNi00NjIxLTgxMWEtMGJlZmRlZGUwMGZk"
@@ -77,6 +97,7 @@
    "channel": "Das Erste",
    "title": "Wintersport im Ersten",
    "sport": null,
+   "sports": [],
    "umbrella": true,
    "start": "2027-01-09T08:30:00.000Z",
    "url": "https://www.ardmediathek.de/video/Y3JpZDovL3Nwb3J0c2NoYXUuZGUvM2IxZjY2MWItZjhiNS00ODU1LWE3YmEtM2FkYzlkZTc4OTdh"
@@ -86,7 +107,11 @@
    "provider": "ARD",
    "channel": "Das Erste",
    "title": "Big Air in Kreischberg",
-   "sport": null,
+   "sport": "snowboard",
+   "sports": [
+    "snowboard",
+    "ski-freestyle"
+   ],
    "umbrella": false,
    "start": "2027-01-09T16:45:00.000Z",
    "url": "https://www.ardmediathek.de/video/Y3JpZDovL3Nwb3J0c2NoYXUuZGUvMGM0OGEyYWItZjEzZC00NDRhLWFhM2EtOGU1NzgxMjJkNDUz"
@@ -97,6 +122,9 @@
    "channel": "Das Erste",
    "title": "Langlauf der Männer",
    "sport": "langlauf",
+   "sports": [
+    "langlauf"
+   ],
    "umbrella": false,
    "start": "2027-01-10T11:35:00.000Z",
    "url": "https://www.ardmediathek.de/video/Y3JpZDovL3Nwb3J0c2NoYXUuZGUvYTAwNzVlNGYtNDc0ZC00MWMxLTk4MDItMzVkOWU4NWM3MjBi"
@@ -107,6 +135,9 @@
    "channel": "Das Erste",
    "title": "Nordische Kombination der Frauen und Männer",
    "sport": "nordische-kombination",
+   "sports": [
+    "nordische-kombination"
+   ],
    "umbrella": false,
    "start": "2027-01-10T09:45:00.000Z",
    "url": "https://www.ardmediathek.de/video/Y3JpZDovL3Nwb3J0c2NoYXUuZGUvNDIxMWIyNjItMDI2Yi00YmFkLTgzMTMtMjUyMTg5MjI4YTVm"
@@ -117,6 +148,9 @@
    "channel": "Das Erste",
    "title": "Skispringen der Frauen",
    "sport": "skispringen",
+   "sports": [
+    "skispringen"
+   ],
    "umbrella": false,
    "start": "2027-01-10T13:30:00.000Z",
    "url": "https://www.ardmediathek.de/video/Y3JpZDovL3Nwb3J0c2NoYXUuZGUvNzYyYjk0MTEtODdiOS00YzI2LTlkNjUtODczNjhhMTdkNTEw"
@@ -127,6 +161,7 @@
    "channel": "Das Erste",
    "title": "Wintersport im Ersten",
    "sport": null,
+   "sports": [],
    "umbrella": true,
    "start": "2027-01-10T08:30:00.000Z",
    "url": "https://www.ardmediathek.de/video/Y3JpZDovL3Nwb3J0c2NoYXUuZGUvNjA2YWZlM2MtYmRlZi00YzdiLWI5MDItODJjODY5YzM5N2Qy"
@@ -137,6 +172,9 @@
    "channel": "Das Erste",
    "title": "Skispringen der Frauen",
    "sport": "skispringen",
+   "sports": [
+    "skispringen"
+   ],
    "umbrella": false,
    "start": "2027-01-19T07:15:00.000Z",
    "url": "https://www.ardmediathek.de/video/Y3JpZDovL3Nwb3J0c2NoYXUuZGUvNzdkYWZjOGItMWM4Yy00ZTY4LTgxMjctZGZkMDZlMzk5MWEw"
@@ -147,6 +185,9 @@
    "channel": "Das Erste",
    "title": "Skispringen der Frauen",
    "sport": "skispringen",
+   "sports": [
+    "skispringen"
+   ],
    "umbrella": false,
    "start": "2027-01-20T07:15:00.000Z",
    "url": "https://www.ardmediathek.de/video/Y3JpZDovL3Nwb3J0c2NoYXUuZGUvNGI4OTk5YTctMWE5ZS00ZDIwLTllMjUtNjA5NjRmMzkyZmEx"
@@ -157,6 +198,9 @@
    "channel": "Das Erste",
    "title": "Skeleton der Frauen",
    "sport": "skeleton",
+   "sports": [
+    "skeleton"
+   ],
    "umbrella": false,
    "start": "2027-01-22T12:00:00.000Z",
    "url": "https://www.ardmediathek.de/video/Y3JpZDovL3Nwb3J0c2NoYXUuZGUvNjRhOTUyMjgtMzllNS00ZmExLWFlMTMtNjgyMjIxZDE2N2Yy"
@@ -167,6 +211,9 @@
    "channel": "Das Erste",
    "title": "Nordische Kombination - Springen der Frauen",
    "sport": "nordische-kombination",
+   "sports": [
+    "nordische-kombination"
+   ],
    "umbrella": false,
    "start": "2027-01-23T10:30:00.000Z",
    "url": "https://www.ardmediathek.de/video/Y3JpZDovL3Nwb3J0c2NoYXUuZGUvMjk0NmNjYWMtMGU0OS00ZTM4LWJhYjItYmVkMmQ4MmQxYzE0"
@@ -177,6 +224,9 @@
    "channel": "Das Erste",
    "title": "Zweierbob der Männer",
    "sport": "bob",
+   "sports": [
+    "bob"
+   ],
    "umbrella": false,
    "start": "2027-01-23T11:30:00.000Z",
    "url": "https://www.ardmediathek.de/video/Y3JpZDovL3Nwb3J0c2NoYXUuZGUvMzMyNGE3OGMtMDJjMi00NTMzLTlhYWMtMTU3OGU1ZjcxZmM4"
@@ -187,6 +237,9 @@
    "channel": "Das Erste",
    "title": "Rodeln der Frauen und Männer",
    "sport": "rodeln",
+   "sports": [
+    "rodeln"
+   ],
    "umbrella": false,
    "start": "2027-01-23T09:49:00.000Z",
    "url": "https://www.ardmediathek.de/video/Y3JpZDovL3Nwb3J0c2NoYXUuZGUvMTQ3Y2NiY2ItNTNmNS00ZGE5LTkzYWUtODkxMmMxMzVmYTNi"
@@ -197,6 +250,9 @@
    "channel": "Das Erste",
    "title": "Nordische Kombination - Langlauf der Frauen",
    "sport": "nordische-kombination",
+   "sports": [
+    "nordische-kombination"
+   ],
    "umbrella": false,
    "start": "2027-01-23T14:00:00.000Z",
    "url": "https://www.ardmediathek.de/video/Y3JpZDovL3Nwb3J0c2NoYXUuZGUvYjVhNmU1N2QtYzAyMi00MjU5LTg3YjktMTVkY2U2MTIwMjIx"
@@ -207,6 +263,9 @@
    "channel": "Das Erste",
    "title": "Langlauf-Sprints der Frauen und Männer",
    "sport": "langlauf",
+   "sports": [
+    "langlauf"
+   ],
    "umbrella": false,
    "start": "2027-01-23T14:15:00.000Z",
    "url": "https://www.ardmediathek.de/video/Y3JpZDovL3Nwb3J0c2NoYXUuZGUvZGRkZDhkZTMtMDg0Mi00OGE4LWFkZTUtNGViNTEwMWUzNTYz"
@@ -217,6 +276,9 @@
    "channel": "Das Erste",
    "title": "Zweierbob der Frauen",
    "sport": "bob",
+   "sports": [
+    "bob"
+   ],
    "umbrella": false,
    "start": "2027-01-24T08:00:00.000Z",
    "url": "https://www.ardmediathek.de/video/Y3JpZDovL3Nwb3J0c2NoYXUuZGUvZGJhMTdmZGItZmFhYi00YTM4LTgxMDctZGJkYTQ3MGZjYmU3"
@@ -227,6 +289,9 @@
    "channel": "Das Erste",
    "title": "Nordische Kombination - Springen der Frauen",
    "sport": "nordische-kombination",
+   "sports": [
+    "nordische-kombination"
+   ],
    "umbrella": false,
    "start": "2027-01-24T10:20:00.000Z",
    "url": "https://www.ardmediathek.de/video/Y3JpZDovL3Nwb3J0c2NoYXUuZGUvNWU1Mzg5NDItNWY4YS00ZDFjLWJiNDktZjgzODg3OWFmNmEw"
@@ -237,6 +302,9 @@
    "channel": "Das Erste",
    "title": "Viererbob der Männer",
    "sport": "bob",
+   "sports": [
+    "bob"
+   ],
    "umbrella": false,
    "start": "2027-01-24T12:00:00.000Z",
    "url": "https://www.ardmediathek.de/video/Y3JpZDovL3Nwb3J0c2NoYXUuZGUvMGE1NzZlZTgtNDA3Ni00NGI5LWEzNzgtNzY0NDhhODYyZjUw"
@@ -247,6 +315,9 @@
    "channel": "Das Erste",
    "title": "Rodeln der Frauen",
    "sport": "rodeln",
+   "sports": [
+    "rodeln"
+   ],
    "umbrella": false,
    "start": "2027-01-24T13:50:00.000Z",
    "url": "https://www.ardmediathek.de/video/Y3JpZDovL3Nwb3J0c2NoYXUuZGUvYjIyNTlmZjEtNzFkMS00ZWYzLWE5YzQtMjM2YzVmZGVkYTRk"
@@ -257,6 +328,9 @@
    "channel": "Das Erste",
    "title": "Snowboard Parallel-Slalom der Frauen und Männer",
    "sport": "snowboard",
+   "sports": [
+    "snowboard"
+   ],
    "umbrella": false,
    "start": "2027-01-26T17:45:00.000Z",
    "url": "https://www.ardmediathek.de/video/Y3JpZDovL3Nwb3J0c2NoYXUuZGUvODEzOGU5ZDEtODRlOS00MGEyLWIzNDAtODBlM2ZjM2VmNjNk"
@@ -267,6 +341,9 @@
    "channel": "Das Erste",
    "title": "Snowboard Parallel-Slalom der Frauen und Männer",
    "sport": "snowboard",
+   "sports": [
+    "snowboard"
+   ],
    "umbrella": false,
    "start": "2027-01-27T17:45:00.000Z",
    "url": "https://www.ardmediathek.de/video/Y3JpZDovL3Nwb3J0c2NoYXUuZGUvMmZkYjc0NGItNmJjMi00N2FiLTkyMTEtZWM5NDBmM2Q4YTgy"
@@ -277,6 +354,9 @@
    "channel": "Das Erste",
    "title": "Rhythmustanz und Kurzprogramm der Frauen",
    "sport": "eiskunstlauf",
+   "sports": [
+    "eiskunstlauf"
+   ],
    "umbrella": false,
    "start": "2027-01-27T11:30:00.000Z",
    "url": "https://www.ardmediathek.de/video/Y3JpZDovL3Nwb3J0c2NoYXUuZGUvZTU2NTIwYjctYTIwMC00YjIyLThmMTYtMzA5YzNkODczZWI3"
@@ -287,6 +367,9 @@
    "channel": "Das Erste",
    "title": "Kurzprogramm der Männer und Eistanz",
    "sport": "eiskunstlauf",
+   "sports": [
+    "eiskunstlauf"
+   ],
    "umbrella": false,
    "start": "2027-01-28T12:00:00.000Z",
    "url": "https://www.ardmediathek.de/video/Y3JpZDovL3Nwb3J0c2NoYXUuZGUvMWU1Mzc4NTctZTFlZC00NTNkLTkwNzgtYzBkNWUyMzNmMTdm"
@@ -297,6 +380,9 @@
    "channel": "Das Erste",
    "title": "Kurzprogramm der Paare und Kür der Frauen",
    "sport": "eiskunstlauf",
+   "sports": [
+    "eiskunstlauf"
+   ],
    "umbrella": false,
    "start": "2027-01-29T14:00:00.000Z",
    "url": "https://www.ardmediathek.de/video/Y3JpZDovL3Nwb3J0c2NoYXUuZGUvYmViYWQyNzAtMTRlOC00ODczLTgyODctMjc0MjY0ZWJhODI5"
@@ -307,6 +393,9 @@
    "channel": "Das Erste",
    "title": "Kür der Paare und Kür der Männer",
    "sport": "eiskunstlauf",
+   "sports": [
+    "eiskunstlauf"
+   ],
    "umbrella": false,
    "start": "2027-01-30T12:30:00.000Z",
    "url": "https://www.ardmediathek.de/video/Y3JpZDovL3Nwb3J0c2NoYXUuZGUvNzdiMTI5Y2QtMGZiZS00NTY0LWIwZjAtZTg2NWM2MzVhZDU4"
@@ -317,6 +406,7 @@
    "channel": "Das Erste",
    "title": "Das Schaulaufen der Sieger",
    "sport": null,
+   "sports": [],
    "umbrella": false,
    "start": "2027-01-31T14:00:00.000Z",
    "url": "https://www.ardmediathek.de/video/Y3JpZDovL3Nwb3J0c2NoYXUuZGUvOGRiODRjMTUtMjE4OC00NGVlLWJmZmItZDA2MTliYzY4ZGEx"
