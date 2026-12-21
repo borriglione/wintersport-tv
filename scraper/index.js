@@ -10,6 +10,7 @@ import { fetchIbsf } from './sources/ibsf.js';
 import { fetchFil } from './sources/fil.js';
 import { fetchIsu } from './sources/isu.js';
 import { fetchIsuEvents } from './sources/isuEvents.js';
+import { applyProgramTimes, fetchFisPrograms } from './sources/fisPrograms.js';
 import { fetchArdBroadcasts } from './tv/ard.js';
 import { fetchZdfBroadcasts } from './tv/zdf.js';
 import { fetchSrfBroadcasts } from './tv/srf.js';
@@ -23,6 +24,7 @@ const publicDir = join(root, 'public');
 
 const sources = [
   { name: 'fis', label: 'FIS (Ski alpin, Skispringen, Nordische Kombination, Langlauf, Snowboard, Freestyle)', kind: 'competitions', run: fetchFis },
+  { name: 'fis-programs', label: 'FIS-Eventprogramme (Startzeiten aus den PDFs)', kind: 'programs', run: fetchFisPrograms },
   { name: 'ibu', label: 'IBU (Biathlon)', kind: 'competitions', run: fetchIbu },
   { name: 'ibsf', label: 'IBSF (Bob, Skeleton)', kind: 'competitions', run: fetchIbsf },
   { name: 'fil', label: 'FIL (Rodeln)', kind: 'competitions', run: fetchFil },
@@ -37,7 +39,7 @@ const sources = [
 
 const readJson = async path => JSON.parse(await readFile(path, 'utf8'));
 
-async function runSource(source, season, only) {
+async function runSource(source, season, only, results) {
   const cachePath = join(cacheDir, `${source.name}.json`);
   if (only && !only.includes(source.name)) {
     const cached = await readJson(cachePath).catch(() => null);
@@ -45,7 +47,8 @@ async function runSource(source, season, only) {
   }
   const startedAt = Date.now();
   try {
-    const items = await source.run(season);
+    const previous = await readJson(cachePath).catch(() => null);
+    const items = await source.run(season, { competitionsOf: name => results[name]?.items ?? [], previousItems: previous?.items ?? [] });
     const fetchedAt = new Date().toISOString();
     await writeFile(cachePath, `${JSON.stringify({ fetchedAt, items }, null, 1)}\n`);
     console.log(`✓ ${source.name}: ${items.length} in ${((Date.now() - startedAt) / 1000).toFixed(1)} s`);
@@ -95,11 +98,11 @@ async function main() {
   await mkdir(join(publicDir, 'data'), { recursive: true });
 
   const results = {};
-  for (const source of sources) results[source.name] = await runSource(source, season, only);
+  for (const source of sources) results[source.name] = await runSource(source, season, only, results);
 
   const itemsOf = kind => sources.filter(source => source.kind === kind).flatMap(source => results[source.name].items);
   const manual = await readJson(join(root, 'data', 'manual.json'));
-  const competitions = [...itemsOf('competitions'), ...(manual.competitions ?? [])];
+  const competitions = applyProgramTimes([...itemsOf('competitions'), ...(manual.competitions ?? [])], itemsOf('programs'));
   const merged = mergeProgram({ competitions, segments: itemsOf('segments'), streams: itemsOf('streams'), tagRules: manual.tags });
 
   const today = berlinDate(new Date());

@@ -160,9 +160,15 @@ function addBroadcast(competition, broadcast) {
   competition.broadcasts.push(broadcast);
 }
 
+function streamOnlyChannel(stream) {
+  if (stream.provider === 'ZDF') return 'zdfsportstudio.de';
+  if (['ARD', 'Das Erste'].includes(stream.channel)) return 'sportschau.de';
+  return `${stream.channel} (ARD Mediathek)`;
+}
+
 const streamOnlyBroadcast = stream => ({
   provider: stream.provider,
-  channel: stream.provider === 'ZDF' ? 'zdfsportstudio.de' : 'sportschau.de',
+  channel: streamOnlyChannel(stream),
   program: stream.title,
   start: stream.start,
   end: null,

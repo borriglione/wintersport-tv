@@ -1,5 +1,5 @@
 {
- "fetchedAt": "2026-12-21T13:06:21.164Z",
+ "fetchedAt": "2026-12-21T13:13:06.507Z",
  "items": [
   {
    "id": "ard-stream-Y3JpZDovL3Nwb3J0c2NoYXUuZGUvZTdhZjc3ODctYjhmYy00MTFhLWI2OTEtMTRlZmRjZjVlODIy",
@@ -410,6 +410,45 @@
    "umbrella": false,
    "start": "2027-01-31T14:00:00.000Z",
    "url": "https://www.ardmediathek.de/video/Y3JpZDovL3Nwb3J0c2NoYXUuZGUvOGRiODRjMTUtMjE4OC00NGVlLWJmZmItZDA2MTliYzY4ZGEx"
+  },
+  {
+   "id": "ard-stream-Y3JpZDovL2JyLmRlL2Jyb2FkY2FzdFNjaGVkdWxlU2xvdC83MDdmNTkyMC01ODY4LTRhYmMtOTJhZS1iZmU0YTU5ODliZjQ",
+   "provider": "ARD",
+   "channel": "BR",
+   "title": "Ski-Alpin-Weltcup: Nachtslalom der Männer in Alta Badia",
+   "sport": "ski-alpin",
+   "sports": [
+    "ski-alpin"
+   ],
+   "umbrella": false,
+   "start": "2026-12-21T16:40:00.000Z",
+   "url": "https://www.ardmediathek.de/video/Y3JpZDovL2JyLmRlL2Jyb2FkY2FzdFNjaGVkdWxlU2xvdC83MDdmNTkyMC01ODY4LTRhYmMtOTJhZS1iZmU0YTU5ODliZjQ"
+  },
+  {
+   "id": "ard-stream-Y3JpZDovL2JyLmRlL2Jyb2FkY2FzdFNjaGVkdWxlU2xvdC8zZTk3MTU0YS0zYWQyLTQyOTgtYjVkZS1hOTIyN2MzY2QyNzk",
+   "provider": "ARD",
+   "channel": "BR",
+   "title": "Ski Alpin Weltcup: Slalom Frauen in Courchevel",
+   "sport": "ski-alpin",
+   "sports": [
+    "ski-alpin"
+   ],
+   "umbrella": false,
+   "start": "2026-12-22T16:40:00.000Z",
+   "url": "https://www.ardmediathek.de/video/Y3JpZDovL2JyLmRlL2Jyb2FkY2FzdFNjaGVkdWxlU2xvdC8zZTk3MTU0YS0zYWQyLTQyOTgtYjVkZS1hOTIyN2MzY2QyNzk"
+  },
+  {
+   "id": "ard-stream-Y3JpZDovL2JyLmRlL2Jyb2FkY2FzdFNjaGVkdWxlU2xvdC9jODQ0ZGU3Zi01MTgzLTRlMGMtYTdlNy04ZjFiMjkwNzgyOGM",
+   "provider": "ARD",
+   "channel": "BR",
+   "title": "Ski-Alpin-Weltcup: Slalom der Männer in  Madonna di Campiglio, 1. Lauf ",
+   "sport": "ski-alpin",
+   "sports": [
+    "ski-alpin"
+   ],
+   "umbrella": false,
+   "start": "2026-12-23T16:40:00.000Z",
+   "url": "https://www.ardmediathek.de/video/Y3JpZDovL2JyLmRlL2Jyb2FkY2FzdFNjaGVkdWxlU2xvdC9jODQ0ZGU3Zi01MTgzLTRlMGMtYTdlNy04ZjFiMjkwNzgyOGM"
   }
  ]
 }

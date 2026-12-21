@@ -29,6 +29,11 @@ jobs:
         with:
           node-version: 26
 
+      - name: pdftotext installieren
+        run: |
+          sudo apt-get update --quiet
+          sudo apt-get install --yes --no-install-recommends --quiet poppler-utils
+
       - name: Tests
         run: node --test scraper/
 

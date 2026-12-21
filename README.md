@@ -16,7 +16,7 @@ A GitHub Actions workflow ([`update.yml`](.github/workflows/update.yml)) runs ev
 | What | Source |
 | --- | --- |
 | Biathlon | IBU results service (biathlonresults.com, JSON) |
-| Alpine skiing, ski jumping, Nordic combined, cross-country, snowboard, freestyle | FIS calendars (iCal), World Cup and World Championships |
+| Alpine skiing, ski jumping, Nordic combined, cross-country, snowboard, freestyle | FIS calendars (iCal), World Cup and World Championships; start times for the next three weeks from the FIS event programs (PDF), which also fill in times the calendar lacks |
 | Bobsleigh, skeleton | IBSF results list (HTML) |
 | Luge | FIL results list (HTML, dates only, no start times) |
 | Speed skating | ISU results service (api.isuresults.eu, JSON) |
@@ -24,7 +24,7 @@ A GitHub Actions workflow ([`update.yml`](.github/workflows/update.yml)) runs ev
 | TV Das Erste, ONE | ARD programme guide (about 8 days ahead) |
 | TV ZDF, ZDFinfo, ZDFneo, 3sat | ZDF programme guide (about 3 weeks ahead) |
 | TV SRF | SRF programme guide (about 7 days ahead) |
-| Live streams | Winter sports pages of the ARD Mediathek and ZDFsportstudio |
+| Live streams | Winter sports and sport pages of the ARD Mediathek (including streams of the regional broadcasters such as BR) and ZDFsportstudio |
 
 Broadcasts are matched to competitions by sport, day, venue, gender and time. A broadcast without a matching competition becomes an entry of its own. When a federation has not published a start time yet, the page takes it from the TV listing (marked “per TV”).
 
@@ -36,7 +36,7 @@ Eurosport is not included: eurosport.de blocks automated requests.
 
 ## Running it locally
 
-Node 22 is all you need; there are no dependencies.
+Node 26 and `pdftotext` (package `poppler-utils`) are all you need; there are no npm dependencies.
 
 ```bash
 npm run update   # fetch all sources; only some: node scraper/index.js --only=zdf,ard
