@@ -121,3 +121,34 @@ test('links a Big Air stream to the Big Air competition at the venue in its titl
   assert.equal(merged.find(entry => entry.id === 'fis-FS1').broadcasts.length, 1);
   assert.equal(merged.find(entry => entry.id === 'fis-SB2').broadcasts.length, 0);
 });
+
+test('shows a stream without a gender at the women and the men of the same competition', () => {
+  const merged = mergeProgram({
+    competitions: [bigAir({ id: 'fis-SB3' }), bigAir({ id: 'fis-SB4', gender: 'Frauen' })],
+    segments: [],
+    streams: [bigAirStream],
+  });
+  assert.deepEqual(
+    merged.map(entry => entry.broadcasts.length),
+    [1, 1],
+  );
+});
+
+test('shows a stream that names a gender only at that gender', () => {
+  const merged = mergeProgram({
+    competitions: [bigAir({ id: 'fis-SB3' }), bigAir({ id: 'fis-SB4', gender: 'Frauen' })],
+    segments: [],
+    streams: [{ ...bigAirStream, title: 'Big Air der Frauen in Kreischberg' }],
+  });
+  assert.equal(merged.find(entry => entry.id === 'fis-SB4').broadcasts.length, 1);
+  assert.equal(merged.find(entry => entry.id === 'fis-SB3').broadcasts.length, 0);
+});
+
+test('keeps a stream that names another discipline away from the competition', () => {
+  const merged = mergeProgram({
+    competitions: [bigAir({ id: 'fis-SB5', venue: 'Beijing', start: '2026-12-05T10:30:00Z', timeKnown: true })],
+    segments: [],
+    streams: [{ ...bigAirStream, title: 'Snowboard: Rang drei im Parallel-Riesenslalom', sport: 'snowboard', sports: ['snowboard'], start: '2026-12-05T10:40:00.000Z' }],
+  });
+  assert.equal(merged[0].broadcasts.length, 0);
+});

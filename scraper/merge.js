@@ -56,6 +56,10 @@ function runStarts(competition) {
 
 const multiRunSports = new Set(['bob', 'skeleton', 'rodeln']);
 
+const freestyleDisciplines = [/big ?air/i, /slopestyle/i, /halfpipe/i, /parallel/i, /cross/i, /buckelpiste|moguls/i, /aerials/i];
+
+const namesOtherDiscipline = (competition, text) => freestyleDisciplines.some(pattern => pattern.test(text) && !pattern.test(competition.discipline));
+
 function scoreCandidate(competition, item) {
   const itemSports = item.sports ?? [item.sport];
   if (!itemSports.includes(competition.sport) || competition.cancelled) return null;
@@ -66,6 +70,7 @@ function scoreCandidate(competition, item) {
   const text = `${item.header ?? ''} ${item.title} ${item.venue ?? ''}`;
   const itemGender = genderOf(text);
   if (itemGender && competition.gender && itemGender !== competition.gender && competition.gender !== 'Mixed') return null;
+  if (namesOtherDiscipline(competition, text)) return null;
   const isQualification = /quali/i.test(text);
   if (isQualification !== /qualifikation/i.test(competition.discipline)) return null;
   const hasVenue = venueMatches(competition.venue, `${item.venue ?? ''} ${item.title}`) || (item.venue && venueMatches(item.venue, competition.venue));
@@ -93,6 +98,16 @@ function bestCompetitionFor(item, competitionsByDay) {
     }
   }
   return best;
+}
+
+function competitionsFor(item, competitionsByDay) {
+  const best = bestCompetitionFor(item, competitionsByDay);
+  if (!best || genderOf(`${item.header ?? ''} ${item.title}`)) return best ? [best] : [];
+  const score = scoreCandidate(best, item);
+  const otherGenders = (competitionsByDay.get(berlinDate(item.start)) ?? []).filter(
+    competition => competition !== best && competition.discipline === best.discipline && competition.venue === best.venue && competition.gender !== best.gender && scoreCandidate(competition, item) === score,
+  );
+  return [best, ...otherGenders];
 }
 
 function indexByDay(competitions) {
@@ -145,6 +160,20 @@ function addBroadcast(competition, broadcast) {
   competition.broadcasts.push(broadcast);
 }
 
+const streamOnlyBroadcast = stream => ({
+  provider: stream.provider,
+  channel: stream.provider === 'ZDF' ? 'zdfsportstudio.de' : 'sportschau.de',
+  program: stream.title,
+  start: stream.start,
+  end: null,
+  approx: false,
+  summary: false,
+  streamUrl: stream.url,
+  streamExact: true,
+  streamOnly: true,
+  geoBlocked: false,
+});
+
 function tvOnlyEntry(segment) {
   return {
     id: `tv-${segment.id}`,
@@ -186,9 +215,9 @@ function mergeProgram({ competitions, segments, streams, tagRules }) {
 
   const relevantSegments = segments.filter(segment => !segment.summary);
   for (const segment of relevantSegments) {
-    const competition = bestCompetitionFor(segment, byDay);
-    if (competition) {
-      addBroadcast(competition, broadcastFromSegment(segment));
+    const matches = competitionsFor(segment, byDay);
+    if (matches.length) {
+      for (const competition of matches) addBroadcast(competition, broadcastFromSegment(segment));
       continue;
     }
     const existing = tvOnly.find(entry => entry.sport === segment.sport && minutesBetween(entry.start, segment.start) < 20 && (!segment.venue || !entry.venue || venueMatches(entry.venue, segment.venue)));
@@ -210,14 +239,17 @@ function mergeProgram({ competitions, segments, streams, tagRules }) {
       linkSimulcast(stream);
       continue;
     }
-    const competition = bestCompetitionFor(stream, byDay) ?? bestCompetitionFor(stream, tvOnlyByDay);
-    const sameProvider = competition?.broadcasts.find(broadcast => broadcast.provider === stream.provider && minutesBetween(broadcast.start, stream.start) <= 30);
-    if (sameProvider) {
-      Object.assign(sameProvider, { streamUrl: stream.url, streamExact: true });
+    const matches = competitionsFor(stream, byDay);
+    if (!matches.length) matches.push(...competitionsFor(stream, tvOnlyByDay));
+    if (!matches.length) {
+      linkSimulcast(stream);
       continue;
     }
-    if (linkSimulcast(stream) || !competition) continue;
-    addBroadcast(competition, { provider: stream.provider, channel: stream.provider === 'ZDF' ? 'zdfsportstudio.de' : 'sportschau.de', program: stream.title, start: stream.start, end: null, approx: false, summary: false, streamUrl: stream.url, streamExact: true, streamOnly: true, geoBlocked: false });
+    const sameProvider = matches.flatMap(competition => competition.broadcasts.filter(broadcast => broadcast.provider === stream.provider && minutesBetween(broadcast.start, stream.start) <= 30));
+    for (const broadcast of sameProvider) Object.assign(broadcast, { streamUrl: stream.url, streamExact: true });
+    const withoutBroadcast = matches.filter(competition => !competition.broadcasts.some(broadcast => sameProvider.includes(broadcast)));
+    if (!withoutBroadcast.length || (!sameProvider.length && linkSimulcast(stream))) continue;
+    for (const competition of withoutBroadcast) addBroadcast(competition, streamOnlyBroadcast(stream));
   }
 
   for (const competition of all) takeTimeFromTv(competition);
