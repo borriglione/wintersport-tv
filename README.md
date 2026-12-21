@@ -1,57 +1,59 @@
-# Wintersport im TV
+# Winter sports on TV
 
-Alle Wintersport-Weltcups und Weltmeisterschaften der Saison auf einer Seite: Startzeit, Ort, TV-Sender und der offizielle Livestream – ohne Werbung, ohne Tracking.
+Every winter sports World Cup and World Championship of the season on one page: start time, venue, TV channel and the official live stream. No ads, no tracking.
 
-**Seite:** https://borriglione.github.io/wintersport-tv/
-**Kalender zum Abonnieren:** `webcal://borriglione.github.io/wintersport-tv/wintersport.ics`
+**Page:** https://borriglione.github.io/wintersport-tv/
+**Calendar subscription:** `webcal://borriglione.github.io/wintersport-tv/wintersport.ics`
 
-Sportarten: Biathlon, Ski alpin, Skispringen, Nordische Kombination, Langlauf, Snowboard, Ski Freestyle, Rodeln, Bob, Skeleton, Eisschnelllauf, Shorttrack und Eiskunstlauf.
+Sports: biathlon, alpine skiing, ski jumping, Nordic combined, cross-country skiing, snowboard, freestyle skiing, luge, bobsleigh, skeleton, speed skating, short track and figure skating.
 
-## So funktioniert es
+The TV listings cover German free-to-air channels, so the page is aimed at viewers in Germany. Times are shown in German time (CET/CEST).
 
-Ein GitHub-Actions-Lauf ruft alle zwei Stunden die Quellen ab, führt sie zusammen und schreibt `public/data/program.json` und `public/wintersport.ics`. GitHub Pages liefert den Ordner `public/` als statische Seite aus.
+## How it works
 
-| Was | Quelle |
+A GitHub Actions workflow ([`update.yml`](.github/workflows/update.yml)) runs every two hours, on every push to `main`, and on demand. It runs the tests, fetches all sources, merges them and writes `public/data/program.json` and `public/wintersport.ics`. It then commits changed data and publishes the `public/` folder to GitHub Pages as a static site.
+
+| What | Source |
 | --- | --- |
-| Biathlon | IBU-Ergebnisdienst (biathlonresults.com, JSON) |
-| Ski alpin, Skispringen, Nordische Kombination, Langlauf, Snowboard, Freestyle | FIS-Kalender (iCal), Weltcup und WM |
-| Bob, Skeleton | IBSF-Ergebnisliste (HTML) |
-| Rodeln | FIL-Ergebnisliste (HTML, nur Daten ohne Uhrzeit) |
-| Eisschnelllauf | ISU-Ergebnisdienst (api.isuresults.eu, JSON) |
-| Eiskunstlauf, Shorttrack | Veranstaltungsliste von isu-skating.com (front-api.isu.org, JSON); Eiskunstlauf-Uhrzeiten aus dem Zeitplan auf results.isu.org, sobald die ISU ihn anlegt |
-| TV Das Erste, ONE | ARD-Programm (etwa 8 Tage voraus) |
-| TV ZDF, ZDFinfo, ZDFneo, 3sat | ZDF-Programm (etwa 3 Wochen voraus) |
-| TV SRF | SRF-Programm (etwa 7 Tage voraus) |
-| Livestreams | Wintersport-Seiten der ARD Mediathek und von ZDFsportstudio |
+| Biathlon | IBU results service (biathlonresults.com, JSON) |
+| Alpine skiing, ski jumping, Nordic combined, cross-country, snowboard, freestyle | FIS calendars (iCal), World Cup and World Championships |
+| Bobsleigh, skeleton | IBSF results list (HTML) |
+| Luge | FIL results list (HTML, dates only, no start times) |
+| Speed skating | ISU results service (api.isuresults.eu, JSON) |
+| Figure skating, short track | Event list of isu-skating.com (front-api.isu.org, JSON); figure skating start times from the time schedule on results.isu.org once the ISU publishes it |
+| TV Das Erste, ONE | ARD programme guide (about 8 days ahead) |
+| TV ZDF, ZDFinfo, ZDFneo, 3sat | ZDF programme guide (about 3 weeks ahead) |
+| TV SRF | SRF programme guide (about 7 days ahead) |
+| Live streams | Winter sports pages of the ARD Mediathek and ZDFsportstudio |
 
-Die Sendungen werden den Wettkämpfen über Sportart, Tag, Ort, Geschlecht und Uhrzeit zugeordnet. Sendungen ohne passenden Wettkampf erscheinen als eigener Eintrag. Kennt ein Verband die Startzeit noch nicht, übernimmt die Seite die Zeit aus dem TV-Programm („laut TV“).
+Broadcasts are matched to competitions by sport, day, venue, gender and time. A broadcast without a matching competition becomes an entry of its own. When a federation has not published a start time yet, the page takes it from the TV listing (marked “per TV”).
 
-Fällt eine Quelle aus, bleibt ihr letzter Stand aus `data/cache/` stehen, und der Lauf meldet eine Warnung.
+If a source fails, its last data from `data/cache/` stays in place and the workflow run shows a warning.
 
-Eurosport ist nicht dabei: eurosport.de lässt keine automatischen Abrufe zu.
+Eurosport is not included: eurosport.de blocks automated requests.
 
-`data/manual.json` enthält nur Kennzeichen für Serien wie die Vierschanzentournee, die die Verbände in ihren Daten nicht markieren. Wettkämpfe kommen ausschließlich aus automatisch abrufbaren Quellen.
+`data/manual.json` only holds labels for series that the federations do not mark in their data, such as the Four Hills Tournament. Competitions come exclusively from sources that can be fetched automatically.
 
-## Lokal
+## Running it locally
 
-Node 22 genügt, es gibt keine Abhängigkeiten.
+Node 22 is all you need; there are no dependencies.
 
 ```bash
-npm run update   # Quellen abrufen, nur einzelne: node scraper/index.js --only=zdf,ard
+npm run update   # fetch all sources; only some: node scraper/index.js --only=zdf,ard
 npm run serve    # http://localhost:8080/
 npm test
 ```
 
-## Sprache und Einstellungen
+## Language and settings
 
-Die Seite gibt es auf Deutsch und Englisch. Ohne eigene Wahl entscheidet die Browsersprache: Deutsch bei `de`, sonst Englisch. Die Wahl über den Sprachknopf, die Sportarten-Filter und die Schalter werden im `localStorage` des Browsers gespeichert.
+The page is available in German and English. Unless the visitor picks a language, the browser language decides: German for `de`, English otherwise. The chosen language, the sport filters and the toggles are stored in the browser's `localStorage`.
 
-SRF-Sendungen sind standardmäßig ausgeblendet, weil sie in Deutschland meist nicht zu sehen sind: Die Streams sind auf die Schweiz beschränkt, der Satellitenempfang ist verschlüsselt.
+SRF broadcasts are hidden by default because they usually cannot be watched in Germany: the streams are restricted to Switzerland and the satellite signal is encrypted.
 
-## Piktogramme
+## Pictograms
 
-Die Sportarten-Piktogramme unter `public/icons/` stammen von Parutakupiu (Entwurf) und Thadius856 (SVG) und sind gemeinfrei (Public Domain), siehe [Wikimedia Commons](https://commons.wikimedia.org/wiki/Category:Olympic_sport_pictograms), z. B. [Biathlon pictogram.svg](https://commons.wikimedia.org/wiki/File:Biathlon_pictogram.svg).
+The sport pictograms in `public/icons/` were designed by Parutakupiu and converted to SVG by Thadius856. They are in the public domain, see [Wikimedia Commons](https://commons.wikimedia.org/wiki/Category:Olympic_sport_pictograms), for example [Biathlon pictogram.svg](https://commons.wikimedia.org/wiki/File:Biathlon_pictogram.svg).
 
-## Hinweise
+## Notes
 
-Die Programmdaten stammen aus den Schnittstellen, die die Webseiten der Sender selbst verwenden. Es gibt dafür keine offizielle Lizenz. Die Seite verlinkt nur auf die offiziellen Angebote der Sender und zeigt keine fremden Streams. Alle Angaben ohne Gewähr.
+The TV listings come from the interfaces that the broadcasters' own websites use. There is no official licence for them. The page only links to the broadcasters' official offers and never shows third-party streams. No guarantee for any information.
