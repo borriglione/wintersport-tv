@@ -1,0 +1,8 @@
+{
+  "comment": "Von Hand gepflegte Ergänzungen: Wettkämpfe ohne maschinenlesbare Quelle (Shorttrack, Eiskunstlauf) und Serien, die die Verbände nicht kennzeichnen. Zeiten in Ortszeit Europe/Berlin, ohne Uhrzeit = ganztägig.",
+  "competitions": [],
+  "tags": [
+    { "tag": "Vierschanzentournee", "sport": "skispringen", "from": "2026-12-28", "to": "2027-01-06", "venues": ["Oberstdorf", "Garmisch-Partenkirchen", "Innsbruck", "Bischofshofen"] },
+    { "tag": "Tour de Ski", "sport": "langlauf", "from": "2027-01-01", "to": "2027-01-10", "venues": ["Les Rousses", "Oberstdorf", "Val di Fiemme"] }
+  ]
+}

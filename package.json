@@ -1,0 +1,16 @@
+{
+  "name": "wintersport-tv",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Wintersport-Weltcups mit TV-Sendern und offiziellen Livestreams auf einer Seite",
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "update": "node scraper/index.js",
+    "serve": "node scraper/serve.js",
+    "test": "node --test scraper/"
+  },
+  "license": "MIT"
+}
