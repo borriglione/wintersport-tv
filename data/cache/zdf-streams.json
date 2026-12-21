@@ -1,5 +1,5 @@
 {
- "fetchedAt": "2026-12-21T11:49:45.270Z",
+ "fetchedAt": "2026-12-21T11:54:55.307Z",
  "items": [
   {
    "id": "zdf-stream-livestream-live-riesenslalom-frauen-gosau-1-lauf-28-dezember-2026-100",
@@ -13,6 +13,175 @@
    "umbrella": false,
    "start": "2026-12-28T09:00:00.000Z",
    "url": "https://www.zdf.de/video/livestreams/wintersport-biathlon-ski-alpin-skispringen-liveticker-ergebnisse-zeitplan-livestream-100/livestream-live-riesenslalom-frauen-gosau-1-lauf-28-dezember-2026-100"
+  },
+  {
+   "id": "zdf-stream-live-livestream-relive-wintersport-28-dezember-2026-ski-alpin-vierschanzentournee-100",
+   "provider": "ZDF",
+   "channel": "ZDF",
+   "title": "Wintersport am 28. Dezember mit Vierschanzentournee Frauen und Ski Alpin",
+   "sport": "skispringen",
+   "sports": [
+    "skispringen"
+   ],
+   "umbrella": true,
+   "start": "2026-12-28T10:15:00.000Z",
+   "url": "https://www.zdf.de/video/livestreams/wintersport-biathlon-ski-alpin-skispringen-liveticker-ergebnisse-zeitplan-livestream-100/live-livestream-relive-wintersport-28-dezember-2026-ski-alpin-vierschanzentournee-100"
+  },
+  {
+   "id": "zdf-stream-livestream-live-vierschanzentournee-frauen-qualifikation-28-dezember-2026-100",
+   "provider": "ZDF",
+   "channel": "ZDF",
+   "title": "4-Schanzen Frauen: Qualifikation am 28. Dezember",
+   "sport": "skispringen",
+   "sports": [
+    "skispringen"
+   ],
+   "umbrella": false,
+   "start": "2026-12-28T12:30:00.000Z",
+   "url": "https://www.zdf.de/video/livestreams/wintersport-biathlon-ski-alpin-skispringen-liveticker-ergebnisse-zeitplan-livestream-100/livestream-live-vierschanzentournee-frauen-qualifikation-28-dezember-2026-100"
+  },
+  {
+   "id": "zdf-stream-livestream-live-ski-alpin-slalom-frauen-1-lauf-gosau-29-dezember-2026-100",
+   "provider": "ZDF",
+   "channel": "ZDF",
+   "title": "Frauen-Slalom, 1. Lauf am 29. Dezember",
+   "sport": "ski-alpin",
+   "sports": [
+    "ski-alpin"
+   ],
+   "umbrella": false,
+   "start": "2026-12-29T09:00:00.000Z",
+   "url": "https://www.zdf.de/video/livestreams/wintersport-biathlon-ski-alpin-skispringen-liveticker-ergebnisse-zeitplan-livestream-100/livestream-live-ski-alpin-slalom-frauen-1-lauf-gosau-29-dezember-2026-100"
+  },
+  {
+   "id": "zdf-stream-livestream-live-29-dezember-ski-alpin-100",
+   "provider": "ZDF",
+   "channel": "ZDF",
+   "title": "Wintersport am 29. Dezember mit Ski Alpin",
+   "sport": "ski-alpin",
+   "sports": [
+    "ski-alpin"
+   ],
+   "umbrella": true,
+   "start": "2026-12-29T10:15:00.000Z",
+   "url": "https://www.zdf.de/video/livestreams/wintersport-biathlon-ski-alpin-skispringen-liveticker-ergebnisse-zeitplan-livestream-100/livestream-live-29-dezember-ski-alpin-100"
+  },
+  {
+   "id": "zdf-stream-livestream-vierschanzentournee-29-dezember-2026-oberstdorf-100",
+   "provider": "ZDF",
+   "channel": "ZDF",
+   "title": "Wintersport am 29. Dezember mit 4-Schanzentournee",
+   "sport": "skispringen",
+   "sports": [
+    "skispringen"
+   ],
+   "umbrella": true,
+   "start": "2026-12-29T15:00:00.000Z",
+   "url": "https://www.zdf.de/video/livestreams/wintersport-biathlon-ski-alpin-skispringen-liveticker-ergebnisse-zeitplan-livestream-100/livestream-vierschanzentournee-29-dezember-2026-oberstdorf-100"
+  },
+  {
+   "id": "zdf-stream-livestream-live-biathlon-ski-alpin-langlauf-2-januar-2027-100",
+   "provider": "ZDF",
+   "channel": "ZDF",
+   "title": "Wintersport am 2. Januar 2027 mit Biathlon ",
+   "sport": "biathlon",
+   "sports": [
+    "biathlon"
+   ],
+   "umbrella": true,
+   "start": "2027-01-02T08:50:00.000Z",
+   "url": "https://www.zdf.de/video/livestreams/wintersport-biathlon-ski-alpin-skispringen-liveticker-ergebnisse-zeitplan-livestream-100/livestream-live-biathlon-ski-alpin-langlauf-2-januar-2027-100"
+  },
+  {
+   "id": "zdf-stream-livestream-live-langlauf-massenstart-frauen-2-januar-2027-100",
+   "provider": "ZDF",
+   "channel": "ZDF",
+   "title": "Langlauf, Tour de Ski: Massenstart Männer am 2. Januar",
+   "sport": "langlauf",
+   "sports": [
+    "langlauf"
+   ],
+   "umbrella": false,
+   "start": "2027-01-02T13:15:00.000Z",
+   "url": "https://www.zdf.de/video/livestreams/wintersport-biathlon-ski-alpin-skispringen-liveticker-ergebnisse-zeitplan-livestream-100/livestream-live-langlauf-massenstart-frauen-2-januar-2027-100"
+  },
+  {
+   "id": "zdf-stream-livestream-live-ski-alpin-slalom-maenner-1-lauf-3-januar-2027-100",
+   "provider": "ZDF",
+   "channel": "ZDF",
+   "title": "Ski Alpin: Männer-Slalom am 3. Januar, 1. Lauf",
+   "sport": "ski-alpin",
+   "sports": [
+    "ski-alpin"
+   ],
+   "umbrella": false,
+   "start": "2027-01-03T09:00:00.000Z",
+   "url": "https://www.zdf.de/video/livestreams/wintersport-biathlon-ski-alpin-skispringen-liveticker-ergebnisse-zeitplan-livestream-100/livestream-live-ski-alpin-slalom-maenner-1-lauf-3-januar-2027-100"
+  },
+  {
+   "id": "zdf-stream-livestream-live-biathlon-ski-alpin-3-januar-2027-100",
+   "provider": "ZDF",
+   "channel": "ZDF",
+   "title": "Wintersport am 3. Januar 2027 mit Biathlon",
+   "sport": "biathlon",
+   "sports": [
+    "biathlon"
+   ],
+   "umbrella": true,
+   "start": "2027-01-03T10:15:00.000Z",
+   "url": "https://www.zdf.de/video/livestreams/wintersport-biathlon-ski-alpin-skispringen-liveticker-ergebnisse-zeitplan-livestream-100/livestream-live-biathlon-ski-alpin-3-januar-2027-100"
+  },
+  {
+   "id": "zdf-stream-livestream-wintersport-vierschanzentournee-langlauf-tour-de-ski-5-januar-2027-100",
+   "provider": "ZDF",
+   "channel": "ZDF",
+   "title": "4-Schanzentournee und Langlauf am 5. Januar 2027",
+   "sport": "skispringen",
+   "sports": [
+    "skispringen"
+   ],
+   "umbrella": false,
+   "start": "2027-01-05T11:00:00.000Z",
+   "url": "https://www.zdf.de/video/livestreams/wintersport-biathlon-ski-alpin-skispringen-liveticker-ergebnisse-zeitplan-livestream-100/livestream-wintersport-vierschanzentournee-langlauf-tour-de-ski-5-januar-2027-100"
+  },
+  {
+   "id": "zdf-stream-livestream-live-ski-alpin-slalom-frauen-1-lauf-flachau-5-januar-2027-100",
+   "provider": "ZDF",
+   "channel": "ZDF",
+   "title": "Slalom der Frauen am 5. Januar, 1. Lauf",
+   "sport": "ski-alpin",
+   "sports": [
+    "ski-alpin"
+   ],
+   "umbrella": false,
+   "start": "2027-01-05T17:00:00.000Z",
+   "url": "https://www.zdf.de/video/livestreams/wintersport-biathlon-ski-alpin-skispringen-liveticker-ergebnisse-zeitplan-livestream-100/livestream-live-ski-alpin-slalom-frauen-1-lauf-flachau-5-januar-2027-100"
+  },
+  {
+   "id": "zdf-stream-livestream-live-ski-alpin-slalom-frauen-2-lauf-flachau-5-januar-2027-100",
+   "provider": "ZDF",
+   "channel": "ZDF",
+   "title": "Slalom der Frauen am 5. Januar, 2. Lauf",
+   "sport": "ski-alpin",
+   "sports": [
+    "ski-alpin"
+   ],
+   "umbrella": false,
+   "start": "2027-01-05T20:00:00.000Z",
+   "url": "https://www.zdf.de/video/livestreams/wintersport-biathlon-ski-alpin-skispringen-liveticker-ergebnisse-zeitplan-livestream-100/livestream-live-ski-alpin-slalom-frauen-2-lauf-flachau-5-januar-2027-100"
+  },
+  {
+   "id": "zdf-stream-livestream-vierschanzentournee-skispringen-bischofshofen-6-januar-2027-100",
+   "provider": "ZDF",
+   "channel": "ZDF",
+   "title": "Vierschanzentournee Männer am 6. Januar 2027",
+   "sport": "skispringen",
+   "sports": [
+    "skispringen"
+   ],
+   "umbrella": false,
+   "start": "2027-01-06T15:10:00.000Z",
+   "url": "https://www.zdf.de/video/livestreams/wintersport-biathlon-ski-alpin-skispringen-liveticker-ergebnisse-zeitplan-livestream-100/livestream-vierschanzentournee-skispringen-bischofshofen-6-januar-2027-100"
   },
   {
    "id": "zdf-stream-bob-rodeln-cortina-20-dezember-highlights-100",
@@ -309,175 +478,6 @@
    "umbrella": false,
    "start": "2026-12-05T19:24:00.000Z",
    "url": "https://www.zdf.de/video/livestreams/wintersport-biathlon-ski-alpin-skispringen-liveticker-ergebnisse-zeitplan-livestream-100/eisschnelllauf-weltcup-heerenveen-jordan-stolz-5-dezember-2026-highlights-100"
-  },
-  {
-   "id": "zdf-stream-live-livestream-relive-wintersport-28-dezember-2026-ski-alpin-vierschanzentournee-100",
-   "provider": "ZDF",
-   "channel": "ZDF",
-   "title": "Wintersport am 28. Dezember mit Vierschanzentournee Frauen und Ski Alpin",
-   "sport": "skispringen",
-   "sports": [
-    "skispringen"
-   ],
-   "umbrella": true,
-   "start": "2026-12-28T10:15:00.000Z",
-   "url": "https://www.zdf.de/video/livestreams/wintersport-biathlon-ski-alpin-skispringen-liveticker-ergebnisse-zeitplan-livestream-100/live-livestream-relive-wintersport-28-dezember-2026-ski-alpin-vierschanzentournee-100"
-  },
-  {
-   "id": "zdf-stream-livestream-live-vierschanzentournee-frauen-qualifikation-28-dezember-2026-100",
-   "provider": "ZDF",
-   "channel": "ZDF",
-   "title": "4-Schanzen Frauen: Qualifikation am 28. Dezember",
-   "sport": "skispringen",
-   "sports": [
-    "skispringen"
-   ],
-   "umbrella": false,
-   "start": "2026-12-28T12:30:00.000Z",
-   "url": "https://www.zdf.de/video/livestreams/wintersport-biathlon-ski-alpin-skispringen-liveticker-ergebnisse-zeitplan-livestream-100/livestream-live-vierschanzentournee-frauen-qualifikation-28-dezember-2026-100"
-  },
-  {
-   "id": "zdf-stream-livestream-live-ski-alpin-slalom-frauen-1-lauf-gosau-29-dezember-2026-100",
-   "provider": "ZDF",
-   "channel": "ZDF",
-   "title": "Frauen-Slalom, 1. Lauf am 29. Dezember",
-   "sport": "ski-alpin",
-   "sports": [
-    "ski-alpin"
-   ],
-   "umbrella": false,
-   "start": "2026-12-29T09:00:00.000Z",
-   "url": "https://www.zdf.de/video/livestreams/wintersport-biathlon-ski-alpin-skispringen-liveticker-ergebnisse-zeitplan-livestream-100/livestream-live-ski-alpin-slalom-frauen-1-lauf-gosau-29-dezember-2026-100"
-  },
-  {
-   "id": "zdf-stream-livestream-live-29-dezember-ski-alpin-100",
-   "provider": "ZDF",
-   "channel": "ZDF",
-   "title": "Wintersport am 29. Dezember mit Ski Alpin",
-   "sport": "ski-alpin",
-   "sports": [
-    "ski-alpin"
-   ],
-   "umbrella": true,
-   "start": "2026-12-29T10:15:00.000Z",
-   "url": "https://www.zdf.de/video/livestreams/wintersport-biathlon-ski-alpin-skispringen-liveticker-ergebnisse-zeitplan-livestream-100/livestream-live-29-dezember-ski-alpin-100"
-  },
-  {
-   "id": "zdf-stream-livestream-vierschanzentournee-29-dezember-2026-oberstdorf-100",
-   "provider": "ZDF",
-   "channel": "ZDF",
-   "title": "Wintersport am 29. Dezember mit 4-Schanzentournee",
-   "sport": "skispringen",
-   "sports": [
-    "skispringen"
-   ],
-   "umbrella": true,
-   "start": "2026-12-29T15:00:00.000Z",
-   "url": "https://www.zdf.de/video/livestreams/wintersport-biathlon-ski-alpin-skispringen-liveticker-ergebnisse-zeitplan-livestream-100/livestream-vierschanzentournee-29-dezember-2026-oberstdorf-100"
-  },
-  {
-   "id": "zdf-stream-livestream-live-biathlon-ski-alpin-langlauf-2-januar-2027-100",
-   "provider": "ZDF",
-   "channel": "ZDF",
-   "title": "Wintersport am 2. Januar 2027 mit Biathlon ",
-   "sport": "biathlon",
-   "sports": [
-    "biathlon"
-   ],
-   "umbrella": true,
-   "start": "2027-01-02T08:50:00.000Z",
-   "url": "https://www.zdf.de/video/livestreams/wintersport-biathlon-ski-alpin-skispringen-liveticker-ergebnisse-zeitplan-livestream-100/livestream-live-biathlon-ski-alpin-langlauf-2-januar-2027-100"
-  },
-  {
-   "id": "zdf-stream-livestream-live-langlauf-massenstart-frauen-2-januar-2027-100",
-   "provider": "ZDF",
-   "channel": "ZDF",
-   "title": "Langlauf, Tour de Ski: Massenstart Männer am 2. Januar",
-   "sport": "langlauf",
-   "sports": [
-    "langlauf"
-   ],
-   "umbrella": false,
-   "start": "2027-01-02T13:15:00.000Z",
-   "url": "https://www.zdf.de/video/livestreams/wintersport-biathlon-ski-alpin-skispringen-liveticker-ergebnisse-zeitplan-livestream-100/livestream-live-langlauf-massenstart-frauen-2-januar-2027-100"
-  },
-  {
-   "id": "zdf-stream-livestream-live-ski-alpin-slalom-maenner-1-lauf-3-januar-2027-100",
-   "provider": "ZDF",
-   "channel": "ZDF",
-   "title": "Ski Alpin: Männer-Slalom am 3. Januar, 1. Lauf",
-   "sport": "ski-alpin",
-   "sports": [
-    "ski-alpin"
-   ],
-   "umbrella": false,
-   "start": "2027-01-03T09:00:00.000Z",
-   "url": "https://www.zdf.de/video/livestreams/wintersport-biathlon-ski-alpin-skispringen-liveticker-ergebnisse-zeitplan-livestream-100/livestream-live-ski-alpin-slalom-maenner-1-lauf-3-januar-2027-100"
-  },
-  {
-   "id": "zdf-stream-livestream-live-biathlon-ski-alpin-3-januar-2027-100",
-   "provider": "ZDF",
-   "channel": "ZDF",
-   "title": "Wintersport am 3. Januar 2027 mit Biathlon",
-   "sport": "biathlon",
-   "sports": [
-    "biathlon"
-   ],
-   "umbrella": true,
-   "start": "2027-01-03T10:15:00.000Z",
-   "url": "https://www.zdf.de/video/livestreams/wintersport-biathlon-ski-alpin-skispringen-liveticker-ergebnisse-zeitplan-livestream-100/livestream-live-biathlon-ski-alpin-3-januar-2027-100"
-  },
-  {
-   "id": "zdf-stream-livestream-wintersport-vierschanzentournee-langlauf-tour-de-ski-5-januar-2027-100",
-   "provider": "ZDF",
-   "channel": "ZDF",
-   "title": "4-Schanzentournee und Langlauf am 5. Januar 2027",
-   "sport": "skispringen",
-   "sports": [
-    "skispringen"
-   ],
-   "umbrella": false,
-   "start": "2027-01-05T11:00:00.000Z",
-   "url": "https://www.zdf.de/video/livestreams/wintersport-biathlon-ski-alpin-skispringen-liveticker-ergebnisse-zeitplan-livestream-100/livestream-wintersport-vierschanzentournee-langlauf-tour-de-ski-5-januar-2027-100"
-  },
-  {
-   "id": "zdf-stream-livestream-live-ski-alpin-slalom-frauen-1-lauf-flachau-5-januar-2027-100",
-   "provider": "ZDF",
-   "channel": "ZDF",
-   "title": "Slalom der Frauen am 5. Januar, 1. Lauf",
-   "sport": "ski-alpin",
-   "sports": [
-    "ski-alpin"
-   ],
-   "umbrella": false,
-   "start": "2027-01-05T17:00:00.000Z",
-   "url": "https://www.zdf.de/video/livestreams/wintersport-biathlon-ski-alpin-skispringen-liveticker-ergebnisse-zeitplan-livestream-100/livestream-live-ski-alpin-slalom-frauen-1-lauf-flachau-5-januar-2027-100"
-  },
-  {
-   "id": "zdf-stream-livestream-live-ski-alpin-slalom-frauen-2-lauf-flachau-5-januar-2027-100",
-   "provider": "ZDF",
-   "channel": "ZDF",
-   "title": "Slalom der Frauen am 5. Januar, 2. Lauf",
-   "sport": "ski-alpin",
-   "sports": [
-    "ski-alpin"
-   ],
-   "umbrella": false,
-   "start": "2027-01-05T20:00:00.000Z",
-   "url": "https://www.zdf.de/video/livestreams/wintersport-biathlon-ski-alpin-skispringen-liveticker-ergebnisse-zeitplan-livestream-100/livestream-live-ski-alpin-slalom-frauen-2-lauf-flachau-5-januar-2027-100"
-  },
-  {
-   "id": "zdf-stream-livestream-vierschanzentournee-skispringen-bischofshofen-6-januar-2027-100",
-   "provider": "ZDF",
-   "channel": "ZDF",
-   "title": "Vierschanzentournee Männer am 6. Januar 2027",
-   "sport": "skispringen",
-   "sports": [
-    "skispringen"
-   ],
-   "umbrella": false,
-   "start": "2027-01-06T15:10:00.000Z",
-   "url": "https://www.zdf.de/video/livestreams/wintersport-biathlon-ski-alpin-skispringen-liveticker-ergebnisse-zeitplan-livestream-100/livestream-vierschanzentournee-skispringen-bischofshofen-6-januar-2027-100"
   }
  ]
 }
