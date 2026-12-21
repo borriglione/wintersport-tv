@@ -1,5 +1,5 @@
 {
- "fetchedAt": "2026-12-21T13:17:38.124Z",
+ "fetchedAt": "2026-12-21T21:03:15.939Z",
  "items": [
   {
    "id": "srf-2026-12-20T09:10:00+01:00-SRF zwei",
@@ -286,7 +286,7 @@
    "venue": "",
    "summary": false,
    "blockStart": "2026-12-28T11:45:00.000Z",
-   "blockEnd": "2026-12-28T13:05:00.000Z",
+   "blockEnd": "2026-12-28T13:00:00.000Z",
    "streamUrl": "https://www.srf.ch/play/tv/live?tvLiveId=c49c1d64-9f60-0001-1c36-43c288c01a10",
    "geoBlocked": true
   }
