@@ -1,40 +1,6 @@
 {
- "fetchedAt": "2026-12-22T19:16:57.850Z",
+ "fetchedAt": "2026-12-23T08:45:29.404Z",
  "items": [
-  {
-   "id": "srf-2026-12-21T17:30:00+01:00-SRF zwei",
-   "provider": "SRF",
-   "channel": "SRF zwei",
-   "program": "Ski Alpin – Slalom Männer, 1. Lauf",
-   "sport": "ski-alpin",
-   "start": "2026-12-21T16:30:00.000Z",
-   "approx": false,
-   "title": "Slalom Männer, 1. Lauf",
-   "details": "",
-   "venue": "",
-   "summary": false,
-   "blockStart": "2026-12-21T16:30:00.000Z",
-   "blockEnd": "2026-12-21T18:05:00.000Z",
-   "streamUrl": "https://www.srf.ch/play/tv/live?tvLiveId=c49c1d64-9f60-0001-1c36-43c288c01a10",
-   "geoBlocked": true
-  },
-  {
-   "id": "srf-2026-12-21T20:45:00+01:00-SRF zwei",
-   "provider": "SRF",
-   "channel": "SRF zwei",
-   "program": "Ski Alpin – Slalom Männer, 2. Lauf",
-   "sport": "ski-alpin",
-   "start": "2026-12-21T19:45:00.000Z",
-   "approx": false,
-   "title": "Slalom Männer, 2. Lauf",
-   "details": "",
-   "venue": "",
-   "summary": false,
-   "blockStart": "2026-12-21T19:45:00.000Z",
-   "blockEnd": "2026-12-21T21:15:00.000Z",
-   "streamUrl": "https://www.srf.ch/play/tv/live?tvLiveId=c49c1d64-9f60-0001-1c36-43c288c01a10",
-   "geoBlocked": true
-  },
   {
    "id": "srf-2026-12-22T17:30:00+01:00-SRF zwei",
    "provider": "SRF",
@@ -65,7 +31,7 @@
    "venue": "",
    "summary": false,
    "blockStart": "2026-12-22T19:30:00.000Z",
-   "blockEnd": "2026-12-22T20:50:00.000Z",
+   "blockEnd": "2026-12-22T21:00:00.000Z",
    "streamUrl": "https://www.srf.ch/play/tv/live?tvLiveId=c49c1d64-9f60-0001-1c36-43c288c01a10",
    "geoBlocked": true
   },

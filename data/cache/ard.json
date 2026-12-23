@@ -1,4 +1,43 @@
 {
- "fetchedAt": "2026-12-23T00:28:17.686Z",
- "items": []
+ "fetchedAt": "2026-12-23T08:44:56.349Z",
+ "items": [
+  {
+   "sport": "biathlon",
+   "sports": [
+    "biathlon"
+   ],
+   "start": "2026-12-30T17:00:00.000Z",
+   "approx": false,
+   "header": "",
+   "title": "Biathlon auf Schalke, Massenstart",
+   "venue": "Gelsenkirchen",
+   "summary": false,
+   "id": "ard-6afebb388c2a1b8be2b54d1d-2026-12-30T17:00:00.000Z-biathlon",
+   "provider": "ARD",
+   "channel": "Das Erste",
+   "program": "Sportschau",
+   "blockStart": "2026-12-30T17:00:00.000Z",
+   "blockEnd": "2026-12-30T19:00:00.000Z",
+   "streamUrl": "https://www.ardmediathek.de/sport-wintersport"
+  },
+  {
+   "sport": "biathlon",
+   "sports": [
+    "biathlon"
+   ],
+   "start": "2026-12-30T18:10:00.000Z",
+   "approx": true,
+   "header": "",
+   "title": "Biathlon auf Schalke, Verfolgung",
+   "venue": "Gelsenkirchen",
+   "summary": false,
+   "id": "ard-6afebb388c2a1b8be2b54d1d-2026-12-30T18:10:00.000Z-biathlon",
+   "provider": "ARD",
+   "channel": "Das Erste",
+   "program": "Sportschau",
+   "blockStart": "2026-12-30T17:00:00.000Z",
+   "blockEnd": "2026-12-30T19:00:00.000Z",
+   "streamUrl": "https://www.ardmediathek.de/sport-wintersport"
+  }
+ ]
 }
