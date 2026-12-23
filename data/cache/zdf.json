@@ -1,5 +1,5 @@
 {
- "fetchedAt": "2026-12-22T19:16:50.132Z",
+ "fetchedAt": "2026-12-23T00:28:44.462Z",
  "items": [
   {
    "sport": "ski-alpin",
@@ -710,6 +710,65 @@
    "program": "ZDFsportstudio live",
    "blockStart": "2027-01-06T16:35:00.000Z",
    "blockEnd": "2027-01-06T17:54:00.000Z",
+   "streamUrl": "https://www.zdf.de/livestreams/wintersport-biathlon-ski-alpin-skispringen-liveticker-ergebnisse-zeitplan-livestream-100"
+  },
+  {
+   "sport": "biathlon",
+   "sports": [
+    "biathlon"
+   ],
+   "start": "2027-01-14T13:05:00.000Z",
+   "approx": false,
+   "header": "",
+   "title": "ZDFsportstudio live - Biathlon-Weltcup - 20 km Einzel Männer",
+   "venue": "",
+   "summary": false,
+   "id": "zdf-88587109-95a8-4af9-8105-1d037271e160-2027-01-14T13:05:00.000Z-biathlon",
+   "provider": "ZDF",
+   "channel": "ZDF",
+   "program": "ZDFsportstudio live - Biathlon-Weltcup - 20 km Einzel Männer",
+   "blockStart": "2027-01-14T13:05:00.000Z",
+   "blockEnd": "2027-01-14T15:00:00.000Z",
+   "streamUrl": "https://www.zdf.de/livestreams/wintersport-biathlon-ski-alpin-skispringen-liveticker-ergebnisse-zeitplan-livestream-100"
+  },
+  {
+   "sport": "ski-alpin",
+   "sports": [
+    "ski-alpin"
+   ],
+   "start": "2027-01-14T09:30:00.000Z",
+   "approx": false,
+   "header": "Weltcup Para Ski Alpin",
+   "title": "Slalom Frauen und Männer am Feldberg, 1. Lauf",
+   "venue": "",
+   "summary": false,
+   "online": "zdfsportstudio.de",
+   "id": "zdf-88587109-95a8-4af9-8105-1d037271e160-2027-01-14T09:30:00.000Z-ski-alpin",
+   "provider": "ZDF",
+   "channel": "zdfsportstudio.de",
+   "program": "ZDFsportstudio live - Biathlon-Weltcup - 20 km Einzel Männer",
+   "blockStart": "2027-01-14T09:30:00.000Z",
+   "blockEnd": null,
+   "streamUrl": "https://www.zdf.de/livestreams/wintersport-biathlon-ski-alpin-skispringen-liveticker-ergebnisse-zeitplan-livestream-100"
+  },
+  {
+   "sport": "ski-alpin",
+   "sports": [
+    "ski-alpin"
+   ],
+   "start": "2027-01-14T12:30:00.000Z",
+   "approx": false,
+   "header": "Weltcup Para Ski Alpin",
+   "title": "Slalom Frauen und Männer am Feldberg, 2. Lauf",
+   "venue": "",
+   "summary": false,
+   "online": "zdfsportstudio.de",
+   "id": "zdf-88587109-95a8-4af9-8105-1d037271e160-2027-01-14T12:30:00.000Z-ski-alpin",
+   "provider": "ZDF",
+   "channel": "zdfsportstudio.de",
+   "program": "ZDFsportstudio live - Biathlon-Weltcup - 20 km Einzel Männer",
+   "blockStart": "2027-01-14T12:30:00.000Z",
+   "blockEnd": null,
    "streamUrl": "https://www.zdf.de/livestreams/wintersport-biathlon-ski-alpin-skispringen-liveticker-ergebnisse-zeitplan-livestream-100"
   }
  ]

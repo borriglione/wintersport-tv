@@ -1,5 +1,5 @@
 {
- "fetchedAt": "2026-12-22T19:17:07.567Z",
+ "fetchedAt": "2026-12-23T00:29:14.284Z",
  "items": [
   {
    "id": "ard-stream-Y3JpZDovL3Nwb3J0c2NoYXUuZGUvZTdhZjc3ODctYjhmYy00MTFhLWI2OTEtMTRlZmRjZjVlODIy",
@@ -410,19 +410,6 @@
    "umbrella": false,
    "start": "2027-01-31T14:00:00.000Z",
    "url": "https://www.ardmediathek.de/video/Y3JpZDovL3Nwb3J0c2NoYXUuZGUvOGRiODRjMTUtMjE4OC00NGVlLWJmZmItZDA2MTliYzY4ZGEx"
-  },
-  {
-   "id": "ard-stream-Y3JpZDovL2JyLmRlL2Jyb2FkY2FzdFNjaGVkdWxlU2xvdC8zZTk3MTU0YS0zYWQyLTQyOTgtYjVkZS1hOTIyN2MzY2QyNzk",
-   "provider": "ARD",
-   "channel": "BR",
-   "title": "Ski Alpin Weltcup: Slalom Frauen in Courchevel",
-   "sport": "ski-alpin",
-   "sports": [
-    "ski-alpin"
-   ],
-   "umbrella": false,
-   "start": "2026-12-22T19:15:00.000Z",
-   "url": "https://www.ardmediathek.de/video/Y3JpZDovL2JyLmRlL2Jyb2FkY2FzdFNjaGVkdWxlU2xvdC8zZTk3MTU0YS0zYWQyLTQyOTgtYjVkZS1hOTIyN2MzY2QyNzk"
   },
   {
    "id": "ard-stream-Y3JpZDovL2JyLmRlL2Jyb2FkY2FzdFNjaGVkdWxlU2xvdC9jODQ0ZGU3Zi01MTgzLTRlMGMtYTdlNy04ZjFiMjkwNzgyOGM",
