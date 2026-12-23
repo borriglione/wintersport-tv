@@ -1,5 +1,5 @@
 {
- "fetchedAt": "2026-12-23T08:45:22.305Z",
+ "fetchedAt": "2026-12-23T17:15:50.670Z",
  "items": [
   {
    "sport": "ski-alpin",
@@ -267,7 +267,45 @@
    "channel": "ZDF",
    "program": "ZDFsportstudio live",
    "blockStart": "2027-01-02T08:50:00.000Z",
-   "blockEnd": "2027-01-02T09:30:00.000Z",
+   "blockEnd": "2027-01-02T11:50:00.000Z",
+   "streamUrl": "https://www.zdf.de/livestreams/wintersport-biathlon-ski-alpin-skispringen-liveticker-ergebnisse-zeitplan-livestream-100"
+  },
+  {
+   "sport": "langlauf",
+   "sports": [
+    "langlauf"
+   ],
+   "start": "2027-01-02T09:35:00.000Z",
+   "approx": true,
+   "header": "Langlauf-Weltcup: Tour de Ski",
+   "title": "20 km Massenstart Frauen",
+   "venue": "Les Rousses",
+   "summary": false,
+   "id": "zdf-44be42c6-a828-4dbb-8ebe-c201b3ef13f1-2027-01-02T09:35:00.000Z-langlauf",
+   "provider": "ZDF",
+   "channel": "ZDF",
+   "program": "ZDFsportstudio live",
+   "blockStart": "2027-01-02T08:50:00.000Z",
+   "blockEnd": "2027-01-02T11:50:00.000Z",
+   "streamUrl": "https://www.zdf.de/livestreams/wintersport-biathlon-ski-alpin-skispringen-liveticker-ergebnisse-zeitplan-livestream-100"
+  },
+  {
+   "sport": "biathlon",
+   "sports": [
+    "biathlon"
+   ],
+   "start": "2027-01-02T10:25:00.000Z",
+   "approx": true,
+   "header": "Biathlon-Weltcup",
+   "title": "10 km Sprint Männer",
+   "venue": "Pokljuka",
+   "summary": false,
+   "id": "zdf-44be42c6-a828-4dbb-8ebe-c201b3ef13f1-2027-01-02T10:25:00.000Z-biathlon",
+   "provider": "ZDF",
+   "channel": "ZDF",
+   "program": "ZDFsportstudio live",
+   "blockStart": "2027-01-02T08:50:00.000Z",
+   "blockEnd": "2027-01-02T11:50:00.000Z",
    "streamUrl": "https://www.zdf.de/livestreams/wintersport-biathlon-ski-alpin-skispringen-liveticker-ergebnisse-zeitplan-livestream-100"
   },
   {
@@ -295,90 +333,13 @@
    "sports": [
     "ski-alpin"
    ],
-   "start": "2027-01-02T10:15:00.000Z",
-   "approx": false,
-   "header": "Alpiner Ski-Weltcup",
-   "title": "Riesenslalom Männer, 1. Lauf",
-   "venue": "Kranjska Gora",
-   "summary": false,
-   "id": "zdf-cb88a5a7-8ad2-4297-9592-3e02c2093ff3-2027-01-02T10:15:00.000Z-ski-alpin",
-   "provider": "ZDF",
-   "channel": "ZDF",
-   "program": "ZDFsportstudio live",
-   "blockStart": "2027-01-02T10:15:00.000Z",
-   "blockEnd": "2027-01-02T11:50:00.000Z",
-   "streamUrl": "https://www.zdf.de/livestreams/wintersport-biathlon-ski-alpin-skispringen-liveticker-ergebnisse-zeitplan-livestream-100"
-  },
-  {
-   "sport": "biathlon",
-   "sports": [
-    "biathlon"
-   ],
-   "start": "2027-01-02T10:15:00.000Z",
-   "approx": true,
-   "header": "Biathlon-Weltcup",
-   "title": "10 km Sprint Männer",
-   "venue": "Pokljuka",
-   "summary": false,
-   "id": "zdf-cb88a5a7-8ad2-4297-9592-3e02c2093ff3-2027-01-02T10:15:00.000Z-biathlon",
-   "provider": "ZDF",
-   "channel": "ZDF",
-   "program": "ZDFsportstudio live",
-   "blockStart": "2027-01-02T10:15:00.000Z",
-   "blockEnd": "2027-01-02T11:50:00.000Z",
-   "streamUrl": "https://www.zdf.de/livestreams/wintersport-biathlon-ski-alpin-skispringen-liveticker-ergebnisse-zeitplan-livestream-100"
-  },
-  {
-   "sport": "langlauf",
-   "sports": [
-    "langlauf"
-   ],
-   "start": "2027-01-02T13:15:00.000Z",
-   "approx": false,
-   "header": "Tour de Ski",
-   "title": "Langlauf-Weltcup, 20 km Massenstart Männer",
-   "venue": "Les Rousses",
-   "summary": false,
-   "online": "zdfsportstudio.de",
-   "id": "zdf-cb88a5a7-8ad2-4297-9592-3e02c2093ff3-2027-01-02T13:15:00.000Z-langlauf",
-   "provider": "ZDF",
-   "channel": "zdfsportstudio.de",
-   "program": "ZDFsportstudio live",
-   "blockStart": "2027-01-02T13:15:00.000Z",
-   "blockEnd": null,
-   "streamUrl": "https://www.zdf.de/livestreams/wintersport-biathlon-ski-alpin-skispringen-liveticker-ergebnisse-zeitplan-livestream-100"
-  },
-  {
-   "sport": "langlauf",
-   "sports": [
-    "langlauf"
-   ],
    "start": "2027-01-02T11:55:00.000Z",
-   "approx": true,
-   "header": "Langlauf-Weltcup: Tour de Ski",
-   "title": "20 km Massenstart Frauen",
-   "venue": "Les Rousses",
-   "summary": true,
-   "id": "zdf-47dce0b0-9df7-492c-a9db-ead3fbc1ef1b-2027-01-02T11:55:00.000Z-langlauf",
-   "provider": "ZDF",
-   "channel": "ZDF",
-   "program": "ZDFsportstudio live",
-   "blockStart": "2027-01-02T11:52:00.000Z",
-   "blockEnd": "2027-01-02T14:30:00.000Z",
-   "streamUrl": "https://www.zdf.de/livestreams/wintersport-biathlon-ski-alpin-skispringen-liveticker-ergebnisse-zeitplan-livestream-100"
-  },
-  {
-   "sport": "ski-alpin",
-   "sports": [
-    "ski-alpin"
-   ],
-   "start": "2027-01-02T12:10:00.000Z",
    "approx": true,
    "header": "Alpiner Ski-Weltcup",
    "title": "Riesenslalom Männer, 2. Lauf",
    "venue": "Kranjska Gora",
    "summary": false,
-   "id": "zdf-47dce0b0-9df7-492c-a9db-ead3fbc1ef1b-2027-01-02T12:10:00.000Z-ski-alpin",
+   "id": "zdf-cb88a5a7-8ad2-4297-9592-3e02c2093ff3-2027-01-02T11:55:00.000Z-ski-alpin",
    "provider": "ZDF",
    "channel": "ZDF",
    "program": "ZDFsportstudio live",
@@ -397,7 +358,7 @@
    "title": "7,5 km Sprint Frauen",
    "venue": "Pokljuka",
    "summary": false,
-   "id": "zdf-47dce0b0-9df7-492c-a9db-ead3fbc1ef1b-2027-01-02T13:05:00.000Z-biathlon",
+   "id": "zdf-cb88a5a7-8ad2-4297-9592-3e02c2093ff3-2027-01-02T13:05:00.000Z-biathlon",
    "provider": "ZDF",
    "channel": "ZDF",
    "program": "ZDFsportstudio live",
@@ -406,36 +367,17 @@
    "streamUrl": "https://www.zdf.de/livestreams/wintersport-biathlon-ski-alpin-skispringen-liveticker-ergebnisse-zeitplan-livestream-100"
   },
   {
-   "sport": "ski-alpin",
-   "sports": [
-    "ski-alpin"
-   ],
-   "start": "2027-01-03T10:15:00.000Z",
-   "approx": false,
-   "header": "Alpiner Ski-Weltcup",
-   "title": "Slalom Männer, 1. Lauf",
-   "venue": "Kranjska Gora",
-   "summary": true,
-   "id": "zdf-8f68e81c-d9af-46fd-9277-13a74216abe0-2027-01-03T10:15:00.000Z-ski-alpin",
-   "provider": "ZDF",
-   "channel": "ZDF",
-   "program": "ZDFsportstudio live",
-   "blockStart": "2027-01-03T10:15:00.000Z",
-   "blockEnd": "2027-01-03T13:00:00.000Z",
-   "streamUrl": "https://www.zdf.de/livestreams/wintersport-biathlon-ski-alpin-skispringen-liveticker-ergebnisse-zeitplan-livestream-100"
-  },
-  {
    "sport": "biathlon",
    "sports": [
     "biathlon"
    ],
-   "start": "2027-01-03T10:25:00.000Z",
-   "approx": true,
+   "start": "2027-01-03T10:15:00.000Z",
+   "approx": false,
    "header": "Biathlon-Weltcup",
-   "title": "4x7,5 km Staffel Männer",
+   "title": "4 x 7,5 km Staffel Männer",
    "venue": "Pokljuka",
    "summary": false,
-   "id": "zdf-8f68e81c-d9af-46fd-9277-13a74216abe0-2027-01-03T10:25:00.000Z-biathlon",
+   "id": "zdf-8f68e81c-d9af-46fd-9277-13a74216abe0-2027-01-03T10:15:00.000Z-biathlon",
    "provider": "ZDF",
    "channel": "ZDF",
    "program": "ZDFsportstudio live",
@@ -490,7 +432,7 @@
    "start": "2027-01-03T13:05:00.000Z",
    "approx": true,
    "header": "Biathlon-Weltcup",
-   "title": "4x6 km Staffel Frauen",
+   "title": "4 x 6 km Staffel Frauen",
    "venue": "Pokljuka",
    "summary": false,
    "id": "zdf-66b2501a-ee19-4312-8734-ed217fbec182-2027-01-03T13:05:00.000Z-biathlon",

@@ -1,6 +1,19 @@
 {
- "fetchedAt": "2026-12-23T08:45:31.362Z",
+ "fetchedAt": "2026-12-23T17:16:00.899Z",
  "items": [
+  {
+   "id": "ard-stream-Y3JpZDovL3Nwb3J0c2NoYXUuZGUvOWE5ZDkwMmMtZmQzNy00YzllLTlmNmQtZWFiZGZiZGY2Yjg3",
+   "provider": "ARD",
+   "channel": "Das Erste",
+   "title": "Biathlon auf Schalke",
+   "sport": "biathlon",
+   "sports": [
+    "biathlon"
+   ],
+   "umbrella": false,
+   "start": "2026-12-30T17:00:00.000Z",
+   "url": "https://www.ardmediathek.de/video/Y3JpZDovL3Nwb3J0c2NoYXUuZGUvOWE5ZDkwMmMtZmQzNy00YzllLTlmNmQtZWFiZGZiZGY2Yjg3"
+  },
   {
    "id": "ard-stream-Y3JpZDovL3Nwb3J0c2NoYXUuZGUvZTdhZjc3ODctYjhmYy00MTFhLWI2OTEtMTRlZmRjZjVlODIy",
    "provider": "ARD",

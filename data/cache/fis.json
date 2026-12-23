@@ -1,5 +1,5 @@
 {
- "fetchedAt": "2026-12-23T08:44:34.718Z",
+ "fetchedAt": "2026-12-23T17:15:00.768Z",
  "items": [
   {
    "id": "fis-AL131578",
@@ -243,7 +243,7 @@
      "time": "12:30"
     }
    ],
-   "cancelled": true,
+   "cancelled": false,
    "note": "",
    "minor": false,
    "url": "https://www.fis-ski.com/DB/general/results.html?seasoncode=2027&sectorcode=AL&raceid=131697",
