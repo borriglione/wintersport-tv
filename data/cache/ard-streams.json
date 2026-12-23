@@ -1,5 +1,5 @@
 {
- "fetchedAt": "2026-12-23T17:16:00.899Z",
+ "fetchedAt": "2026-12-23T22:53:58.473Z",
  "items": [
   {
    "id": "ard-stream-Y3JpZDovL3Nwb3J0c2NoYXUuZGUvOWE5ZDkwMmMtZmQzNy00YzllLTlmNmQtZWFiZGZiZGY2Yjg3",
@@ -423,45 +423,6 @@
    "umbrella": false,
    "start": "2027-01-31T14:00:00.000Z",
    "url": "https://www.ardmediathek.de/video/Y3JpZDovL3Nwb3J0c2NoYXUuZGUvOGRiODRjMTUtMjE4OC00NGVlLWJmZmItZDA2MTliYzY4ZGEx"
-  },
-  {
-   "id": "ard-stream-25QZbAhxCFUjWP9rkVHYdV:1199933406889711600",
-   "provider": "ARD",
-   "channel": "BR",
-   "title": "Nachtslalom der Männer in  Madonna di Campiglio",
-   "sport": "ski-alpin",
-   "sports": [
-    "ski-alpin"
-   ],
-   "umbrella": false,
-   "start": "2026-12-23T16:40:00.000Z",
-   "url": "https://www.ardmediathek.de/video/25QZbAhxCFUjWP9rkVHYdV:1199933406889711600"
-  },
-  {
-   "id": "ard-stream-Y3JpZDovL2JyLmRlL2Jyb2FkY2FzdFNjaGVkdWxlU2xvdC9jODQ0ZGU3Zi01MTgzLTRlMGMtYTdlNy04ZjFiMjkwNzgyOGM",
-   "provider": "ARD",
-   "channel": "BR",
-   "title": "Ski-Alpin-Weltcup: Slalom der Männer in  Madonna di Campiglio, 1. Lauf ",
-   "sport": "ski-alpin",
-   "sports": [
-    "ski-alpin"
-   ],
-   "umbrella": false,
-   "start": "2026-12-23T16:40:00.000Z",
-   "url": "https://www.ardmediathek.de/video/Y3JpZDovL2JyLmRlL2Jyb2FkY2FzdFNjaGVkdWxlU2xvdC9jODQ0ZGU3Zi01MTgzLTRlMGMtYTdlNy04ZjFiMjkwNzgyOGM"
-  },
-  {
-   "id": "ard-stream-72G5dnudkznTd4ZQWyeGOn:1199933406889711600",
-   "provider": "ARD",
-   "channel": "BR",
-   "title": "Nachtslalom der Männer in  Madonna di Campiglio",
-   "sport": "ski-alpin",
-   "sports": [
-    "ski-alpin"
-   ],
-   "umbrella": false,
-   "start": "2026-12-23T16:40:00.000Z",
-   "url": "https://www.ardmediathek.de/video/72G5dnudkznTd4ZQWyeGOn:1199933406889711600"
   }
  ]
 }
