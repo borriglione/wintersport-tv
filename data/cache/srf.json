@@ -1,40 +1,6 @@
 {
- "fetchedAt": "2026-12-23T22:53:55.827Z",
+ "fetchedAt": "2026-12-24T06:00:14.489Z",
  "items": [
-  {
-   "id": "srf-2026-12-22T17:30:00+01:00-SRF zwei",
-   "provider": "SRF",
-   "channel": "SRF zwei",
-   "program": "Ski Alpin – Slalom Frauen, 1. Lauf",
-   "sport": "ski-alpin",
-   "start": "2026-12-22T16:30:00.000Z",
-   "approx": false,
-   "title": "Slalom Frauen, 1. Lauf",
-   "details": "",
-   "venue": "",
-   "summary": false,
-   "blockStart": "2026-12-22T16:30:00.000Z",
-   "blockEnd": "2026-12-22T18:05:00.000Z",
-   "streamUrl": "https://www.srf.ch/play/tv/live?tvLiveId=c49c1d64-9f60-0001-1c36-43c288c01a10",
-   "geoBlocked": true
-  },
-  {
-   "id": "srf-2026-12-22T20:30:00+01:00-SRF zwei",
-   "provider": "SRF",
-   "channel": "SRF zwei",
-   "program": "Ski Alpin – Slalom Frauen, 2. Lauf",
-   "sport": "ski-alpin",
-   "start": "2026-12-22T19:30:00.000Z",
-   "approx": false,
-   "title": "Slalom Frauen, 2. Lauf",
-   "details": "",
-   "venue": "",
-   "summary": false,
-   "blockStart": "2026-12-22T19:30:00.000Z",
-   "blockEnd": "2026-12-22T21:00:00.000Z",
-   "streamUrl": "https://www.srf.ch/play/tv/live?tvLiveId=c49c1d64-9f60-0001-1c36-43c288c01a10",
-   "geoBlocked": true
-  },
   {
    "id": "srf-2026-12-23T17:30:00+01:00-SRF zwei",
    "provider": "SRF",

@@ -1,5 +1,5 @@
 {
- "fetchedAt": "2026-12-23T22:53:47.877Z",
+ "fetchedAt": "2026-12-24T06:00:07.412Z",
  "items": [
   {
    "sport": "ski-alpin",
@@ -711,6 +711,182 @@
    "program": "ZDFsportstudio live - Biathlon-Weltcup - 20 km Einzel Männer",
    "blockStart": "2027-01-14T12:30:00.000Z",
    "blockEnd": null,
+   "streamUrl": "https://www.zdf.de/livestreams/wintersport-biathlon-ski-alpin-skispringen-liveticker-ergebnisse-zeitplan-livestream-100"
+  },
+  {
+   "sport": "ski-alpin",
+   "sports": [
+    "ski-alpin"
+   ],
+   "start": "2027-01-15T09:40:00.000Z",
+   "approx": false,
+   "header": "Alpiner Ski-Weltcup",
+   "title": "Abfahrt Frauen",
+   "venue": "Cortina d'Ampezzo",
+   "summary": false,
+   "id": "zdf-ab7ab6c4-5182-4941-b00a-d6038ca70358-2027-01-15T09:40:00.000Z-ski-alpin",
+   "provider": "ZDF",
+   "channel": "ZDF",
+   "program": "ZDFsportstudio live",
+   "blockStart": "2027-01-15T09:40:00.000Z",
+   "blockEnd": "2027-01-15T13:00:00.000Z",
+   "streamUrl": "https://www.zdf.de/livestreams/wintersport-biathlon-ski-alpin-skispringen-liveticker-ergebnisse-zeitplan-livestream-100"
+  },
+  {
+   "sport": "ski-alpin",
+   "sports": [
+    "ski-alpin"
+   ],
+   "start": "2027-01-15T11:20:00.000Z",
+   "approx": true,
+   "header": "Alpiner Ski-Weltcup",
+   "title": "Super-G Männer",
+   "venue": "Wengen",
+   "summary": false,
+   "id": "zdf-ab7ab6c4-5182-4941-b00a-d6038ca70358-2027-01-15T11:20:00.000Z-ski-alpin",
+   "provider": "ZDF",
+   "channel": "ZDF",
+   "program": "ZDFsportstudio live",
+   "blockStart": "2027-01-15T09:40:00.000Z",
+   "blockEnd": "2027-01-15T13:00:00.000Z",
+   "streamUrl": "https://www.zdf.de/livestreams/wintersport-biathlon-ski-alpin-skispringen-liveticker-ergebnisse-zeitplan-livestream-100"
+  },
+  {
+   "sport": "skispringen",
+   "sports": [
+    "skispringen"
+   ],
+   "start": "2027-01-15T12:45:00.000Z",
+   "approx": true,
+   "header": "Weltcup Skispringen",
+   "title": "Frauen",
+   "venue": "Zhangjakou",
+   "summary": true,
+   "id": "zdf-ab7ab6c4-5182-4941-b00a-d6038ca70358-2027-01-15T12:45:00.000Z-skispringen",
+   "provider": "ZDF",
+   "channel": "ZDF",
+   "program": "ZDFsportstudio live",
+   "blockStart": "2027-01-15T09:40:00.000Z",
+   "blockEnd": "2027-01-15T13:00:00.000Z",
+   "streamUrl": "https://www.zdf.de/livestreams/wintersport-biathlon-ski-alpin-skispringen-liveticker-ergebnisse-zeitplan-livestream-100"
+  },
+  {
+   "sport": "skispringen",
+   "sports": [
+    "skispringen"
+   ],
+   "start": "2027-01-15T07:30:00.000Z",
+   "approx": false,
+   "header": "Weltcup Skispringen",
+   "title": "Frauen",
+   "venue": "Zhangjiakou",
+   "summary": false,
+   "online": "zdfsportstudio.de",
+   "id": "zdf-ab7ab6c4-5182-4941-b00a-d6038ca70358-2027-01-15T07:30:00.000Z-skispringen",
+   "provider": "ZDF",
+   "channel": "zdfsportstudio.de",
+   "program": "ZDFsportstudio live",
+   "blockStart": "2027-01-15T07:30:00.000Z",
+   "blockEnd": null,
+   "streamUrl": "https://www.zdf.de/livestreams/wintersport-biathlon-ski-alpin-skispringen-liveticker-ergebnisse-zeitplan-livestream-100"
+  },
+  {
+   "sport": "ski-alpin",
+   "sports": [
+    "ski-alpin"
+   ],
+   "start": "2027-01-15T09:30:00.000Z",
+   "approx": false,
+   "header": "Weltcup Para Ski Alpin",
+   "title": "Slalom Frauen und Männer am Feldberg, 1. Lauf",
+   "venue": "",
+   "summary": false,
+   "online": "zdfsportstudio.de",
+   "id": "zdf-ab7ab6c4-5182-4941-b00a-d6038ca70358-2027-01-15T09:30:00.000Z-ski-alpin",
+   "provider": "ZDF",
+   "channel": "zdfsportstudio.de",
+   "program": "ZDFsportstudio live",
+   "blockStart": "2027-01-15T09:30:00.000Z",
+   "blockEnd": null,
+   "streamUrl": "https://www.zdf.de/livestreams/wintersport-biathlon-ski-alpin-skispringen-liveticker-ergebnisse-zeitplan-livestream-100"
+  },
+  {
+   "sport": "ski-alpin",
+   "sports": [
+    "ski-alpin"
+   ],
+   "start": "2027-01-15T12:30:00.000Z",
+   "approx": false,
+   "header": "Weltcup Para Ski Alpin",
+   "title": "Slalom Frauen und Männer am Feldberg, 2. Lauf",
+   "venue": "",
+   "summary": false,
+   "online": "zdfsportstudio.de",
+   "id": "zdf-ab7ab6c4-5182-4941-b00a-d6038ca70358-2027-01-15T12:30:00.000Z-ski-alpin",
+   "provider": "ZDF",
+   "channel": "zdfsportstudio.de",
+   "program": "ZDFsportstudio live",
+   "blockStart": "2027-01-15T12:30:00.000Z",
+   "blockEnd": null,
+   "streamUrl": "https://www.zdf.de/livestreams/wintersport-biathlon-ski-alpin-skispringen-liveticker-ergebnisse-zeitplan-livestream-100"
+  },
+  {
+   "sport": "skeleton",
+   "sports": [
+    "skeleton"
+   ],
+   "start": "2027-01-15T13:00:00.000Z",
+   "approx": false,
+   "header": "Skeleton-Weltcup",
+   "title": "Frauen, 2. Lauf vom Königssee",
+   "venue": "",
+   "summary": false,
+   "online": "zdfsportstudio.de",
+   "id": "zdf-ab7ab6c4-5182-4941-b00a-d6038ca70358-2027-01-15T13:00:00.000Z-skeleton",
+   "provider": "ZDF",
+   "channel": "zdfsportstudio.de",
+   "program": "ZDFsportstudio live",
+   "blockStart": "2027-01-15T13:00:00.000Z",
+   "blockEnd": null,
+   "streamUrl": "https://www.zdf.de/livestreams/wintersport-biathlon-ski-alpin-skispringen-liveticker-ergebnisse-zeitplan-livestream-100"
+  },
+  {
+   "sport": "skeleton",
+   "sports": [
+    "skeleton"
+   ],
+   "start": "2027-01-15T14:20:00.000Z",
+   "approx": false,
+   "header": "Skeleton-Weltcup",
+   "title": "Männer, 2. Lauf vom Königssee",
+   "venue": "",
+   "summary": false,
+   "online": "zdfsportstudio.de",
+   "id": "zdf-ab7ab6c4-5182-4941-b00a-d6038ca70358-2027-01-15T14:20:00.000Z-skeleton",
+   "provider": "ZDF",
+   "channel": "zdfsportstudio.de",
+   "program": "ZDFsportstudio live",
+   "blockStart": "2027-01-15T14:20:00.000Z",
+   "blockEnd": null,
+   "streamUrl": "https://www.zdf.de/livestreams/wintersport-biathlon-ski-alpin-skispringen-liveticker-ergebnisse-zeitplan-livestream-100"
+  },
+  {
+   "sport": "biathlon",
+   "sports": [
+    "biathlon"
+   ],
+   "start": "2027-01-15T13:05:00.000Z",
+   "approx": true,
+   "header": "Biathlon-Weltcup",
+   "title": "15 km Einzel Frauen",
+   "venue": "Antholz",
+   "summary": false,
+   "id": "zdf-c6ea9f3d-ec99-4222-b107-1026a9bc3873-2027-01-15T13:05:00.000Z-biathlon",
+   "provider": "ZDF",
+   "channel": "ZDF",
+   "program": "ZDFsportstudio live",
+   "blockStart": "2027-01-15T13:02:00.000Z",
+   "blockEnd": "2027-01-15T15:00:00.000Z",
    "streamUrl": "https://www.zdf.de/livestreams/wintersport-biathlon-ski-alpin-skispringen-liveticker-ergebnisse-zeitplan-livestream-100"
   }
  ]

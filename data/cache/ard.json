@@ -1,5 +1,5 @@
 {
- "fetchedAt": "2026-12-23T22:53:20.901Z",
+ "fetchedAt": "2026-12-24T05:59:42.175Z",
  "items": [
   {
    "sport": "biathlon",
@@ -37,6 +37,120 @@
    "program": "Sportschau",
    "blockStart": "2026-12-30T17:00:00.000Z",
    "blockEnd": "2026-12-30T19:00:00.000Z",
+   "streamUrl": "https://www.ardmediathek.de/sport-wintersport"
+  },
+  {
+   "sport": "skispringen",
+   "sports": [
+    "skispringen"
+   ],
+   "start": "2026-12-31T12:30:00.000Z",
+   "approx": false,
+   "header": "Vierschanzentournee",
+   "title": "Qualifikation Frauen",
+   "venue": "Garmisch-Partenkirchen",
+   "summary": true,
+   "id": "ard-6b001a2954fd5fa54bdd3256-2026-12-31T12:30:00.000Z-skispringen",
+   "provider": "ARD",
+   "channel": "Das Erste",
+   "program": "Sportschau",
+   "blockStart": "2026-12-31T12:30:00.000Z",
+   "blockEnd": "2026-12-31T17:00:00.000Z",
+   "streamUrl": "https://www.ardmediathek.de/sport-wintersport"
+  },
+  {
+   "sport": "skispringen",
+   "sports": [
+    "skispringen"
+   ],
+   "start": "2026-12-31T13:00:00.000Z",
+   "approx": true,
+   "header": "Vierschanzentournee",
+   "title": "1. und 2. Durchgang Frauen",
+   "venue": "Garmisch-Partenkirchen",
+   "summary": false,
+   "id": "ard-6b001a2954fd5fa54bdd3256-2026-12-31T13:00:00.000Z-skispringen",
+   "provider": "ARD",
+   "channel": "Das Erste",
+   "program": "Sportschau",
+   "blockStart": "2026-12-31T12:30:00.000Z",
+   "blockEnd": "2026-12-31T17:00:00.000Z",
+   "streamUrl": "https://www.ardmediathek.de/sport-wintersport"
+  },
+  {
+   "sport": "skispringen",
+   "sports": [
+    "skispringen"
+   ],
+   "start": "2026-12-31T14:40:00.000Z",
+   "approx": true,
+   "header": "Vierschanzentournee",
+   "title": "Qualifikation Männer",
+   "venue": "Garmisch-Partenkirchen",
+   "summary": false,
+   "id": "ard-6b001a2954fd5fa54bdd3256-2026-12-31T14:40:00.000Z-skispringen",
+   "provider": "ARD",
+   "channel": "Das Erste",
+   "program": "Sportschau",
+   "blockStart": "2026-12-31T12:30:00.000Z",
+   "blockEnd": "2026-12-31T17:00:00.000Z",
+   "streamUrl": "https://www.ardmediathek.de/sport-wintersport"
+  },
+  {
+   "sport": "skispringen",
+   "sports": [
+    "skispringen"
+   ],
+   "start": "2026-12-31T12:30:00.000Z",
+   "approx": false,
+   "header": "Vierschanzentournee",
+   "title": "Qualifikation Frauen",
+   "venue": "Garmisch-Partenkirchen",
+   "summary": true,
+   "id": "ard-6b001a2954fd5fa54bdd3256-2026-12-31T12:30:00.000Z-skispringen",
+   "provider": "ARD",
+   "channel": "Das Erste",
+   "program": "Sportschau",
+   "blockStart": "2026-12-31T12:30:00.000Z",
+   "blockEnd": "2026-12-31T17:00:00.000Z",
+   "streamUrl": "https://www.ardmediathek.de/sport-wintersport"
+  },
+  {
+   "sport": "skispringen",
+   "sports": [
+    "skispringen"
+   ],
+   "start": "2026-12-31T13:00:00.000Z",
+   "approx": true,
+   "header": "Vierschanzentournee",
+   "title": "1. und 2. Durchgang Frauen",
+   "venue": "Garmisch-Partenkirchen",
+   "summary": false,
+   "id": "ard-6b001a2954fd5fa54bdd3256-2026-12-31T13:00:00.000Z-skispringen",
+   "provider": "ARD",
+   "channel": "Das Erste",
+   "program": "Sportschau",
+   "blockStart": "2026-12-31T12:30:00.000Z",
+   "blockEnd": "2026-12-31T17:00:00.000Z",
+   "streamUrl": "https://www.ardmediathek.de/sport-wintersport"
+  },
+  {
+   "sport": "skispringen",
+   "sports": [
+    "skispringen"
+   ],
+   "start": "2026-12-31T14:40:00.000Z",
+   "approx": true,
+   "header": "Vierschanzentournee",
+   "title": "Qualifikation Männer",
+   "venue": "Garmisch-Partenkirchen",
+   "summary": false,
+   "id": "ard-6b001a2954fd5fa54bdd3256-2026-12-31T14:40:00.000Z-skispringen",
+   "provider": "ARD",
+   "channel": "Das Erste",
+   "program": "Sportschau",
+   "blockStart": "2026-12-31T12:30:00.000Z",
+   "blockEnd": "2026-12-31T17:00:00.000Z",
    "streamUrl": "https://www.ardmediathek.de/sport-wintersport"
   }
  ]
