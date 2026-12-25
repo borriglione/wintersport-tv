@@ -1,5 +1,5 @@
 {
- "fetchedAt": "2026-12-24T19:58:13.580Z",
+ "fetchedAt": "2026-12-25T00:12:10.556Z",
  "items": [
   {
    "pdfUrl": "https://assets.fis-ski.com/DB/v2/download/competition-attachment/5b677c56-130c-49dd-93eb-bc3c07cb0db9.pdf",
@@ -250,6 +250,93 @@
      "id": "fis-AL131719",
      "start": "2027-01-10T09:30:00.000Z",
      "localTime": "10:30"
+    }
+   ]
+  },
+  {
+   "pdfUrl": "https://assets.fis-ski.com/DB/v2/download/competition-attachment/ae6b8631-c82c-402d-846f-7aead88d1ca3.pdf",
+   "starts": [
+    {
+     "date": "2027-01-15",
+     "time": "12:30",
+     "label": "Start",
+     "category": "WC",
+     "gender": "Männer",
+     "code": "SG",
+     "qualification": false
+    },
+    {
+     "date": "2027-01-16",
+     "time": "12:30",
+     "label": "Start",
+     "category": "WC",
+     "gender": "Männer",
+     "code": "DH",
+     "qualification": false
+    },
+    {
+     "date": "2027-01-17",
+     "time": "10:00",
+     "label": "Start run 1",
+     "category": "WC",
+     "gender": "Männer",
+     "code": "SL",
+     "qualification": false
+    },
+    {
+     "date": "2027-01-17",
+     "time": "13:00",
+     "label": "Start run 2",
+     "category": "WC",
+     "gender": "Männer",
+     "code": "SL",
+     "qualification": false
+    }
+   ],
+   "corrections": [
+    {
+     "id": "fis-AL131723",
+     "start": "2027-01-15T11:30:00.000Z",
+     "localTime": "12:30"
+    }
+   ]
+  },
+  {
+   "pdfUrl": "https://assets.fis-ski.com/DB/v2/download/competition-attachment/11d4c635-5fc4-4425-94c3-03da9804c8a4.pdf",
+   "starts": [
+    {
+     "date": "2027-01-15",
+     "time": "11:00",
+     "label": "Start",
+     "category": "WC",
+     "gender": "Frauen",
+     "code": "DH",
+     "qualification": false
+    },
+    {
+     "date": "2027-01-16",
+     "time": "11:00",
+     "label": "Start",
+     "category": "WC",
+     "gender": "Frauen",
+     "code": "DH",
+     "qualification": false
+    },
+    {
+     "date": "2027-01-17",
+     "time": "11:15",
+     "label": "Start",
+     "category": "WC",
+     "gender": "Frauen",
+     "code": "SG",
+     "qualification": false
+    }
+   ],
+   "corrections": [
+    {
+     "id": "fis-AL131664",
+     "start": "2027-01-15T10:00:00.000Z",
+     "localTime": "11:00"
     }
    ]
   },
@@ -569,6 +656,93 @@
    ]
   },
   {
+   "pdfUrl": "https://assets.fis-ski.com/DB/v2/download/competition-attachment/681de906-0535-44ef-af22-f9ebcfa0827c.pdf",
+   "starts": [
+    {
+     "date": "2027-01-14",
+     "time": "18:00",
+     "label": "Start Qualification",
+     "category": "QUA",
+     "gender": "Frauen",
+     "code": "IND",
+     "qualification": true
+    },
+    {
+     "date": "2027-01-15",
+     "time": "15:30",
+     "label": "Competition start",
+     "category": "WC",
+     "gender": "Frauen",
+     "code": "IND",
+     "qualification": false
+    },
+    {
+     "date": "2027-01-16",
+     "time": "14:00",
+     "label": "Start Qualification",
+     "category": "QUA",
+     "gender": "Frauen",
+     "code": "IND",
+     "qualification": true
+    },
+    {
+     "date": "2027-01-16",
+     "time": "15:30",
+     "label": "Competition start",
+     "category": "WC",
+     "gender": "Frauen",
+     "code": "IND",
+     "qualification": false
+    }
+   ],
+   "corrections": [
+    {
+     "id": "fis-JP7849",
+     "start": "2027-01-15T07:30:00.000Z",
+     "localTime": "15:30"
+    }
+   ]
+  },
+  {
+   "pdfUrl": "https://assets.fis-ski.com/DB/v2/download/competition-attachment/78695893-0a0f-4130-8060-f7f0c687191f.pdf",
+   "starts": [
+    {
+     "date": "2027-01-15",
+     "time": "17:15",
+     "label": "Start Qualification",
+     "category": "QUA",
+     "gender": "Männer",
+     "code": "IND",
+     "qualification": true
+    },
+    {
+     "date": "2027-01-16",
+     "time": "16:00",
+     "label": "Competition start",
+     "category": "WC",
+     "gender": "Männer",
+     "code": "TE",
+     "qualification": false
+    },
+    {
+     "date": "2027-01-17",
+     "time": "16:00",
+     "label": "Competition start",
+     "category": "WC",
+     "gender": "Männer",
+     "code": "IND",
+     "qualification": false
+    }
+   ],
+   "corrections": [
+    {
+     "id": "fis-JP7856",
+     "start": "2027-01-15T16:15:00.000Z",
+     "localTime": "17:15"
+    }
+   ]
+  },
+  {
    "pdfUrl": "https://assets.fis-ski.com/DB/v2/download/competition-attachment/4b0ea4cc-f006-4167-a2f3-bbda44a59091.pdf",
    "starts": [
     {
@@ -779,7 +953,18 @@
      "qualification": false
     }
    ],
-   "corrections": []
+   "corrections": [
+    {
+     "id": "fis-NK3720",
+     "start": "2027-01-15T11:45:00.000Z",
+     "localTime": "13:45"
+    },
+    {
+     "id": "fis-NK3721",
+     "start": "2027-01-15T12:30:00.000Z",
+     "localTime": "14:30"
+    }
+   ]
   },
   {
    "pdfUrl": "https://assets.fis-ski.com/DB/v2/download/competition-attachment/04ce1602-62dd-4f79-a1ad-c2664f9b9df2.pdf",

@@ -1,5 +1,5 @@
 {
- "fetchedAt": "2026-12-24T19:58:57.657Z",
+ "fetchedAt": "2026-12-25T00:12:46.640Z",
  "items": [
   {
    "sport": "ski-alpin",
@@ -887,6 +887,314 @@
    "program": "ZDFsportstudio live",
    "blockStart": "2027-01-15T13:02:00.000Z",
    "blockEnd": "2027-01-15T15:00:00.000Z",
+   "streamUrl": "https://www.zdf.de/livestreams/wintersport-biathlon-ski-alpin-skispringen-liveticker-ergebnisse-zeitplan-livestream-100"
+  },
+  {
+   "sport": "ski-freestyle",
+   "sports": [
+    "ski-freestyle"
+   ],
+   "start": "2027-01-16T09:05:00.000Z",
+   "approx": true,
+   "header": "Skicross-Weltcup",
+   "title": "Frauen und Männer, Reiteralm/Österreich",
+   "venue": "der",
+   "summary": false,
+   "id": "zdf-ffa0d914-793a-4065-b7a8-de6d390a2c24-2027-01-16T09:05:00.000Z-ski-freestyle",
+   "provider": "ZDF",
+   "channel": "ZDF",
+   "program": "ZDFsportstudio live",
+   "blockStart": "2027-01-16T08:45:00.000Z",
+   "blockEnd": "2027-01-16T12:45:00.000Z",
+   "streamUrl": "https://www.zdf.de/livestreams/wintersport-biathlon-ski-alpin-skispringen-liveticker-ergebnisse-zeitplan-livestream-100"
+  },
+  {
+   "sport": "ski-alpin",
+   "sports": [
+    "ski-alpin"
+   ],
+   "start": "2027-01-16T09:55:00.000Z",
+   "approx": true,
+   "header": "Alpiner Ski-Weltcup",
+   "title": "Abfahrt Frauen",
+   "venue": "Cortina d'Ampezzo",
+   "summary": false,
+   "id": "zdf-ffa0d914-793a-4065-b7a8-de6d390a2c24-2027-01-16T09:55:00.000Z-ski-alpin",
+   "provider": "ZDF",
+   "channel": "ZDF",
+   "program": "ZDFsportstudio live",
+   "blockStart": "2027-01-16T08:45:00.000Z",
+   "blockEnd": "2027-01-16T12:45:00.000Z",
+   "streamUrl": "https://www.zdf.de/livestreams/wintersport-biathlon-ski-alpin-skispringen-liveticker-ergebnisse-zeitplan-livestream-100"
+  },
+  {
+   "sport": "biathlon",
+   "sports": [
+    "biathlon"
+   ],
+   "start": "2027-01-16T10:40:00.000Z",
+   "approx": true,
+   "header": "Biathlon-Weltcup",
+   "title": "Single-Mixed-Staffel",
+   "venue": "Antholz",
+   "summary": false,
+   "id": "zdf-ffa0d914-793a-4065-b7a8-de6d390a2c24-2027-01-16T10:40:00.000Z-biathlon",
+   "provider": "ZDF",
+   "channel": "ZDF",
+   "program": "ZDFsportstudio live",
+   "blockStart": "2027-01-16T08:45:00.000Z",
+   "blockEnd": "2027-01-16T12:45:00.000Z",
+   "streamUrl": "https://www.zdf.de/livestreams/wintersport-biathlon-ski-alpin-skispringen-liveticker-ergebnisse-zeitplan-livestream-100"
+  },
+  {
+   "sport": "ski-alpin",
+   "sports": [
+    "ski-alpin"
+   ],
+   "start": "2027-01-16T11:30:00.000Z",
+   "approx": true,
+   "header": "Alpiner Ski-Weltcup",
+   "title": "Abfahrt Männer",
+   "venue": "Wengen",
+   "summary": false,
+   "id": "zdf-ffa0d914-793a-4065-b7a8-de6d390a2c24-2027-01-16T11:30:00.000Z-ski-alpin",
+   "provider": "ZDF",
+   "channel": "ZDF",
+   "program": "ZDFsportstudio live",
+   "blockStart": "2027-01-16T08:45:00.000Z",
+   "blockEnd": "2027-01-16T12:45:00.000Z",
+   "streamUrl": "https://www.zdf.de/livestreams/wintersport-biathlon-ski-alpin-skispringen-liveticker-ergebnisse-zeitplan-livestream-100"
+  },
+  {
+   "sport": "skispringen",
+   "sports": [
+    "skispringen"
+   ],
+   "start": "2027-01-16T07:30:00.000Z",
+   "approx": false,
+   "header": "Weltcup Skispringen",
+   "title": "Frauen",
+   "venue": "Zhangjiakou",
+   "summary": false,
+   "online": "zdfsportstudio.de",
+   "id": "zdf-ffa0d914-793a-4065-b7a8-de6d390a2c24-2027-01-16T07:30:00.000Z-skispringen",
+   "provider": "ZDF",
+   "channel": "zdfsportstudio.de",
+   "program": "ZDFsportstudio live",
+   "blockStart": "2027-01-16T07:30:00.000Z",
+   "blockEnd": null,
+   "streamUrl": "https://www.zdf.de/livestreams/wintersport-biathlon-ski-alpin-skispringen-liveticker-ergebnisse-zeitplan-livestream-100"
+  },
+  {
+   "sport": "bob",
+   "sports": [
+    "bob"
+   ],
+   "start": "2027-01-16T11:00:00.000Z",
+   "approx": false,
+   "header": "Bob-Weltcup",
+   "title": "Monobob Frauen, 2. Lauf vom Königssee",
+   "venue": "",
+   "summary": false,
+   "online": "zdfsportstudio.de",
+   "id": "zdf-ffa0d914-793a-4065-b7a8-de6d390a2c24-2027-01-16T11:00:00.000Z-bob",
+   "provider": "ZDF",
+   "channel": "zdfsportstudio.de",
+   "program": "ZDFsportstudio live",
+   "blockStart": "2027-01-16T11:00:00.000Z",
+   "blockEnd": null,
+   "streamUrl": "https://www.zdf.de/livestreams/wintersport-biathlon-ski-alpin-skispringen-liveticker-ergebnisse-zeitplan-livestream-100"
+  },
+  {
+   "sport": "rodeln",
+   "sports": [
+    "rodeln"
+   ],
+   "start": "2027-01-16T12:55:00.000Z",
+   "approx": false,
+   "header": "Rodel-Weltcup",
+   "title": "Einsitzer Männer, 2. Lauf",
+   "venue": "Altenberg",
+   "summary": false,
+   "online": "zdfsportstudio.de",
+   "id": "zdf-ffa0d914-793a-4065-b7a8-de6d390a2c24-2027-01-16T12:55:00.000Z-rodeln",
+   "provider": "ZDF",
+   "channel": "zdfsportstudio.de",
+   "program": "ZDFsportstudio live",
+   "blockStart": "2027-01-16T12:55:00.000Z",
+   "blockEnd": null,
+   "streamUrl": "https://www.zdf.de/livestreams/wintersport-biathlon-ski-alpin-skispringen-liveticker-ergebnisse-zeitplan-livestream-100"
+  },
+  {
+   "sport": "rodeln",
+   "sports": [
+    "rodeln"
+   ],
+   "start": "2027-01-16T13:40:00.000Z",
+   "approx": false,
+   "header": "Rodel-Weltcup",
+   "title": "Einsitzer Frauen, 2. Lauf",
+   "venue": "Altenberg",
+   "summary": false,
+   "online": "zdfsportstudio.de",
+   "id": "zdf-ffa0d914-793a-4065-b7a8-de6d390a2c24-2027-01-16T13:40:00.000Z-rodeln",
+   "provider": "ZDF",
+   "channel": "zdfsportstudio.de",
+   "program": "ZDFsportstudio live",
+   "blockStart": "2027-01-16T13:40:00.000Z",
+   "blockEnd": null,
+   "streamUrl": "https://www.zdf.de/livestreams/wintersport-biathlon-ski-alpin-skispringen-liveticker-ergebnisse-zeitplan-livestream-100"
+  },
+  {
+   "sport": "bob",
+   "sports": [
+    "bob"
+   ],
+   "start": "2027-01-16T12:50:00.000Z",
+   "approx": true,
+   "header": "Bob-Weltcup",
+   "title": "Monobob Frauen, Königssee",
+   "venue": "",
+   "summary": true,
+   "id": "zdf-6ff0e83e-b7bd-4a59-a1c1-1b5939c0b300-2027-01-16T12:50:00.000Z-bob",
+   "provider": "ZDF",
+   "channel": "ZDF",
+   "program": "ZDFsportstudio live",
+   "blockStart": "2027-01-16T12:47:00.000Z",
+   "blockEnd": "2027-01-16T15:50:00.000Z",
+   "streamUrl": "https://www.zdf.de/livestreams/wintersport-biathlon-ski-alpin-skispringen-liveticker-ergebnisse-zeitplan-livestream-100"
+  },
+  {
+   "sport": "rodeln",
+   "sports": [
+    "rodeln"
+   ],
+   "start": "2027-01-16T13:00:00.000Z",
+   "approx": true,
+   "header": "Rodel-Weltcup",
+   "title": "Einsitzer Männer, 2. Lauf",
+   "venue": "Altenberg",
+   "summary": false,
+   "id": "zdf-6ff0e83e-b7bd-4a59-a1c1-1b5939c0b300-2027-01-16T13:00:00.000Z-rodeln",
+   "provider": "ZDF",
+   "channel": "ZDF",
+   "program": "ZDFsportstudio live",
+   "blockStart": "2027-01-16T12:47:00.000Z",
+   "blockEnd": "2027-01-16T15:50:00.000Z",
+   "streamUrl": "https://www.zdf.de/livestreams/wintersport-biathlon-ski-alpin-skispringen-liveticker-ergebnisse-zeitplan-livestream-100"
+  },
+  {
+   "sport": "biathlon",
+   "sports": [
+    "biathlon"
+   ],
+   "start": "2027-01-16T13:20:00.000Z",
+   "approx": true,
+   "header": "Biathlon-Weltcup",
+   "title": "Mixed-Staffel",
+   "venue": "Antholz",
+   "summary": false,
+   "id": "zdf-6ff0e83e-b7bd-4a59-a1c1-1b5939c0b300-2027-01-16T13:20:00.000Z-biathlon",
+   "provider": "ZDF",
+   "channel": "ZDF",
+   "program": "ZDFsportstudio live",
+   "blockStart": "2027-01-16T12:47:00.000Z",
+   "blockEnd": "2027-01-16T15:50:00.000Z",
+   "streamUrl": "https://www.zdf.de/livestreams/wintersport-biathlon-ski-alpin-skispringen-liveticker-ergebnisse-zeitplan-livestream-100"
+  },
+  {
+   "sport": "bob",
+   "sports": [
+    "bob"
+   ],
+   "start": "2027-01-16T14:50:00.000Z",
+   "approx": true,
+   "header": "Bob-Weltcup",
+   "title": "Zweierbob Männer, 2. Lauf, Königssee",
+   "venue": "",
+   "summary": false,
+   "id": "zdf-6ff0e83e-b7bd-4a59-a1c1-1b5939c0b300-2027-01-16T14:50:00.000Z-bob",
+   "provider": "ZDF",
+   "channel": "ZDF",
+   "program": "ZDFsportstudio live",
+   "blockStart": "2027-01-16T12:47:00.000Z",
+   "blockEnd": "2027-01-16T15:50:00.000Z",
+   "streamUrl": "https://www.zdf.de/livestreams/wintersport-biathlon-ski-alpin-skispringen-liveticker-ergebnisse-zeitplan-livestream-100"
+  },
+  {
+   "sport": "skispringen",
+   "sports": [
+    "skispringen"
+   ],
+   "start": "2027-01-16T15:15:00.000Z",
+   "approx": true,
+   "header": "Weltcup Skispringen",
+   "title": "Männer Team, 1. Durchgang",
+   "venue": "Zakopane",
+   "summary": false,
+   "id": "zdf-6ff0e83e-b7bd-4a59-a1c1-1b5939c0b300-2027-01-16T15:15:00.000Z-skispringen",
+   "provider": "ZDF",
+   "channel": "ZDF",
+   "program": "ZDFsportstudio live",
+   "blockStart": "2027-01-16T12:47:00.000Z",
+   "blockEnd": "2027-01-16T15:50:00.000Z",
+   "streamUrl": "https://www.zdf.de/livestreams/wintersport-biathlon-ski-alpin-skispringen-liveticker-ergebnisse-zeitplan-livestream-100"
+  },
+  {
+   "sport": "rodeln",
+   "sports": [
+    "rodeln"
+   ],
+   "start": "2027-01-16T15:55:00.000Z",
+   "approx": true,
+   "header": "Rodel-Weltcup",
+   "title": "Einsitzer Frauen, 2. Lauf",
+   "venue": "Altenberg",
+   "summary": false,
+   "id": "zdf-100cba0d-4c45-43cb-ae42-83fade18d463-2027-01-16T15:55:00.000Z-rodeln",
+   "provider": "ZDF",
+   "channel": "ZDF",
+   "program": "ZDFsportstudio live",
+   "blockStart": "2027-01-16T15:55:00.000Z",
+   "blockEnd": "2027-01-16T17:05:00.000Z",
+   "streamUrl": "https://www.zdf.de/livestreams/wintersport-biathlon-ski-alpin-skispringen-liveticker-ergebnisse-zeitplan-livestream-100"
+  },
+  {
+   "sport": "skispringen",
+   "sports": [
+    "skispringen"
+   ],
+   "start": "2027-01-16T16:10:00.000Z",
+   "approx": true,
+   "header": "Weltcup Skispringen",
+   "title": "Männer Team, 2. Durchgang",
+   "venue": "Zakopane",
+   "summary": false,
+   "id": "zdf-100cba0d-4c45-43cb-ae42-83fade18d463-2027-01-16T16:10:00.000Z-skispringen",
+   "provider": "ZDF",
+   "channel": "ZDF",
+   "program": "ZDFsportstudio live",
+   "blockStart": "2027-01-16T15:55:00.000Z",
+   "blockEnd": "2027-01-16T17:05:00.000Z",
+   "streamUrl": "https://www.zdf.de/livestreams/wintersport-biathlon-ski-alpin-skispringen-liveticker-ergebnisse-zeitplan-livestream-100"
+  },
+  {
+   "sport": "shorttrack",
+   "sports": [
+    "shorttrack"
+   ],
+   "start": "2027-01-16T16:50:00.000Z",
+   "approx": true,
+   "header": "Shorttrack-EM",
+   "title": "Frauen und Männer",
+   "venue": "Dresden",
+   "summary": true,
+   "id": "zdf-100cba0d-4c45-43cb-ae42-83fade18d463-2027-01-16T16:50:00.000Z-shorttrack",
+   "provider": "ZDF",
+   "channel": "ZDF",
+   "program": "ZDFsportstudio live",
+   "blockStart": "2027-01-16T15:55:00.000Z",
+   "blockEnd": "2027-01-16T17:05:00.000Z",
    "streamUrl": "https://www.zdf.de/livestreams/wintersport-biathlon-ski-alpin-skispringen-liveticker-ergebnisse-zeitplan-livestream-100"
   }
  ]

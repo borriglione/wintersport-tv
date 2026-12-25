@@ -1,40 +1,6 @@
 {
- "fetchedAt": "2026-12-24T19:59:06.213Z",
+ "fetchedAt": "2026-12-25T00:12:53.999Z",
  "items": [
-  {
-   "id": "srf-2026-12-23T17:30:00+01:00-SRF zwei",
-   "provider": "SRF",
-   "channel": "SRF zwei",
-   "program": "Ski Alpin – Slalom Männer, 1. Lauf",
-   "sport": "ski-alpin",
-   "start": "2026-12-23T16:30:00.000Z",
-   "approx": false,
-   "title": "Slalom Männer, 1. Lauf",
-   "details": "",
-   "venue": "",
-   "summary": false,
-   "blockStart": "2026-12-23T16:30:00.000Z",
-   "blockEnd": "2026-12-23T18:00:00.000Z",
-   "streamUrl": "https://www.srf.ch/play/tv/live?tvLiveId=c49c1d64-9f60-0001-1c36-43c288c01a10",
-   "geoBlocked": true
-  },
-  {
-   "id": "srf-2026-12-23T20:45:00+01:00-SRF zwei",
-   "provider": "SRF",
-   "channel": "SRF zwei",
-   "program": "Ski Alpin – Slalom Männer, 2. Lauf",
-   "sport": "ski-alpin",
-   "start": "2026-12-23T19:45:00.000Z",
-   "approx": false,
-   "title": "Slalom Männer, 2. Lauf",
-   "details": "",
-   "venue": "",
-   "summary": false,
-   "blockStart": "2026-12-23T19:45:00.000Z",
-   "blockEnd": "2026-12-23T21:15:00.000Z",
-   "streamUrl": "https://www.srf.ch/play/tv/live?tvLiveId=c49c1d64-9f60-0001-1c36-43c288c01a10",
-   "geoBlocked": true
-  },
   {
    "id": "srf-2026-12-28T09:45:00+01:00-SRF zwei",
    "provider": "SRF",
@@ -169,6 +135,40 @@
    "blockStart": "2026-12-29T15:25:00.000Z",
    "blockEnd": "2026-12-29T16:50:00.000Z",
    "streamUrl": "https://www.srf.ch/play/tv/live?tvLiveId=c49c1d73-2f70-0001-138a-15e0c4ccd3d0",
+   "geoBlocked": true
+  },
+  {
+   "id": "srf-2027-01-01T14:05:00+01:00-SRF zwei",
+   "provider": "SRF",
+   "channel": "SRF zwei",
+   "program": "Langlauf – Tour de Ski, Sprint klassische Technik Frauen/Männer",
+   "sport": "langlauf",
+   "start": "2027-01-01T13:05:00.000Z",
+   "approx": false,
+   "title": "Tour de Ski, Sprint klassische Technik Frauen/Männer",
+   "details": "",
+   "venue": "",
+   "summary": false,
+   "blockStart": "2027-01-01T13:05:00.000Z",
+   "blockEnd": "2027-01-01T14:55:00.000Z",
+   "streamUrl": "https://www.srf.ch/play/tv/live?tvLiveId=c49c1d64-9f60-0001-1c36-43c288c01a10",
+   "geoBlocked": true
+  },
+  {
+   "id": "srf-2027-01-01T16:25:00+01:00-SRF zwei",
+   "provider": "SRF",
+   "channel": "SRF zwei",
+   "program": "Skispringen – Vierschanzentournee Männer",
+   "sport": "skispringen",
+   "start": "2027-01-01T15:25:00.000Z",
+   "approx": false,
+   "title": "Vierschanzentournee Männer",
+   "details": "",
+   "venue": "",
+   "summary": false,
+   "blockStart": "2027-01-01T15:25:00.000Z",
+   "blockEnd": "2027-01-01T17:35:00.000Z",
+   "streamUrl": "https://www.srf.ch/play/tv/live?tvLiveId=c49c1d64-9f60-0001-1c36-43c288c01a10",
    "geoBlocked": true
   }
  ]
