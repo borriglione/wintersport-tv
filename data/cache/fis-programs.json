@@ -1,5 +1,5 @@
 {
- "fetchedAt": "2026-12-25T19:48:57.146Z",
+ "fetchedAt": "2026-12-25T23:57:43.446Z",
  "items": [
   {
    "pdfUrl": "https://assets.fis-ski.com/DB/v2/download/competition-attachment/5b677c56-130c-49dd-93eb-bc3c07cb0db9.pdf",
@@ -298,6 +298,11 @@
      "id": "fis-AL131723",
      "start": "2027-01-15T11:30:00.000Z",
      "localTime": "12:30"
+    },
+    {
+     "id": "fis-AL131724",
+     "start": "2027-01-16T11:30:00.000Z",
+     "localTime": "12:30"
     }
    ]
   },
@@ -336,6 +341,11 @@
     {
      "id": "fis-AL131664",
      "start": "2027-01-15T10:00:00.000Z",
+     "localTime": "11:00"
+    },
+    {
+     "id": "fis-AL131665",
+     "start": "2027-01-16T10:00:00.000Z",
      "localTime": "11:00"
     }
    ]
@@ -700,6 +710,16 @@
      "id": "fis-JP7849",
      "start": "2027-01-15T07:30:00.000Z",
      "localTime": "15:30"
+    },
+    {
+     "id": "fis-JP7850",
+     "start": "2027-01-16T06:00:00.000Z",
+     "localTime": "14:00"
+    },
+    {
+     "id": "fis-JP7851",
+     "start": "2027-01-16T07:30:00.000Z",
+     "localTime": "15:30"
     }
    ]
   },
@@ -739,6 +759,11 @@
      "id": "fis-JP7856",
      "start": "2027-01-15T16:15:00.000Z",
      "localTime": "17:15"
+    },
+    {
+     "id": "fis-JP7855",
+     "start": "2027-01-16T15:00:00.000Z",
+     "localTime": "16:00"
     }
    ]
   },
@@ -963,6 +988,16 @@
      "id": "fis-NK3721",
      "start": "2027-01-15T12:30:00.000Z",
      "localTime": "14:30"
+    },
+    {
+     "id": "fis-NK3722",
+     "start": "2027-01-16T09:00:00.000Z",
+     "localTime": "11:00"
+    },
+    {
+     "id": "fis-NK3723",
+     "start": "2027-01-16T09:45:00.000Z",
+     "localTime": "11:45"
     }
    ]
   },
