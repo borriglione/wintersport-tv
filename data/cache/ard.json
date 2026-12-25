@@ -1,5 +1,5 @@
 {
- "fetchedAt": "2026-12-25T00:12:22.199Z",
+ "fetchedAt": "2026-12-25T05:55:23.944Z",
  "items": [
   {
    "sport": "biathlon",
@@ -151,6 +151,63 @@
    "program": "Sportschau",
    "blockStart": "2026-12-31T12:30:00.000Z",
    "blockEnd": "2026-12-31T17:00:00.000Z",
+   "streamUrl": "https://www.ardmediathek.de/sport-wintersport"
+  },
+  {
+   "sport": "skispringen",
+   "sports": [
+    "skispringen"
+   ],
+   "start": "2027-01-01T13:00:00.000Z",
+   "approx": false,
+   "header": "Vierschanzentournee",
+   "title": "Berichte und Hintergründe aus Garmisch-Partenkirchen",
+   "venue": "",
+   "summary": false,
+   "id": "ard-6b040c00b6372f08832a3652-2027-01-01T13:00:00.000Z-skispringen",
+   "provider": "ARD",
+   "channel": "Das Erste",
+   "program": "Sportschau",
+   "blockStart": "2027-01-01T13:00:00.000Z",
+   "blockEnd": "2027-01-01T18:00:00.000Z",
+   "streamUrl": "https://www.ardmediathek.de/sport-wintersport"
+  },
+  {
+   "sport": "langlauf",
+   "sports": [
+    "langlauf"
+   ],
+   "start": "2027-01-01T13:15:00.000Z",
+   "approx": true,
+   "header": "Langlauf-Weltcup",
+   "title": "Sprint Frauen und Männer",
+   "venue": "Les Rousses",
+   "summary": false,
+   "id": "ard-6b040c00b6372f08832a3652-2027-01-01T13:15:00.000Z-langlauf",
+   "provider": "ARD",
+   "channel": "Das Erste",
+   "program": "Sportschau",
+   "blockStart": "2027-01-01T13:00:00.000Z",
+   "blockEnd": "2027-01-01T18:00:00.000Z",
+   "streamUrl": "https://www.ardmediathek.de/sport-wintersport"
+  },
+  {
+   "sport": "skispringen",
+   "sports": [
+    "skispringen"
+   ],
+   "start": "2027-01-01T15:05:00.000Z",
+   "approx": true,
+   "header": "Vierschanzentournee",
+   "title": "1. und 2. Durchgang Männer",
+   "venue": "Garmisch-Partenkirchen",
+   "summary": false,
+   "id": "ard-6b040c00b6372f08832a3652-2027-01-01T15:05:00.000Z-skispringen",
+   "provider": "ARD",
+   "channel": "Das Erste",
+   "program": "Sportschau",
+   "blockStart": "2027-01-01T13:00:00.000Z",
+   "blockEnd": "2027-01-01T18:00:00.000Z",
    "streamUrl": "https://www.ardmediathek.de/sport-wintersport"
   }
  ]
