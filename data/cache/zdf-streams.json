@@ -1,5 +1,5 @@
 {
- "fetchedAt": "2026-12-26T05:48:29.509Z",
+ "fetchedAt": "2026-12-26T12:57:26.619Z",
  "items": [
   {
    "id": "zdf-stream-livestream-live-riesenslalom-frauen-gosau-1-lauf-28-dezember-2026-100",
@@ -31,7 +31,7 @@
    "id": "zdf-stream-livestream-live-vierschanzentournee-frauen-qualifikation-28-dezember-2026-100",
    "provider": "ZDF",
    "channel": "ZDF",
-   "title": "4-Schanzen Frauen: Qualifikation am 28. Dezember",
+   "title": "Vierschanzentournee Frauen: Qualifikation am 28. Dezember",
    "sport": "skispringen",
    "sports": [
     "skispringen"
@@ -70,12 +70,12 @@
    "id": "zdf-stream-livestream-vierschanzentournee-29-dezember-2026-oberstdorf-100",
    "provider": "ZDF",
    "channel": "ZDF",
-   "title": "Wintersport am 29. Dezember mit 4-Schanzentournee",
+   "title": "Vierschanzentournee Männer am 29. Dezember 2026",
    "sport": "skispringen",
    "sports": [
     "skispringen"
    ],
-   "umbrella": true,
+   "umbrella": false,
    "start": "2026-12-29T15:00:00.000Z",
    "url": "https://www.zdf.de/video/livestreams/wintersport-biathlon-ski-alpin-skispringen-liveticker-ergebnisse-zeitplan-livestream-100/livestream-vierschanzentournee-29-dezember-2026-oberstdorf-100"
   },
@@ -130,6 +130,32 @@
    "umbrella": true,
    "start": "2027-01-03T10:15:00.000Z",
    "url": "https://www.zdf.de/video/livestreams/wintersport-biathlon-ski-alpin-skispringen-liveticker-ergebnisse-zeitplan-livestream-100/livestream-live-biathlon-ski-alpin-3-januar-2027-100"
+  },
+  {
+   "id": "zdf-stream-livestream-live-ski-alpin-riesenslalom-frauen-1-lauf-flachau-4-januar-2027-100",
+   "provider": "ZDF",
+   "channel": "ZDF",
+   "title": "Frauen-Riesenslalom am 4. Januar 2027 in Flachau, 1. Lauf",
+   "sport": "ski-alpin",
+   "sports": [
+    "ski-alpin"
+   ],
+   "umbrella": false,
+   "start": "2027-01-04T16:45:00.000Z",
+   "url": "https://www.zdf.de/video/livestreams/wintersport-biathlon-ski-alpin-skispringen-liveticker-ergebnisse-zeitplan-livestream-100/livestream-live-ski-alpin-riesenslalom-frauen-1-lauf-flachau-4-januar-2027-100"
+  },
+  {
+   "id": "zdf-stream-livestream-live-ski-alpin-riesenslalom-frauen-2-lauf-flachau-4-januar-2027-100",
+   "provider": "ZDF",
+   "channel": "ZDF",
+   "title": "Frauen-Riesenslalom am 4. Januar 2027 in Flachau, 2. Lauf",
+   "sport": "ski-alpin",
+   "sports": [
+    "ski-alpin"
+   ],
+   "umbrella": false,
+   "start": "2027-01-04T19:45:00.000Z",
+   "url": "https://www.zdf.de/video/livestreams/wintersport-biathlon-ski-alpin-skispringen-liveticker-ergebnisse-zeitplan-livestream-100/livestream-live-ski-alpin-riesenslalom-frauen-2-lauf-flachau-4-januar-2027-100"
   },
   {
    "id": "zdf-stream-livestream-wintersport-vierschanzentournee-langlauf-tour-de-ski-5-januar-2027-100",
