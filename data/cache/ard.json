@@ -1,5 +1,5 @@
 {
- "fetchedAt": "2026-12-25T23:58:00.827Z",
+ "fetchedAt": "2026-12-26T05:47:56.679Z",
  "items": [
   {
    "sport": "biathlon",
@@ -208,6 +208,63 @@
    "program": "Sportschau",
    "blockStart": "2027-01-01T13:00:00.000Z",
    "blockEnd": "2027-01-01T18:00:00.000Z",
+   "streamUrl": "https://www.ardmediathek.de/sport-wintersport"
+  },
+  {
+   "sport": "skispringen",
+   "sports": [
+    "skispringen"
+   ],
+   "start": "2027-01-02T14:25:00.000Z",
+   "approx": false,
+   "header": "Vierschanzentournee",
+   "title": "1. und 2. Durchgang Frauen",
+   "venue": "Innsbruck",
+   "summary": false,
+   "id": "ard-6b040c01b5156aec78675cd0-2027-01-02T14:25:00.000Z-skispringen",
+   "provider": "ARD",
+   "channel": "Das Erste",
+   "program": "Sportschau",
+   "blockStart": "2027-01-02T14:25:00.000Z",
+   "blockEnd": "2027-01-02T18:25:00.000Z",
+   "streamUrl": "https://www.ardmediathek.de/sport-wintersport"
+  },
+  {
+   "sport": "biathlon",
+   "sports": [
+    "biathlon"
+   ],
+   "start": "2027-01-02T16:20:00.000Z",
+   "approx": true,
+   "header": "Biathlon-Weltcup",
+   "title": "7,5 km Sprint Frauen, 10 km Sprint Männer",
+   "venue": "Pokljuka",
+   "summary": true,
+   "id": "ard-6b040c01b5156aec78675cd0-2027-01-02T16:20:00.000Z-biathlon",
+   "provider": "ARD",
+   "channel": "Das Erste",
+   "program": "Sportschau",
+   "blockStart": "2027-01-02T14:25:00.000Z",
+   "blockEnd": "2027-01-02T18:25:00.000Z",
+   "streamUrl": "https://www.ardmediathek.de/sport-wintersport"
+  },
+  {
+   "sport": "skispringen",
+   "sports": [
+    "skispringen"
+   ],
+   "start": "2027-01-02T16:35:00.000Z",
+   "approx": true,
+   "header": "Vierschanzentournee",
+   "title": "Qualifikation Männer",
+   "venue": "Innsbruck",
+   "summary": false,
+   "id": "ard-6b040c01b5156aec78675cd0-2027-01-02T16:35:00.000Z-skispringen",
+   "provider": "ARD",
+   "channel": "Das Erste",
+   "program": "Sportschau",
+   "blockStart": "2027-01-02T14:25:00.000Z",
+   "blockEnd": "2027-01-02T18:25:00.000Z",
    "streamUrl": "https://www.ardmediathek.de/sport-wintersport"
   }
  ]
