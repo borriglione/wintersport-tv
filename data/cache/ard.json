@@ -1,5 +1,5 @@
 {
- "fetchedAt": "2026-12-26T23:39:54.267Z",
+ "fetchedAt": "2026-12-27T05:39:00.599Z",
  "items": [
   {
    "sport": "biathlon",
@@ -265,6 +265,82 @@
    "program": "Sportschau",
    "blockStart": "2027-01-02T14:25:00.000Z",
    "blockEnd": "2027-01-02T18:25:00.000Z",
+   "streamUrl": "https://www.ardmediathek.de/sport-wintersport"
+  },
+  {
+   "sport": "langlauf",
+   "sports": [
+    "langlauf"
+   ],
+   "start": "2027-01-03T14:30:00.000Z",
+   "approx": false,
+   "header": "Langlauf-Weltcup",
+   "title": "15 km Verfolgung Frauen",
+   "venue": "Les Rousses",
+   "summary": true,
+   "id": "ard-6b040c02dc1406fbe41d4691-2027-01-03T14:30:00.000Z-langlauf",
+   "provider": "ARD",
+   "channel": "Das Erste",
+   "program": "Sportschau",
+   "blockStart": "2027-01-03T14:30:00.000Z",
+   "blockEnd": "2027-01-03T18:15:00.000Z",
+   "streamUrl": "https://www.ardmediathek.de/sport-wintersport"
+  },
+  {
+   "sport": "langlauf",
+   "sports": [
+    "langlauf"
+   ],
+   "start": "2027-01-03T14:40:00.000Z",
+   "approx": true,
+   "header": "Langlauf-Weltcup",
+   "title": "15 km Verfolgung Männer",
+   "venue": "Les Rousses",
+   "summary": false,
+   "id": "ard-6b040c02dc1406fbe41d4691-2027-01-03T14:40:00.000Z-langlauf",
+   "provider": "ARD",
+   "channel": "Das Erste",
+   "program": "Sportschau",
+   "blockStart": "2027-01-03T14:30:00.000Z",
+   "blockEnd": "2027-01-03T18:15:00.000Z",
+   "streamUrl": "https://www.ardmediathek.de/sport-wintersport"
+  },
+  {
+   "sport": "skispringen",
+   "sports": [
+    "skispringen"
+   ],
+   "start": "2027-01-03T15:05:00.000Z",
+   "approx": true,
+   "header": "Vierschanzentournee",
+   "title": "1. und 2. Durchgang Männer",
+   "venue": "Innsbruck",
+   "summary": false,
+   "id": "ard-6b040c02dc1406fbe41d4691-2027-01-03T15:05:00.000Z-skispringen",
+   "provider": "ARD",
+   "channel": "Das Erste",
+   "program": "Sportschau",
+   "blockStart": "2027-01-03T14:30:00.000Z",
+   "blockEnd": "2027-01-03T18:15:00.000Z",
+   "streamUrl": "https://www.ardmediathek.de/sport-wintersport"
+  },
+  {
+   "sport": "biathlon",
+   "sports": [
+    "biathlon"
+   ],
+   "start": "2027-01-03T17:55:00.000Z",
+   "approx": true,
+   "header": "Biathlon-Weltcup",
+   "title": "4 x 7,5 km Staffel Männer, 4 x 6 km Staffel Frauen",
+   "venue": "Pokljuka",
+   "summary": true,
+   "id": "ard-6b040c02dc1406fbe41d4691-2027-01-03T17:55:00.000Z-biathlon",
+   "provider": "ARD",
+   "channel": "Das Erste",
+   "program": "Sportschau",
+   "blockStart": "2027-01-03T14:30:00.000Z",
+   "blockEnd": "2027-01-03T18:15:00.000Z",
    "streamUrl": "https://www.ardmediathek.de/sport-wintersport"
   }
  ]
