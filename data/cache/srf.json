@@ -1,19 +1,19 @@
 {
- "fetchedAt": "2026-12-27T13:09:07.409Z",
+ "fetchedAt": "2026-12-27T18:52:25.263Z",
  "items": [
   {
-   "id": "srf-2026-12-28T09:45:00+01:00-SRF zwei",
+   "id": "srf-2026-12-28T09:40:00+01:00-SRF zwei",
    "provider": "SRF",
    "channel": "SRF zwei",
    "program": "Ski Alpin – Riesenslalom Frauen, 1. Lauf",
    "sport": "ski-alpin",
-   "start": "2026-12-28T08:45:00.000Z",
+   "start": "2026-12-28T08:40:00.000Z",
    "approx": false,
    "title": "Riesenslalom Frauen, 1. Lauf",
    "details": "",
    "venue": "",
    "summary": false,
-   "blockStart": "2026-12-28T08:45:00.000Z",
+   "blockStart": "2026-12-28T08:40:00.000Z",
    "blockEnd": "2026-12-28T10:15:00.000Z",
    "streamUrl": "https://www.srf.ch/play/tv/live?tvLiveId=c49c1d64-9f60-0001-1c36-43c288c01a10",
    "geoBlocked": true

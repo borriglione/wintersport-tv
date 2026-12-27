@@ -1,5 +1,5 @@
 {
- "fetchedAt": "2026-12-27T13:07:59.385Z",
+ "fetchedAt": "2026-12-27T18:51:27.512Z",
  "items": [
   {
    "id": "fis-AL131578",
@@ -3663,9 +3663,14 @@
    "gender": "Frauen",
    "venue": "Oberstdorf",
    "country": "GER",
-   "start": "2026-12-28T00:00:00Z",
-   "timeKnown": false,
-   "localTimes": [],
+   "start": "2026-12-28T12:30:00Z",
+   "timeKnown": true,
+   "localTimes": [
+    {
+     "label": "Round 1",
+     "time": "13:30"
+    }
+   ],
    "cancelled": false,
    "note": "",
    "minor": true,
@@ -3682,9 +3687,14 @@
    "gender": "Männer",
    "venue": "Oberstdorf",
    "country": "GER",
-   "start": "2026-12-28T00:00:00Z",
-   "timeKnown": false,
-   "localTimes": [],
+   "start": "2026-12-28T16:45:00Z",
+   "timeKnown": true,
+   "localTimes": [
+    {
+     "label": "Round 1",
+     "time": "17:45"
+    }
+   ],
    "cancelled": false,
    "note": "",
    "minor": true,
@@ -3701,9 +3711,14 @@
    "gender": "Frauen",
    "venue": "Oberstdorf",
    "country": "GER",
-   "start": "2026-12-28T00:00:00Z",
-   "timeKnown": false,
-   "localTimes": [],
+   "start": "2026-12-28T14:15:00Z",
+   "timeKnown": true,
+   "localTimes": [
+    {
+     "label": "Round 1",
+     "time": "15:15"
+    }
+   ],
    "cancelled": false,
    "note": "",
    "minor": false,
@@ -3720,9 +3735,14 @@
    "gender": "Männer",
    "venue": "Oberstdorf",
    "country": "GER",
-   "start": "2026-12-29T00:00:00Z",
-   "timeKnown": false,
-   "localTimes": [],
+   "start": "2026-12-29T15:30:00Z",
+   "timeKnown": true,
+   "localTimes": [
+    {
+     "label": "Round 1",
+     "time": "16:30"
+    }
+   ],
    "cancelled": false,
    "note": "",
    "minor": false,

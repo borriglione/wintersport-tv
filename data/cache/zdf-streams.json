@@ -1,5 +1,5 @@
 {
- "fetchedAt": "2026-12-27T13:09:10.942Z",
+ "fetchedAt": "2026-12-27T18:52:28.558Z",
  "items": [
   {
    "id": "zdf-stream-livestream-live-riesenslalom-frauen-gosau-1-lauf-28-dezember-2026-100",
@@ -18,12 +18,12 @@
    "id": "zdf-stream-live-livestream-relive-wintersport-28-dezember-2026-ski-alpin-vierschanzentournee-100",
    "provider": "ZDF",
    "channel": "ZDF",
-   "title": "Wintersport am 28. Dezember mit Vierschanzentournee Frauen und Ski Alpin",
+   "title": "Ski Alpin und 4-Schanzentournee Frauen/Männer",
    "sport": "skispringen",
    "sports": [
     "skispringen"
    ],
-   "umbrella": true,
+   "umbrella": false,
    "start": "2026-12-28T10:15:00.000Z",
    "url": "https://www.zdf.de/video/livestreams/wintersport-biathlon-ski-alpin-skispringen-liveticker-ergebnisse-zeitplan-livestream-100/live-livestream-relive-wintersport-28-dezember-2026-ski-alpin-vierschanzentournee-100"
   },
