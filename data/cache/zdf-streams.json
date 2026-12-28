@@ -1,19 +1,6 @@
 {
- "fetchedAt": "2026-12-28T06:17:46.668Z",
+ "fetchedAt": "2026-12-28T16:47:58.181Z",
  "items": [
-  {
-   "id": "zdf-stream-livestream-live-riesenslalom-frauen-gosau-1-lauf-28-dezember-2026-100",
-   "provider": "ZDF",
-   "channel": "ZDF",
-   "title": "Frauen-Riesenslalom, 1. Lauf am 28. Dezember",
-   "sport": "ski-alpin",
-   "sports": [
-    "ski-alpin"
-   ],
-   "umbrella": false,
-   "start": "2026-12-28T09:00:00.000Z",
-   "url": "https://www.zdf.de/video/livestreams/wintersport-biathlon-ski-alpin-skispringen-liveticker-ergebnisse-zeitplan-livestream-100/livestream-live-riesenslalom-frauen-gosau-1-lauf-28-dezember-2026-100"
-  },
   {
    "id": "zdf-stream-live-livestream-relive-wintersport-28-dezember-2026-ski-alpin-vierschanzentournee-100",
    "provider": "ZDF",
@@ -26,19 +13,6 @@
    "umbrella": false,
    "start": "2026-12-28T10:15:00.000Z",
    "url": "https://www.zdf.de/video/livestreams/wintersport-biathlon-ski-alpin-skispringen-liveticker-ergebnisse-zeitplan-livestream-100/live-livestream-relive-wintersport-28-dezember-2026-ski-alpin-vierschanzentournee-100"
-  },
-  {
-   "id": "zdf-stream-livestream-live-vierschanzentournee-frauen-qualifikation-28-dezember-2026-100",
-   "provider": "ZDF",
-   "channel": "ZDF",
-   "title": "Vierschanzentournee Frauen: Qualifikation am 28. Dezember",
-   "sport": "skispringen",
-   "sports": [
-    "skispringen"
-   ],
-   "umbrella": false,
-   "start": "2026-12-28T12:30:00.000Z",
-   "url": "https://www.zdf.de/video/livestreams/wintersport-biathlon-ski-alpin-skispringen-liveticker-ergebnisse-zeitplan-livestream-100/livestream-live-vierschanzentournee-frauen-qualifikation-28-dezember-2026-100"
   },
   {
    "id": "zdf-stream-livestream-live-ski-alpin-slalom-frauen-1-lauf-gosau-29-dezember-2026-100",
@@ -210,6 +184,56 @@
    "url": "https://www.zdf.de/video/livestreams/wintersport-biathlon-ski-alpin-skispringen-liveticker-ergebnisse-zeitplan-livestream-100/livestream-vierschanzentournee-skispringen-bischofshofen-6-januar-2027-100"
   },
   {
+   "id": "zdf-stream-entwicklung-skispringen-frauen-28-12-2026-100",
+   "provider": "ZDF",
+   "channel": "ZDF",
+   "title": "Von Sprüngen im Rock zur Vierschanzentournee",
+   "sport": "skispringen",
+   "sports": [
+    "skispringen"
+   ],
+   "umbrella": false,
+   "start": "2026-12-28T14:10:00.000Z",
+   "url": "https://www.zdf.de/video/livestreams/wintersport-biathlon-ski-alpin-skispringen-liveticker-ergebnisse-zeitplan-livestream-100/entwicklung-skispringen-frauen-28-12-2026-100"
+  },
+  {
+   "id": "zdf-stream-ski-alpin-abfahrt-maenner-highlights-bormio-28-12-2026-100",
+   "provider": "ZDF",
+   "channel": "ZDF",
+   "title": "Bormio: Jocher stark, Odermatt siegt",
+   "sport": null,
+   "sports": [],
+   "umbrella": false,
+   "start": "2026-12-28T13:19:00.000Z",
+   "url": "https://www.zdf.de/video/livestreams/wintersport-biathlon-ski-alpin-skispringen-liveticker-ergebnisse-zeitplan-livestream-100/ski-alpin-abfahrt-maenner-highlights-bormio-28-12-2026-100"
+  },
+  {
+   "id": "zdf-stream-relive-ski-alpin-riesenslalom-2-lauf-frauen-gosau-28-12-2026-100",
+   "provider": "ZDF",
+   "channel": "ZDF",
+   "title": "Frauen-Riesenslalom vom 28. Dezember, 2. Lauf",
+   "sport": "ski-alpin",
+   "sports": [
+    "ski-alpin"
+   ],
+   "umbrella": false,
+   "start": "2026-12-28T12:09:00.000Z",
+   "url": "https://www.zdf.de/video/livestreams/wintersport-biathlon-ski-alpin-skispringen-liveticker-ergebnisse-zeitplan-livestream-100/relive-ski-alpin-riesenslalom-2-lauf-frauen-gosau-28-12-2026-100"
+  },
+  {
+   "id": "zdf-stream-relive-ski-alpin-abfahrt-maenner-bormio-28-12-2026-100",
+   "provider": "ZDF",
+   "channel": "ZDF",
+   "title": "Abfahrt der Männer in Bormio vom 28. Dezember 2026",
+   "sport": "ski-alpin",
+   "sports": [
+    "ski-alpin"
+   ],
+   "umbrella": false,
+   "start": "2026-12-28T10:30:00.000Z",
+   "url": "https://www.zdf.de/video/livestreams/wintersport-biathlon-ski-alpin-skispringen-liveticker-ergebnisse-zeitplan-livestream-100/relive-ski-alpin-abfahrt-maenner-bormio-28-12-2026-100"
+  },
+  {
    "id": "zdf-stream-bob-rodeln-cortina-20-dezember-highlights-100",
    "provider": "ZDF",
    "channel": "ZDF",
@@ -291,6 +315,32 @@
    "umbrella": false,
    "start": "2026-12-06T21:10:00.000Z",
    "url": "https://www.zdf.de/video/livestreams/wintersport-biathlon-ski-alpin-skispringen-liveticker-ergebnisse-zeitplan-livestream-100/riesenslalom-beaver-creek-6-dezember-highlights-100"
+  },
+  {
+   "id": "zdf-stream-livestream-live-vierschanzentournee-frauen-qualifikation-28-dezember-2026-100",
+   "provider": "ZDF",
+   "channel": "ZDF",
+   "title": "Vierschanzentournee Frauen: Qualifikation am 28. Dezember",
+   "sport": "skispringen",
+   "sports": [
+    "skispringen"
+   ],
+   "umbrella": false,
+   "start": "2026-12-28T12:30:00.000Z",
+   "url": "https://www.zdf.de/video/livestreams/wintersport-biathlon-ski-alpin-skispringen-liveticker-ergebnisse-zeitplan-livestream-100/livestream-live-vierschanzentournee-frauen-qualifikation-28-dezember-2026-100"
+  },
+  {
+   "id": "zdf-stream-livestream-live-riesenslalom-frauen-gosau-1-lauf-28-dezember-2026-100",
+   "provider": "ZDF",
+   "channel": "ZDF",
+   "title": "Frauen-Riesenslalom, 1. Lauf am 28. Dezember",
+   "sport": "ski-alpin",
+   "sports": [
+    "ski-alpin"
+   ],
+   "umbrella": false,
+   "start": "2026-12-28T09:00:00.000Z",
+   "url": "https://www.zdf.de/video/livestreams/wintersport-biathlon-ski-alpin-skispringen-liveticker-ergebnisse-zeitplan-livestream-100/livestream-live-riesenslalom-frauen-gosau-1-lauf-28-dezember-2026-100"
   },
   {
    "id": "zdf-stream-ski-alpin-drohne-riesenslalom-beaver-creek-100",
@@ -406,104 +456,6 @@
    "umbrella": false,
    "start": "2026-12-06T12:57:00.000Z",
    "url": "https://www.zdf.de/video/livestreams/wintersport-biathlon-ski-alpin-skispringen-liveticker-ergebnisse-zeitplan-livestream-100/relive-biathlon-staffel-frauen-hochfilzen-100"
-  },
-  {
-   "id": "zdf-stream-klimawandel-wintersport-gefahr-veranstaltungsorte-100",
-   "provider": "ZDF",
-   "channel": "ZDF",
-   "title": "So kämpft der Wintersport mit dem Klimawandel",
-   "sport": null,
-   "sports": [],
-   "umbrella": false,
-   "start": "2026-12-06T12:07:00.000Z",
-   "url": "https://www.zdf.de/video/livestreams/wintersport-biathlon-ski-alpin-skispringen-liveticker-ergebnisse-zeitplan-livestream-100/klimawandel-wintersport-gefahr-veranstaltungsorte-100"
-  },
-  {
-   "id": "zdf-stream-biathlon-staffel-frauen-highlights-hochfilzen-100",
-   "provider": "ZDF",
-   "channel": "ZDF",
-   "title": "Biathlon: Frauen-Staffel verpasst Podest",
-   "sport": "biathlon",
-   "sports": [
-    "biathlon"
-   ],
-   "umbrella": false,
-   "start": "2026-12-06T12:14:00.000Z",
-   "url": "https://www.zdf.de/video/livestreams/wintersport-biathlon-ski-alpin-skispringen-liveticker-ergebnisse-zeitplan-livestream-100/biathlon-staffel-frauen-highlights-hochfilzen-100"
-  },
-  {
-   "id": "zdf-stream-nordische-kombination-maenner-highlights-trondheim-102",
-   "provider": "ZDF",
-   "channel": "ZDF",
-   "title": "Nordische Kombination Männer vom 6. Dezember",
-   "sport": "nordische-kombination",
-   "sports": [
-    "nordische-kombination"
-   ],
-   "umbrella": false,
-   "start": "2026-12-06T14:29:00.000Z",
-   "url": "https://www.zdf.de/video/livestreams/wintersport-biathlon-ski-alpin-skispringen-liveticker-ergebnisse-zeitplan-livestream-100/nordische-kombination-maenner-highlights-trondheim-102"
-  },
-  {
-   "id": "zdf-stream-snowboard-parallel-riesenslalom-highlights-mylin-100",
-   "provider": "ZDF",
-   "channel": "ZDF",
-   "title": "Frühes Aus für angeschlagene Snowboarder",
-   "sport": "snowboard",
-   "sports": [
-    "snowboard"
-   ],
-   "umbrella": false,
-   "start": "2026-12-06T09:39:00.000Z",
-   "url": "https://www.zdf.de/video/livestreams/wintersport-biathlon-ski-alpin-skispringen-liveticker-ergebnisse-zeitplan-livestream-100/snowboard-parallel-riesenslalom-highlights-mylin-100"
-  },
-  {
-   "id": "zdf-stream-snowboard-parallel-riesenslalom-highlights-mylin-102",
-   "provider": "ZDF",
-   "channel": "ZDF",
-   "title": "Snowboard: Stefan Baumeister auf Rang drei im Parallel-Riesenslalom",
-   "sport": "snowboard",
-   "sports": [
-    "snowboard"
-   ],
-   "umbrella": false,
-   "start": "2026-12-05T10:38:00.000Z",
-   "url": "https://www.zdf.de/video/livestreams/wintersport-biathlon-ski-alpin-skispringen-liveticker-ergebnisse-zeitplan-livestream-100/snowboard-parallel-riesenslalom-highlights-mylin-102"
-  },
-  {
-   "id": "zdf-stream-wintersport-kompakt-6-dezember-2026-100",
-   "provider": "ZDF",
-   "channel": "ZDF",
-   "title": "Wintersport kompakt vom 6. Dezember",
-   "sport": null,
-   "sports": [],
-   "umbrella": true,
-   "start": "2026-12-06T17:17:00.000Z",
-   "url": "https://www.zdf.de/video/livestreams/wintersport-biathlon-ski-alpin-skispringen-liveticker-ergebnisse-zeitplan-livestream-100/wintersport-kompakt-6-dezember-2026-100"
-  },
-  {
-   "id": "zdf-stream-ski-alpin-super-g-maenner-beaver-creek-5-dezember-2026-100",
-   "provider": "ZDF",
-   "channel": "ZDF",
-   "title": "Odermatt geschlagen: Haaser gelingt Super-G-Coup",
-   "sport": "ski-alpin",
-   "sports": [
-    "ski-alpin"
-   ],
-   "umbrella": false,
-   "start": "2026-12-05T19:34:00.000Z",
-   "url": "https://www.zdf.de/video/livestreams/wintersport-biathlon-ski-alpin-skispringen-liveticker-ergebnisse-zeitplan-livestream-100/ski-alpin-super-g-maenner-beaver-creek-5-dezember-2026-100"
-  },
-  {
-   "id": "zdf-stream-eisschnelllauf-weltcup-heerenveen-jordan-stolz-5-dezember-2026-highlights-100",
-   "provider": "ZDF",
-   "channel": "ZDF",
-   "title": "Wilde Hatz in geschlossener Ortschaft",
-   "sport": null,
-   "sports": [],
-   "umbrella": false,
-   "start": "2026-12-05T19:24:00.000Z",
-   "url": "https://www.zdf.de/video/livestreams/wintersport-biathlon-ski-alpin-skispringen-liveticker-ergebnisse-zeitplan-livestream-100/eisschnelllauf-weltcup-heerenveen-jordan-stolz-5-dezember-2026-highlights-100"
   }
  ]
 }
