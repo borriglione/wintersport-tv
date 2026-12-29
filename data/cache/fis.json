@@ -1,5 +1,5 @@
 {
- "fetchedAt": "2026-12-29T09:29:07.106Z",
+ "fetchedAt": "2026-12-29T17:56:57.874Z",
  "items": [
   {
    "id": "fis-AL131578",
@@ -1175,9 +1175,14 @@
    "gender": "Männer",
    "venue": "Wengen",
    "country": "SUI",
-   "start": "2027-01-14T00:00:00Z",
-   "timeKnown": false,
-   "localTimes": [],
+   "start": "2027-01-14T11:30:00Z",
+   "timeKnown": true,
+   "localTimes": [
+    {
+     "label": "Run 1",
+     "time": "12:30"
+    }
+   ],
    "cancelled": false,
    "note": "",
    "minor": false,
@@ -3783,6 +3788,10 @@
     {
      "label": "Round 1",
      "time": "16:30"
+    },
+    {
+     "label": "Round 2",
+     "time": "17:50"
     }
    ],
    "cancelled": false,

@@ -1,5 +1,5 @@
 {
- "fetchedAt": "2026-12-29T09:30:07.222Z",
+ "fetchedAt": "2026-12-29T17:58:11.996Z",
  "items": [
   {
    "id": "ard-stream-Y3JpZDovL3Nwb3J0c2NoYXUuZGUvOWE5ZDkwMmMtZmQzNy00YzllLTlmNmQtZWFiZGZiZGY2Yjg3",
@@ -15,10 +15,23 @@
    "url": "https://www.ardmediathek.de/video/Y3JpZDovL3Nwb3J0c2NoYXUuZGUvOWE5ZDkwMmMtZmQzNy00YzllLTlmNmQtZWFiZGZiZGY2Yjg3"
   },
   {
+   "id": "ard-stream-Y3JpZDovL3Nwb3J0c2NoYXUuZGUvZGIxMWQ4NmMtNjA3OS00NzVmLTkzN2ItNDc4ZTE4OGU1Mjgz",
+   "provider": "ARD",
+   "channel": "Das Erste",
+   "title": "Skispringen der Frauen",
+   "sport": "skispringen",
+   "sports": [
+    "skispringen"
+   ],
+   "umbrella": false,
+   "start": "2026-12-31T11:15:00.000Z",
+   "url": "https://www.ardmediathek.de/video/Y3JpZDovL3Nwb3J0c2NoYXUuZGUvZGIxMWQ4NmMtNjA3OS00NzVmLTkzN2ItNDc4ZTE4OGU1Mjgz"
+  },
+  {
    "id": "ard-stream-Y3JpZDovL3Nwb3J0c2NoYXUuZGUvZTdhZjc3ODctYjhmYy00MTFhLWI2OTEtMTRlZmRjZjVlODIy",
    "provider": "ARD",
    "channel": "Das Erste",
-   "title": "Die Vierschanzentournee aus Garmisch-Partenkirchen",
+   "title": "Springen der Frauen und Quali der Männer in Garmisch-Partenkirchen",
    "sport": "skispringen",
    "sports": [
     "skispringen"
@@ -39,6 +52,19 @@
    "url": "https://www.ardmediathek.de/video/Y3JpZDovL3Nwb3J0c2NoYXUuZGUvYzg4NDEyYTItNjdmNi00M2JjLWIyZGItODYzOWJiNTQwZDBh"
   },
   {
+   "id": "ard-stream-Y3JpZDovL3Nwb3J0c2NoYXUuZGUvMjQyM2IxMGQtOTgzYy00NDMxLTkxNzItMjNjMmVkY2IyNGZl",
+   "provider": "ARD",
+   "channel": "Das Erste",
+   "title": "Skispringen der Frauen",
+   "sport": "skispringen",
+   "sports": [
+    "skispringen"
+   ],
+   "umbrella": false,
+   "start": "2027-01-02T12:30:00.000Z",
+   "url": "https://www.ardmediathek.de/video/Y3JpZDovL3Nwb3J0c2NoYXUuZGUvMjQyM2IxMGQtOTgzYy00NDMxLTkxNzItMjNjMmVkY2IyNGZl"
+  },
+  {
    "id": "ard-stream-Y3JpZDovL3Nwb3J0c2NoYXUuZGUvY2YwNmM5MmMtYmQyMC00ZGUwLTgxMjctY2VjOWQwYzM0YjZk",
    "provider": "ARD",
    "channel": "Das Erste",
@@ -52,6 +78,17 @@
    "url": "https://www.ardmediathek.de/video/Y3JpZDovL3Nwb3J0c2NoYXUuZGUvY2YwNmM5MmMtYmQyMC00ZGUwLTgxMjctY2VjOWQwYzM0YjZk"
   },
   {
+   "id": "ard-stream-Y3JpZDovL3Nwb3J0c2NoYXUuZGUvYzk1MWI0NTYtMGY0My00ZDQ2LWIyZjQtN2M4NjEzMDg0MzBk",
+   "provider": "ARD",
+   "channel": "Das Erste",
+   "title": "Verfolgung der Frauen in Les Rousses",
+   "sport": null,
+   "sports": [],
+   "umbrella": false,
+   "start": "2027-01-03T12:20:00.000Z",
+   "url": "https://www.ardmediathek.de/video/Y3JpZDovL3Nwb3J0c2NoYXUuZGUvYzk1MWI0NTYtMGY0My00ZDQ2LWIyZjQtN2M4NjEzMDg0MzBk"
+  },
+  {
    "id": "ard-stream-Y3JpZDovL3Nwb3J0c2NoYXUuZGUvMWNhNDY3MjktMTQ5Ny00M2Y0LThmZjItYTA2ZWQ1YzlmZWE1",
    "provider": "ARD",
    "channel": "Das Erste",
@@ -63,6 +100,19 @@
    "umbrella": false,
    "start": "2027-01-03T15:00:00.000Z",
    "url": "https://www.ardmediathek.de/video/Y3JpZDovL3Nwb3J0c2NoYXUuZGUvMWNhNDY3MjktMTQ5Ny00M2Y0LThmZjItYTA2ZWQ1YzlmZWE1"
+  },
+  {
+   "id": "ard-stream-Y3JpZDovL3Nwb3J0c2NoYXUuZGUvYmJlNjhlMDktNWU0Yi00YWViLWI2NjItYWJjMTFmZTFkZWJk",
+   "provider": "ARD",
+   "channel": "Das Erste",
+   "title": "Skiathlon der Frauen in Val di Fiemme",
+   "sport": "langlauf",
+   "sports": [
+    "langlauf"
+   ],
+   "umbrella": false,
+   "start": "2027-01-08T12:00:00.000Z",
+   "url": "https://www.ardmediathek.de/video/Y3JpZDovL3Nwb3J0c2NoYXUuZGUvYmJlNjhlMDktNWU0Yi00YWViLWI2NjItYWJjMTFmZTFkZWJk"
   },
   {
    "id": "ard-stream-Y3JpZDovL3Nwb3J0c2NoYXUuZGUvZDRmMDM5NjMtOGI3NS00NTMyLWI3Y2MtOGNmMWVmZmFmM2Y5",
@@ -103,6 +153,19 @@
    "umbrella": false,
    "start": "2027-01-09T13:30:00.000Z",
    "url": "https://www.ardmediathek.de/video/Y3JpZDovL3Nwb3J0c2NoYXUuZGUvYzM5OGY0NTItYjFlNi00NjIxLTgxMWEtMGJlZmRlZGUwMGZk"
+  },
+  {
+   "id": "ard-stream-Y3JpZDovL3Nwb3J0c2NoYXUuZGUvNzAzYTU1MWQtMzkwYi00MzEwLWE0MWEtZDMzOTMyMmM1YmEy",
+   "provider": "ARD",
+   "channel": "Das Erste",
+   "title": "Parallel-Riesenslalom in Scuol",
+   "sport": "ski-alpin",
+   "sports": [
+    "ski-alpin"
+   ],
+   "umbrella": false,
+   "start": "2027-01-09T12:30:00.000Z",
+   "url": "https://www.ardmediathek.de/video/Y3JpZDovL3Nwb3J0c2NoYXUuZGUvNzAzYTU1MWQtMzkwYi00MzEwLWE0MWEtZDMzOTMyMmM1YmEy"
   },
   {
    "id": "ard-stream-Y3JpZDovL3Nwb3J0c2NoYXUuZGUvM2IxZjY2MWItZjhiNS00ODU1LWE3YmEtM2FkYzlkZTc4OTdh",
@@ -154,6 +217,19 @@
    "umbrella": false,
    "start": "2027-01-10T09:45:00.000Z",
    "url": "https://www.ardmediathek.de/video/Y3JpZDovL3Nwb3J0c2NoYXUuZGUvNDIxMWIyNjItMDI2Yi00YmFkLTgzMTMtMjUyMTg5MjI4YTVm"
+  },
+  {
+   "id": "ard-stream-Y3JpZDovL3Nwb3J0c2NoYXUuZGUvMWUwNTU0ZjUtZjcyYy00NzRiLTkwMjItZmEwYjY2ZmU2MTlj",
+   "provider": "ARD",
+   "channel": "Das Erste",
+   "title": "Super-G der Frauen in Val di Fassa",
+   "sport": "ski-alpin",
+   "sports": [
+    "ski-alpin"
+   ],
+   "umbrella": false,
+   "start": "2027-01-10T10:30:00.000Z",
+   "url": "https://www.ardmediathek.de/video/Y3JpZDovL3Nwb3J0c2NoYXUuZGUvMWUwNTU0ZjUtZjcyYy00NzRiLTkwMjItZmEwYjY2ZmU2MTlj"
   },
   {
    "id": "ard-stream-Y3JpZDovL3Nwb3J0c2NoYXUuZGUvNzYyYjk0MTEtODdiOS00YzI2LTlkNjUtODczNjhhMTdkNTEw",

@@ -1,5 +1,5 @@
 {
- "fetchedAt": "2026-12-29T09:30:04.657Z",
+ "fetchedAt": "2026-12-29T17:58:09.586Z",
  "items": [
   {
    "id": "srf-2026-12-28T09:40:00+01:00-SRF zwei",
@@ -104,19 +104,19 @@
    "geoBlocked": true
   },
   {
-   "id": "srf-2026-12-29T17:40:00+01:00-SRF zwei",
+   "id": "srf-2026-12-29T18:00:00+01:00-SRF zwei",
    "provider": "SRF",
    "channel": "SRF zwei",
    "program": "Skispringen – Vierschanzentournee Männer",
    "sport": "skispringen",
-   "start": "2026-12-29T16:40:00.000Z",
+   "start": "2026-12-29T17:00:00.000Z",
    "approx": false,
    "title": "Vierschanzentournee Männer",
    "details": "",
    "venue": "",
    "summary": false,
-   "blockStart": "2026-12-29T16:40:00.000Z",
-   "blockEnd": "2026-12-29T17:30:00.000Z",
+   "blockStart": "2026-12-29T17:00:00.000Z",
+   "blockEnd": "2026-12-29T17:55:00.000Z",
    "streamUrl": "https://www.srf.ch/play/tv/live?tvLiveId=c49c1d64-9f60-0001-1c36-43c288c01a10",
    "geoBlocked": true
   },
