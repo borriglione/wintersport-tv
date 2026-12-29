@@ -1,5 +1,5 @@
 {
- "fetchedAt": "2026-12-28T16:46:56.680Z",
+ "fetchedAt": "2026-12-29T01:49:41.306Z",
  "items": [
   {
    "id": "fis-AL131578",
@@ -58,34 +58,6 @@
    "tags": []
   },
   {
-   "id": "fis-AL131580",
-   "source": "fis",
-   "sport": "ski-alpin",
-   "series": "Weltcup",
-   "discipline": "Slalom",
-   "disciplineEn": "Slalom",
-   "gender": "Männer",
-   "venue": "Levi",
-   "country": "FIN",
-   "start": "2026-11-15T09:00:00Z",
-   "timeKnown": true,
-   "localTimes": [
-    {
-     "label": "Run 1",
-     "time": "11:00"
-    },
-    {
-     "label": "Run 2",
-     "time": "14:00"
-    }
-   ],
-   "cancelled": false,
-   "note": "",
-   "minor": false,
-   "url": "https://www.fis-ski.com/DB/general/results.html?seasoncode=2027&sectorcode=AL&raceid=131580",
-   "tags": []
-  },
-  {
    "id": "fis-AL131579",
    "source": "fis",
    "sport": "ski-alpin",
@@ -114,31 +86,31 @@
    "tags": []
   },
   {
-   "id": "fis-AL131582",
+   "id": "fis-AL131580",
    "source": "fis",
    "sport": "ski-alpin",
    "series": "Weltcup",
    "discipline": "Slalom",
    "disciplineEn": "Slalom",
    "gender": "Männer",
-   "venue": "Gurgl",
-   "country": "AUT",
-   "start": "2026-11-22T09:30:00Z",
+   "venue": "Levi",
+   "country": "FIN",
+   "start": "2026-11-15T09:00:00Z",
    "timeKnown": true,
    "localTimes": [
     {
      "label": "Run 1",
-     "time": "10:30"
+     "time": "11:00"
     },
     {
      "label": "Run 2",
-     "time": "13:30"
+     "time": "14:00"
     }
    ],
    "cancelled": false,
    "note": "",
    "minor": false,
-   "url": "https://www.fis-ski.com/DB/general/results.html?seasoncode=2027&sectorcode=AL&raceid=131582",
+   "url": "https://www.fis-ski.com/DB/general/results.html?seasoncode=2027&sectorcode=AL&raceid=131580",
    "tags": []
   },
   {
@@ -167,6 +139,34 @@
    "note": "",
    "minor": false,
    "url": "https://www.fis-ski.com/DB/general/results.html?seasoncode=2027&sectorcode=AL&raceid=131581",
+   "tags": []
+  },
+  {
+   "id": "fis-AL131582",
+   "source": "fis",
+   "sport": "ski-alpin",
+   "series": "Weltcup",
+   "discipline": "Slalom",
+   "disciplineEn": "Slalom",
+   "gender": "Männer",
+   "venue": "Gurgl",
+   "country": "AUT",
+   "start": "2026-11-22T09:30:00Z",
+   "timeKnown": true,
+   "localTimes": [
+    {
+     "label": "Run 1",
+     "time": "10:30"
+    },
+    {
+     "label": "Run 2",
+     "time": "13:30"
+    }
+   ],
+   "cancelled": false,
+   "note": "",
+   "minor": false,
+   "url": "https://www.fis-ski.com/DB/general/results.html?seasoncode=2027&sectorcode=AL&raceid=131582",
    "tags": []
   },
   {
@@ -233,7 +233,7 @@
    "discipline": "Super-G",
    "disciplineEn": "Super G",
    "gender": "Männer",
-   "venue": "Copper Mountain, CO",
+   "venue": "Cancelled: rescheduled to Wengen 14.01.2027 - Copper Mountain, CO",
    "country": "USA",
    "start": "2026-11-28T19:30:00Z",
    "timeKnown": true,
@@ -243,8 +243,8 @@
      "time": "12:30"
     }
    ],
-   "cancelled": false,
-   "note": "",
+   "cancelled": true,
+   "note": "verlegt: Wengen 14.01.2027",
    "minor": false,
    "url": "https://www.fis-ski.com/DB/general/results.html?seasoncode=2027&sectorcode=AL&raceid=131697",
    "tags": []
@@ -275,6 +275,30 @@
    "note": "",
    "minor": false,
    "url": "https://www.fis-ski.com/DB/general/results.html?seasoncode=2027&sectorcode=AL&raceid=131698",
+   "tags": []
+  },
+  {
+   "id": "fis-AL131703",
+   "source": "fis",
+   "sport": "ski-alpin",
+   "series": "Weltcup",
+   "discipline": "Abfahrt",
+   "disciplineEn": "Downhill",
+   "gender": "Männer",
+   "venue": "Beaver Creek",
+   "country": "USA",
+   "start": "2026-12-04T18:00:00Z",
+   "timeKnown": true,
+   "localTimes": [
+    {
+     "label": "Run 1",
+     "time": "11:00"
+    }
+   ],
+   "cancelled": false,
+   "note": "",
+   "minor": false,
+   "url": "https://www.fis-ski.com/DB/general/results.html?seasoncode=2027&sectorcode=AL&raceid=131703",
    "tags": []
   },
   {
@@ -327,30 +351,6 @@
    "note": "",
    "minor": false,
    "url": "https://www.fis-ski.com/DB/general/results.html?seasoncode=2027&sectorcode=AL&raceid=131704",
-   "tags": []
-  },
-  {
-   "id": "fis-AL131703",
-   "source": "fis",
-   "sport": "ski-alpin",
-   "series": "Weltcup",
-   "discipline": "Abfahrt",
-   "disciplineEn": "Downhill",
-   "gender": "Männer",
-   "venue": "Beaver Creek",
-   "country": "USA",
-   "start": "2026-12-04T18:00:00Z",
-   "timeKnown": true,
-   "localTimes": [
-    {
-     "label": "Run 1",
-     "time": "11:00"
-    }
-   ],
-   "cancelled": false,
-   "note": "",
-   "minor": false,
-   "url": "https://www.fis-ski.com/DB/general/results.html?seasoncode=2027&sectorcode=AL&raceid=131703",
    "tags": []
   },
   {
@@ -562,6 +562,30 @@
    "tags": []
   },
   {
+   "id": "fis-AL131712",
+   "source": "fis",
+   "sport": "ski-alpin",
+   "series": "Weltcup",
+   "discipline": "Abfahrt",
+   "disciplineEn": "Downhill",
+   "gender": "Männer",
+   "venue": "Cancelled: rescheduled to Saalbach 26.02.2027 - Val Gardena-Groeden Südtirol",
+   "country": "ITA",
+   "start": "2026-12-19T12:30:00Z",
+   "timeKnown": true,
+   "localTimes": [
+    {
+     "label": "Run 1",
+     "time": "13:30"
+    }
+   ],
+   "cancelled": true,
+   "note": "verlegt: Saalbach 26.02.2027",
+   "minor": false,
+   "url": "https://www.fis-ski.com/DB/general/results.html?seasoncode=2027&sectorcode=AL&raceid=131712",
+   "tags": []
+  },
+  {
    "id": "fis-AL135921",
    "source": "fis",
    "sport": "ski-alpin",
@@ -583,30 +607,6 @@
    "note": "",
    "minor": false,
    "url": "https://www.fis-ski.com/DB/general/results.html?seasoncode=2027&sectorcode=AL&raceid=135921",
-   "tags": []
-  },
-  {
-   "id": "fis-AL131712",
-   "source": "fis",
-   "sport": "ski-alpin",
-   "series": "Weltcup",
-   "discipline": "Abfahrt",
-   "disciplineEn": "Downhill",
-   "gender": "Männer",
-   "venue": "Cancelled - Val Gardena-Groeden Südtirol",
-   "country": "ITA",
-   "start": "2026-12-19T12:30:00Z",
-   "timeKnown": true,
-   "localTimes": [
-    {
-     "label": "Run 1",
-     "time": "13:30"
-    }
-   ],
-   "cancelled": true,
-   "note": "",
-   "minor": false,
-   "url": "https://www.fis-ski.com/DB/general/results.html?seasoncode=2027&sectorcode=AL&raceid=131712",
    "tags": []
   },
   {
@@ -822,30 +822,6 @@
    "tags": []
   },
   {
-   "id": "fis-AL131839",
-   "source": "fis",
-   "sport": "ski-alpin",
-   "series": "Weltcup",
-   "discipline": "Super-G",
-   "disciplineEn": "Super G",
-   "gender": "Männer",
-   "venue": "Bormio",
-   "country": "ITA",
-   "start": "2026-12-29T10:30:00Z",
-   "timeKnown": true,
-   "localTimes": [
-    {
-     "label": "Run 1",
-     "time": "11:30"
-    }
-   ],
-   "cancelled": false,
-   "note": "",
-   "minor": false,
-   "url": "https://www.fis-ski.com/DB/general/results.html?seasoncode=2027&sectorcode=AL&raceid=131839",
-   "tags": []
-  },
-  {
    "id": "fis-AL131838",
    "source": "fis",
    "sport": "ski-alpin",
@@ -870,31 +846,27 @@
    "tags": []
   },
   {
-   "id": "fis-AL131608",
+   "id": "fis-AL131839",
    "source": "fis",
    "sport": "ski-alpin",
    "series": "Weltcup",
-   "discipline": "Riesenslalom",
-   "disciplineEn": "Giant Slalom",
-   "gender": "Frauen",
-   "venue": "Dachstein West / Gosau",
-   "country": "AUT",
-   "start": "2026-12-28T09:00:00Z",
+   "discipline": "Super-G",
+   "disciplineEn": "Super G",
+   "gender": "Männer",
+   "venue": "Bormio",
+   "country": "ITA",
+   "start": "2026-12-29T10:30:00Z",
    "timeKnown": true,
    "localTimes": [
     {
      "label": "Run 1",
-     "time": "10:00"
-    },
-    {
-     "label": "Run 2",
-     "time": "13:00"
+     "time": "11:30"
     }
    ],
    "cancelled": false,
    "note": "",
    "minor": false,
-   "url": "https://www.fis-ski.com/DB/general/results.html?seasoncode=2027&sectorcode=AL&raceid=131608",
+   "url": "https://www.fis-ski.com/DB/general/results.html?seasoncode=2027&sectorcode=AL&raceid=131839",
    "tags": []
   },
   {
@@ -923,6 +895,34 @@
    "note": "",
    "minor": false,
    "url": "https://www.fis-ski.com/DB/general/results.html?seasoncode=2027&sectorcode=AL&raceid=131609",
+   "tags": []
+  },
+  {
+   "id": "fis-AL131608",
+   "source": "fis",
+   "sport": "ski-alpin",
+   "series": "Weltcup",
+   "discipline": "Riesenslalom",
+   "disciplineEn": "Giant Slalom",
+   "gender": "Frauen",
+   "venue": "Dachstein West / Gosau",
+   "country": "AUT",
+   "start": "2026-12-28T09:00:00Z",
+   "timeKnown": true,
+   "localTimes": [
+    {
+     "label": "Run 1",
+     "time": "10:00"
+    },
+    {
+     "label": "Run 2",
+     "time": "13:00"
+    }
+   ],
+   "cancelled": false,
+   "note": "",
+   "minor": false,
+   "url": "https://www.fis-ski.com/DB/general/results.html?seasoncode=2027&sectorcode=AL&raceid=131608",
    "tags": []
   },
   {
@@ -1086,34 +1086,6 @@
    "tags": []
   },
   {
-   "id": "fis-AL131719",
-   "source": "fis",
-   "sport": "ski-alpin",
-   "series": "Weltcup",
-   "discipline": "Slalom",
-   "disciplineEn": "Slalom",
-   "gender": "Männer",
-   "venue": "Adelboden",
-   "country": "SUI",
-   "start": "2027-01-10T09:30:00Z",
-   "timeKnown": true,
-   "localTimes": [
-    {
-     "label": "Run 1",
-     "time": "10:30"
-    },
-    {
-     "label": "Run 2",
-     "time": "13:30"
-    }
-   ],
-   "cancelled": false,
-   "note": "",
-   "minor": false,
-   "url": "https://www.fis-ski.com/DB/general/results.html?seasoncode=2027&sectorcode=AL&raceid=131719",
-   "tags": []
-  },
-  {
    "id": "fis-AL131718",
    "source": "fis",
    "sport": "ski-alpin",
@@ -1142,6 +1114,34 @@
    "tags": []
   },
   {
+   "id": "fis-AL131719",
+   "source": "fis",
+   "sport": "ski-alpin",
+   "series": "Weltcup",
+   "discipline": "Slalom",
+   "disciplineEn": "Slalom",
+   "gender": "Männer",
+   "venue": "Adelboden",
+   "country": "SUI",
+   "start": "2027-01-10T09:30:00Z",
+   "timeKnown": true,
+   "localTimes": [
+    {
+     "label": "Run 1",
+     "time": "10:30"
+    },
+    {
+     "label": "Run 2",
+     "time": "13:30"
+    }
+   ],
+   "cancelled": false,
+   "note": "",
+   "minor": false,
+   "url": "https://www.fis-ski.com/DB/general/results.html?seasoncode=2027&sectorcode=AL&raceid=131719",
+   "tags": []
+  },
+  {
    "id": "fis-AL131723",
    "source": "fis",
    "sport": "ski-alpin",
@@ -1163,6 +1163,49 @@
    "note": "",
    "minor": false,
    "url": "https://www.fis-ski.com/DB/general/results.html?seasoncode=2027&sectorcode=AL&raceid=131723",
+   "tags": []
+  },
+  {
+   "id": "fis-AL135967",
+   "source": "fis",
+   "sport": "ski-alpin",
+   "series": "Weltcup",
+   "discipline": "Super-G",
+   "disciplineEn": "Super G",
+   "gender": "Männer",
+   "venue": "Wengen",
+   "country": "SUI",
+   "start": "2027-01-14T00:00:00Z",
+   "timeKnown": false,
+   "localTimes": [],
+   "cancelled": false,
+   "note": "",
+   "minor": false,
+   "url": "https://www.fis-ski.com/DB/general/results.html?seasoncode=2027&sectorcode=AL&raceid=135967",
+   "tags": []
+  },
+  {
+   "id": "fis-AL131724",
+   "source": "fis",
+   "sport": "ski-alpin",
+   "series": "Weltcup",
+   "discipline": "Abfahrt",
+   "disciplineEn": "Downhill",
+   "gender": "Männer",
+   "venue": "Wengen",
+   "country": "SUI",
+   "start": "2027-01-16T11:30:00Z",
+   "timeKnown": true,
+   "localTimes": [
+    {
+     "label": "Run 1",
+     "time": "12:30"
+    }
+   ],
+   "cancelled": false,
+   "note": "",
+   "minor": false,
+   "url": "https://www.fis-ski.com/DB/general/results.html?seasoncode=2027&sectorcode=AL&raceid=131724",
    "tags": []
   },
   {
@@ -1191,30 +1234,6 @@
    "note": "",
    "minor": false,
    "url": "https://www.fis-ski.com/DB/general/results.html?seasoncode=2027&sectorcode=AL&raceid=131725",
-   "tags": []
-  },
-  {
-   "id": "fis-AL131724",
-   "source": "fis",
-   "sport": "ski-alpin",
-   "series": "Weltcup",
-   "discipline": "Abfahrt",
-   "disciplineEn": "Downhill",
-   "gender": "Männer",
-   "venue": "Wengen",
-   "country": "SUI",
-   "start": "2027-01-16T11:30:00Z",
-   "timeKnown": true,
-   "localTimes": [
-    {
-     "label": "Run 1",
-     "time": "12:30"
-    }
-   ],
-   "cancelled": false,
-   "note": "",
-   "minor": false,
-   "url": "https://www.fis-ski.com/DB/general/results.html?seasoncode=2027&sectorcode=AL&raceid=131724",
    "tags": []
   },
   {
@@ -1738,6 +1757,49 @@
    "tags": []
   },
   {
+   "id": "fis-AL135968",
+   "source": "fis",
+   "sport": "ski-alpin",
+   "series": "Weltcup",
+   "discipline": "Abfahrt",
+   "disciplineEn": "Downhill",
+   "gender": "Männer",
+   "venue": "Saalbach",
+   "country": "AUT",
+   "start": "2027-02-26T00:00:00Z",
+   "timeKnown": false,
+   "localTimes": [],
+   "cancelled": false,
+   "note": "",
+   "minor": false,
+   "url": "https://www.fis-ski.com/DB/general/results.html?seasoncode=2027&sectorcode=AL&raceid=135968",
+   "tags": []
+  },
+  {
+   "id": "fis-AL131742",
+   "source": "fis",
+   "sport": "ski-alpin",
+   "series": "Weltcup",
+   "discipline": "Super-G",
+   "disciplineEn": "Super G",
+   "gender": "Männer",
+   "venue": "Saalbach",
+   "country": "AUT",
+   "start": "2027-02-28T10:30:00Z",
+   "timeKnown": true,
+   "localTimes": [
+    {
+     "label": "Run 1",
+     "time": "11:30"
+    }
+   ],
+   "cancelled": false,
+   "note": "",
+   "minor": false,
+   "url": "https://www.fis-ski.com/DB/general/results.html?seasoncode=2027&sectorcode=AL&raceid=131742",
+   "tags": []
+  },
+  {
    "id": "fis-AL131677",
    "source": "fis",
    "sport": "ski-alpin",
@@ -1783,30 +1845,6 @@
    "note": "",
    "minor": false,
    "url": "https://www.fis-ski.com/DB/general/results.html?seasoncode=2027&sectorcode=AL&raceid=131741",
-   "tags": []
-  },
-  {
-   "id": "fis-AL131742",
-   "source": "fis",
-   "sport": "ski-alpin",
-   "series": "Weltcup",
-   "discipline": "Super-G",
-   "disciplineEn": "Super G",
-   "gender": "Männer",
-   "venue": "Saalbach",
-   "country": "AUT",
-   "start": "2027-02-28T10:30:00Z",
-   "timeKnown": true,
-   "localTimes": [
-    {
-     "label": "Run 1",
-     "time": "11:30"
-    }
-   ],
-   "cancelled": false,
-   "note": "",
-   "minor": false,
-   "url": "https://www.fis-ski.com/DB/general/results.html?seasoncode=2027&sectorcode=AL&raceid=131742",
    "tags": []
   },
   {
@@ -1914,30 +1952,6 @@
    "tags": []
   },
   {
-   "id": "fis-AL131684",
-   "source": "fis",
-   "sport": "ski-alpin",
-   "series": "Weltcup",
-   "discipline": "Super-G",
-   "disciplineEn": "Super G",
-   "gender": "Frauen",
-   "venue": "Kvitfjell",
-   "country": "NOR",
-   "start": "2027-03-13T10:00:00Z",
-   "timeKnown": true,
-   "localTimes": [
-    {
-     "label": "Run 1",
-     "time": "11:00"
-    }
-   ],
-   "cancelled": false,
-   "note": "",
-   "minor": false,
-   "url": "https://www.fis-ski.com/DB/general/results.html?seasoncode=2027&sectorcode=AL&raceid=131684",
-   "tags": []
-  },
-  {
    "id": "fis-AL131683",
    "source": "fis",
    "sport": "ski-alpin",
@@ -1962,31 +1976,27 @@
    "tags": []
   },
   {
-   "id": "fis-AL131748",
+   "id": "fis-AL131684",
    "source": "fis",
    "sport": "ski-alpin",
    "series": "Weltcup",
-   "discipline": "Riesenslalom",
-   "disciplineEn": "Giant Slalom",
-   "gender": "Männer",
-   "venue": "Are",
-   "country": "SWE",
-   "start": "2027-03-13T08:30:00Z",
+   "discipline": "Super-G",
+   "disciplineEn": "Super G",
+   "gender": "Frauen",
+   "venue": "Kvitfjell",
+   "country": "NOR",
+   "start": "2027-03-13T10:00:00Z",
    "timeKnown": true,
    "localTimes": [
     {
      "label": "Run 1",
-     "time": "09:30"
-    },
-    {
-     "label": "Run 2",
-     "time": "13:00"
+     "time": "11:00"
     }
    ],
    "cancelled": false,
    "note": "",
    "minor": false,
-   "url": "https://www.fis-ski.com/DB/general/results.html?seasoncode=2027&sectorcode=AL&raceid=131748",
+   "url": "https://www.fis-ski.com/DB/general/results.html?seasoncode=2027&sectorcode=AL&raceid=131684",
    "tags": []
   },
   {
@@ -2015,6 +2025,34 @@
    "note": "",
    "minor": false,
    "url": "https://www.fis-ski.com/DB/general/results.html?seasoncode=2027&sectorcode=AL&raceid=131749",
+   "tags": []
+  },
+  {
+   "id": "fis-AL131748",
+   "source": "fis",
+   "sport": "ski-alpin",
+   "series": "Weltcup",
+   "discipline": "Riesenslalom",
+   "disciplineEn": "Giant Slalom",
+   "gender": "Männer",
+   "venue": "Are",
+   "country": "SWE",
+   "start": "2027-03-13T08:30:00Z",
+   "timeKnown": true,
+   "localTimes": [
+    {
+     "label": "Run 1",
+     "time": "09:30"
+    },
+    {
+     "label": "Run 2",
+     "time": "13:00"
+    }
+   ],
+   "cancelled": false,
+   "note": "",
+   "minor": false,
+   "url": "https://www.fis-ski.com/DB/general/results.html?seasoncode=2027&sectorcode=AL&raceid=131748",
    "tags": []
   },
   {

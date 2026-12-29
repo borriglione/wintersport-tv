@@ -1,19 +1,6 @@
 {
- "fetchedAt": "2026-12-28T16:47:58.181Z",
+ "fetchedAt": "2026-12-29T01:50:44.953Z",
  "items": [
-  {
-   "id": "zdf-stream-live-livestream-relive-wintersport-28-dezember-2026-ski-alpin-vierschanzentournee-100",
-   "provider": "ZDF",
-   "channel": "ZDF",
-   "title": "Ski Alpin und 4-Schanzentournee Frauen/Männer",
-   "sport": "skispringen",
-   "sports": [
-    "skispringen"
-   ],
-   "umbrella": false,
-   "start": "2026-12-28T10:15:00.000Z",
-   "url": "https://www.zdf.de/video/livestreams/wintersport-biathlon-ski-alpin-skispringen-liveticker-ergebnisse-zeitplan-livestream-100/live-livestream-relive-wintersport-28-dezember-2026-ski-alpin-vierschanzentournee-100"
-  },
   {
    "id": "zdf-stream-livestream-live-ski-alpin-slalom-frauen-1-lauf-gosau-29-dezember-2026-100",
    "provider": "ZDF",
@@ -184,6 +171,56 @@
    "url": "https://www.zdf.de/video/livestreams/wintersport-biathlon-ski-alpin-skispringen-liveticker-ergebnisse-zeitplan-livestream-100/livestream-vierschanzentournee-skispringen-bischofshofen-6-januar-2027-100"
   },
   {
+   "id": "zdf-stream-relive-skispringen-maenner-vierschanzentournee-qualifikation-oberstdorf-28-12-2026-100",
+   "provider": "ZDF",
+   "channel": "ZDF",
+   "title": "Vierschanzentournee Qualifikation der Männer in Oberstdorf",
+   "sport": "skispringen",
+   "sports": [
+    "skispringen"
+   ],
+   "umbrella": false,
+   "start": "2026-12-28T18:12:00.000Z",
+   "url": "https://www.zdf.de/video/livestreams/wintersport-biathlon-ski-alpin-skispringen-liveticker-ergebnisse-zeitplan-livestream-100/relive-skispringen-maenner-vierschanzentournee-qualifikation-oberstdorf-28-12-2026-100"
+  },
+  {
+   "id": "zdf-stream-relive-skispringen-frauen-vierschanzentournee-oberstdorf-28-12-2026-100",
+   "provider": "ZDF",
+   "channel": "ZDF",
+   "title": "4-Schanzen: Das Frauen-Springen in Oberstdorf",
+   "sport": "skispringen",
+   "sports": [
+    "skispringen"
+   ],
+   "umbrella": false,
+   "start": "2026-12-28T17:38:00.000Z",
+   "url": "https://www.zdf.de/video/livestreams/wintersport-biathlon-ski-alpin-skispringen-liveticker-ergebnisse-zeitplan-livestream-100/relive-skispringen-frauen-vierschanzentournee-oberstdorf-28-12-2026-100"
+  },
+  {
+   "id": "zdf-stream-skispringen-frauen-vierschanzentournee-highlights-oberstdorf-28-12-2026-100",
+   "provider": "ZDF",
+   "channel": "ZDF",
+   "title": "Tournee-Premiere: Freitag stark, Kvandal siegt",
+   "sport": null,
+   "sports": [],
+   "umbrella": false,
+   "start": "2026-12-28T17:13:00.000Z",
+   "url": "https://www.zdf.de/video/livestreams/wintersport-biathlon-ski-alpin-skispringen-liveticker-ergebnisse-zeitplan-livestream-100/skispringen-frauen-vierschanzentournee-highlights-oberstdorf-28-12-2026-100"
+  },
+  {
+   "id": "zdf-stream-skispringen-russen-rueckkehr-neutrale-athleten-100",
+   "provider": "ZDF",
+   "channel": "ZDF",
+   "title": "Russen zurück bei der Vierschanzentournee",
+   "sport": "skispringen",
+   "sports": [
+    "skispringen"
+   ],
+   "umbrella": false,
+   "start": "2026-12-28T17:05:00.000Z",
+   "url": "https://www.zdf.de/video/livestreams/wintersport-biathlon-ski-alpin-skispringen-liveticker-ergebnisse-zeitplan-livestream-100/skispringen-russen-rueckkehr-neutrale-athleten-100"
+  },
+  {
    "id": "zdf-stream-entwicklung-skispringen-frauen-28-12-2026-100",
    "provider": "ZDF",
    "channel": "ZDF",
@@ -200,7 +237,7 @@
    "id": "zdf-stream-ski-alpin-abfahrt-maenner-highlights-bormio-28-12-2026-100",
    "provider": "ZDF",
    "channel": "ZDF",
-   "title": "Bormio: Jocher stark, Odermatt siegt",
+   "title": "Bormio: Odermatt rockt die Stelvio, Jocher gut",
    "sport": null,
    "sports": [],
    "umbrella": false,
@@ -343,6 +380,19 @@
    "url": "https://www.zdf.de/video/livestreams/wintersport-biathlon-ski-alpin-skispringen-liveticker-ergebnisse-zeitplan-livestream-100/livestream-live-riesenslalom-frauen-gosau-1-lauf-28-dezember-2026-100"
   },
   {
+   "id": "zdf-stream-live-livestream-relive-wintersport-28-dezember-2026-ski-alpin-vierschanzentournee-100",
+   "provider": "ZDF",
+   "channel": "ZDF",
+   "title": "Ski Alpin und 4-Schanzentournee Frauen/Männer",
+   "sport": "skispringen",
+   "sports": [
+    "skispringen"
+   ],
+   "umbrella": false,
+   "start": "2026-12-28T10:15:00.000Z",
+   "url": "https://www.zdf.de/video/livestreams/wintersport-biathlon-ski-alpin-skispringen-liveticker-ergebnisse-zeitplan-livestream-100/live-livestream-relive-wintersport-28-dezember-2026-ski-alpin-vierschanzentournee-100"
+  },
+  {
    "id": "zdf-stream-ski-alpin-drohne-riesenslalom-beaver-creek-100",
    "provider": "ZDF",
    "channel": "ZDF",
@@ -378,84 +428,6 @@
    "umbrella": false,
    "start": "2026-12-06T17:48:00.000Z",
    "url": "https://www.zdf.de/video/livestreams/wintersport-biathlon-ski-alpin-skispringen-liveticker-ergebnisse-zeitplan-livestream-100/relive-skispringen-maenner-wisla-100"
-  },
-  {
-   "id": "zdf-stream-viererbob-highlights-innsbruck-francesco-friedrich-100",
-   "provider": "ZDF",
-   "channel": "ZDF",
-   "title": "Viererbob: Showdown im Eiskanal von Innsbruck",
-   "sport": "bob",
-   "sports": [
-    "bob"
-   ],
-   "umbrella": false,
-   "start": "2026-12-06T17:20:00.000Z",
-   "url": "https://www.zdf.de/video/livestreams/wintersport-biathlon-ski-alpin-skispringen-liveticker-ergebnisse-zeitplan-livestream-100/viererbob-highlights-innsbruck-francesco-friedrich-100"
-  },
-  {
-   "id": "zdf-stream-relive-biathlon-staffel-maenner-hochfilzen-100",
-   "provider": "ZDF",
-   "channel": "ZDF",
-   "title": "Relive: Biathlon, Männer-Staffel vom 6. Dezember ",
-   "sport": "biathlon",
-   "sports": [
-    "biathlon"
-   ],
-   "umbrella": false,
-   "start": "2026-12-06T15:43:00.000Z",
-   "url": "https://www.zdf.de/video/livestreams/wintersport-biathlon-ski-alpin-skispringen-liveticker-ergebnisse-zeitplan-livestream-100/relive-biathlon-staffel-maenner-hochfilzen-100"
-  },
-  {
-   "id": "zdf-stream-skispringen-maenner-wisla-domen-prevc-disqualifikation-100",
-   "provider": "ZDF",
-   "channel": "ZDF",
-   "title": "Skispringen: Gelb-Rot für Domen Prevc",
-   "sport": "skispringen",
-   "sports": [
-    "skispringen"
-   ],
-   "umbrella": false,
-   "start": "2026-12-06T15:25:00.000Z",
-   "url": "https://www.zdf.de/video/livestreams/wintersport-biathlon-ski-alpin-skispringen-liveticker-ergebnisse-zeitplan-livestream-100/skispringen-maenner-wisla-domen-prevc-disqualifikation-100"
-  },
-  {
-   "id": "zdf-stream-biathlon-staffel-maenner-highlights-hochfilzen-100",
-   "provider": "ZDF",
-   "channel": "ZDF",
-   "title": "Biathlon: Staffel-Krimi bei den Männern",
-   "sport": "biathlon",
-   "sports": [
-    "biathlon"
-   ],
-   "umbrella": false,
-   "start": "2026-12-06T14:34:00.000Z",
-   "url": "https://www.zdf.de/video/livestreams/wintersport-biathlon-ski-alpin-skispringen-liveticker-ergebnisse-zeitplan-livestream-100/biathlon-staffel-maenner-highlights-hochfilzen-100"
-  },
-  {
-   "id": "zdf-stream-randtreffer-biathlon-100",
-   "provider": "ZDF",
-   "channel": "ZDF",
-   "title": "Biathlon-Randtreffer: Krampus und Titanic",
-   "sport": "biathlon",
-   "sports": [
-    "biathlon"
-   ],
-   "umbrella": false,
-   "start": "2026-12-06T13:28:00.000Z",
-   "url": "https://www.zdf.de/video/livestreams/wintersport-biathlon-ski-alpin-skispringen-liveticker-ergebnisse-zeitplan-livestream-100/randtreffer-biathlon-100"
-  },
-  {
-   "id": "zdf-stream-relive-biathlon-staffel-frauen-hochfilzen-100",
-   "provider": "ZDF",
-   "channel": "ZDF",
-   "title": "Biathlon, Frauen-Staffel vom 6. Dezember 2026",
-   "sport": "biathlon",
-   "sports": [
-    "biathlon"
-   ],
-   "umbrella": false,
-   "start": "2026-12-06T12:57:00.000Z",
-   "url": "https://www.zdf.de/video/livestreams/wintersport-biathlon-ski-alpin-skispringen-liveticker-ergebnisse-zeitplan-livestream-100/relive-biathlon-staffel-frauen-hochfilzen-100"
   }
  ]
 }
