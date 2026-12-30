@@ -1,5 +1,5 @@
 {
- "fetchedAt": "2026-12-30T06:15:11.492Z",
+ "fetchedAt": "2026-12-30T14:17:14.644Z",
  "items": [
   {
    "id": "zdf-stream-livestream-live-biathlon-ski-alpin-langlauf-2-januar-2027-100",
@@ -130,6 +130,45 @@
    "umbrella": false,
    "start": "2027-01-06T15:10:00.000Z",
    "url": "https://www.zdf.de/video/livestreams/wintersport-biathlon-ski-alpin-skispringen-liveticker-ergebnisse-zeitplan-livestream-100/livestream-vierschanzentournee-skispringen-bischofshofen-6-januar-2027-100"
+  },
+  {
+   "id": "zdf-stream-livestream-live-para-ski-alpin-frauen-maenner-1-laeufe-feldberg-14-januar-2027-100",
+   "provider": "ZDF",
+   "channel": "ZDF",
+   "title": "Para Ski Alpin: Slalom Frauen/Männer, 1. Läufe am 14. Januar 2027",
+   "sport": "ski-alpin",
+   "sports": [
+    "ski-alpin"
+   ],
+   "umbrella": false,
+   "start": "2027-01-14T09:30:00.000Z",
+   "url": "https://www.zdf.de/video/livestreams/wintersport-biathlon-ski-alpin-skispringen-liveticker-ergebnisse-zeitplan-livestream-100/livestream-live-para-ski-alpin-frauen-maenner-1-laeufe-feldberg-14-januar-2027-100"
+  },
+  {
+   "id": "zdf-stream-livestream-live-para-ski-alpin-frauen-maenner-2-laeufe-feldberg-14-januar-2027-100",
+   "provider": "ZDF",
+   "channel": "ZDF",
+   "title": "Para Ski Alpin: Slalom Frauen/Männer, 2. Läufe am 14. Januar 2027",
+   "sport": "ski-alpin",
+   "sports": [
+    "ski-alpin"
+   ],
+   "umbrella": false,
+   "start": "2027-01-14T12:30:00.000Z",
+   "url": "https://www.zdf.de/video/livestreams/wintersport-biathlon-ski-alpin-skispringen-liveticker-ergebnisse-zeitplan-livestream-100/livestream-live-para-ski-alpin-frauen-maenner-2-laeufe-feldberg-14-januar-2027-100"
+  },
+  {
+   "id": "zdf-stream-livestream-live-biathlon-einzel-maenner-antholz-14-januar-2027-100",
+   "provider": "ZDF",
+   "channel": "ZDF",
+   "title": "Biathlon, Männer-Einzel in Antholz am 14. Januar 2027",
+   "sport": "biathlon",
+   "sports": [
+    "biathlon"
+   ],
+   "umbrella": false,
+   "start": "2027-01-14T13:05:00.000Z",
+   "url": "https://www.zdf.de/video/livestreams/wintersport-biathlon-ski-alpin-skispringen-liveticker-ergebnisse-zeitplan-livestream-100/livestream-live-biathlon-einzel-maenner-antholz-14-januar-2027-100"
   },
   {
    "id": "zdf-stream-skispringen-maenner-vierschanzentournee-oberstdorf-highlights-29-12-2026-100",

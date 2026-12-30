@@ -1,5 +1,5 @@
 {
- "fetchedAt": "2026-12-30T06:15:00.585Z",
+ "fetchedAt": "2026-12-30T14:17:04.092Z",
  "items": [
   {
    "sport": "ski-alpin",
@@ -1016,7 +1016,7 @@
    "title": "Einsitzer Frauen, 2. Lauf",
    "venue": "Altenberg",
    "summary": false,
-   "id": "zdf-100cba0d-4c45-43cb-ae42-83fade18d463-2027-01-16T15:55:00.000Z-rodeln",
+   "id": "zdf-7f5bfcf4-0404-49cb-a9fd-e63cab14f7ca-2027-01-16T15:55:00.000Z-rodeln",
    "provider": "ZDF",
    "channel": "ZDF",
    "program": "ZDFsportstudio live",
@@ -1035,7 +1035,7 @@
    "title": "Männer Team, 2. Durchgang",
    "venue": "Zakopane",
    "summary": false,
-   "id": "zdf-100cba0d-4c45-43cb-ae42-83fade18d463-2027-01-16T16:10:00.000Z-skispringen",
+   "id": "zdf-7f5bfcf4-0404-49cb-a9fd-e63cab14f7ca-2027-01-16T16:10:00.000Z-skispringen",
    "provider": "ZDF",
    "channel": "ZDF",
    "program": "ZDFsportstudio live",
@@ -1054,7 +1054,7 @@
    "title": "Frauen und Männer",
    "venue": "Dresden",
    "summary": true,
-   "id": "zdf-100cba0d-4c45-43cb-ae42-83fade18d463-2027-01-16T16:50:00.000Z-shorttrack",
+   "id": "zdf-7f5bfcf4-0404-49cb-a9fd-e63cab14f7ca-2027-01-16T16:50:00.000Z-shorttrack",
    "provider": "ZDF",
    "channel": "ZDF",
    "program": "ZDFsportstudio live",
