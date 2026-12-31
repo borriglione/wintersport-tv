@@ -1,5 +1,5 @@
 {
- "fetchedAt": "2026-12-31T02:39:01.570Z",
+ "fetchedAt": "2026-12-31T12:16:26.484Z",
  "items": [
   {
    "sport": "biathlon",
@@ -9,29 +9,10 @@
    "start": "2026-12-30T17:00:00.000Z",
    "approx": false,
    "header": "",
-   "title": "Biathlon auf Schalke, Massenstart",
-   "venue": "Gelsenkirchen",
+   "title": "Die Verfolgung beim Biathlon auf Schalke in voller Länge.",
+   "venue": "",
    "summary": false,
    "id": "ard-6afebb388c2a1b8be2b54d1d-2026-12-30T17:00:00.000Z-biathlon",
-   "provider": "ARD",
-   "channel": "Das Erste",
-   "program": "Sportschau",
-   "blockStart": "2026-12-30T17:00:00.000Z",
-   "blockEnd": "2026-12-30T19:00:00.000Z",
-   "streamUrl": "https://www.ardmediathek.de/sport-wintersport"
-  },
-  {
-   "sport": "biathlon",
-   "sports": [
-    "biathlon"
-   ],
-   "start": "2026-12-30T18:10:00.000Z",
-   "approx": true,
-   "header": "",
-   "title": "Biathlon auf Schalke, Verfolgung",
-   "venue": "Gelsenkirchen",
-   "summary": false,
-   "id": "ard-6afebb388c2a1b8be2b54d1d-2026-12-30T18:10:00.000Z-biathlon",
    "provider": "ARD",
    "channel": "Das Erste",
    "program": "Sportschau",
@@ -360,6 +341,44 @@
    "program": "Sportschau",
    "blockStart": "2027-01-06T13:00:00.000Z",
    "blockEnd": "2027-01-06T16:00:00.000Z",
+   "streamUrl": "https://www.ardmediathek.de/sport-wintersport"
+  },
+  {
+   "sport": "biathlon",
+   "sports": [
+    "biathlon"
+   ],
+   "start": "2027-01-07T13:00:00.000Z",
+   "approx": false,
+   "header": "Biathlon-Weltcup",
+   "title": "4 x 7,5 km Staffel Männer",
+   "venue": "Ruhpolding",
+   "summary": false,
+   "id": "ard-6b0956409423f759b54bcd84-2027-01-07T13:00:00.000Z-biathlon",
+   "provider": "ARD",
+   "channel": "Das Erste",
+   "program": "Sportschau",
+   "blockStart": "2027-01-07T13:00:00.000Z",
+   "blockEnd": "2027-01-07T15:00:00.000Z",
+   "streamUrl": "https://www.ardmediathek.de/sport-wintersport"
+  },
+  {
+   "sport": "biathlon",
+   "sports": [
+    "biathlon"
+   ],
+   "start": "2027-01-07T13:00:00.000Z",
+   "approx": false,
+   "header": "",
+   "title": "ca. 15: 40 Uhr: Ohne Gewehr - Leben nach dem Biathlon, Film von Christoph Nahr",
+   "venue": "",
+   "summary": false,
+   "id": "ard-6b0956409423f759b54bcd84-2027-01-07T13:00:00.000Z-biathlon",
+   "provider": "ARD",
+   "channel": "Das Erste",
+   "program": "Sportschau",
+   "blockStart": "2027-01-07T13:00:00.000Z",
+   "blockEnd": "2027-01-07T15:00:00.000Z",
    "streamUrl": "https://www.ardmediathek.de/sport-wintersport"
   }
  ]

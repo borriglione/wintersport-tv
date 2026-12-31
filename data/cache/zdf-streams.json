@@ -1,18 +1,31 @@
 {
- "fetchedAt": "2026-12-31T02:39:57.597Z",
+ "fetchedAt": "2026-12-31T12:17:04.324Z",
  "items": [
   {
    "id": "zdf-stream-livestream-live-biathlon-ski-alpin-langlauf-2-januar-2027-100",
    "provider": "ZDF",
    "channel": "ZDF",
-   "title": "Wintersport am 2. Januar 2027 mit Biathlon ",
+   "title": "Biathlon, Langlauf, Ski Alpin am 2. Januar 2027",
    "sport": "biathlon",
    "sports": [
     "biathlon"
    ],
-   "umbrella": true,
+   "umbrella": false,
    "start": "2027-01-02T08:50:00.000Z",
    "url": "https://www.zdf.de/video/livestreams/wintersport-biathlon-ski-alpin-skispringen-liveticker-ergebnisse-zeitplan-livestream-100/livestream-live-biathlon-ski-alpin-langlauf-2-januar-2027-100"
+  },
+  {
+   "id": "zdf-stream-livestream-live-ski-alpin-riesenslalom-maenner-1-lauf-kranjska-gora-2-januar-2027-100",
+   "provider": "ZDF",
+   "channel": "ZDF",
+   "title": "Männer-Riesenslalom in Kranjska Goraam 2. Januar, 1 Lauf",
+   "sport": "ski-alpin",
+   "sports": [
+    "ski-alpin"
+   ],
+   "umbrella": false,
+   "start": "2027-01-02T09:00:00.000Z",
+   "url": "https://www.zdf.de/video/livestreams/wintersport-biathlon-ski-alpin-skispringen-liveticker-ergebnisse-zeitplan-livestream-100/livestream-live-ski-alpin-riesenslalom-maenner-1-lauf-kranjska-gora-2-januar-2027-100"
   },
   {
    "id": "zdf-stream-livestream-live-langlauf-massenstart-frauen-2-januar-2027-100",

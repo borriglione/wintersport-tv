@@ -1,19 +1,6 @@
 {
- "fetchedAt": "2026-12-31T02:39:56.584Z",
+ "fetchedAt": "2026-12-31T12:17:03.100Z",
  "items": [
-  {
-   "id": "ard-stream-Y3JpZDovL3Nwb3J0c2NoYXUuZGUvZGIxMWQ4NmMtNjA3OS00NzVmLTkzN2ItNDc4ZTE4OGU1Mjgz",
-   "provider": "ARD",
-   "channel": "Das Erste",
-   "title": "Skispringen der Frauen",
-   "sport": "skispringen",
-   "sports": [
-    "skispringen"
-   ],
-   "umbrella": false,
-   "start": "2026-12-31T11:15:00.000Z",
-   "url": "https://www.ardmediathek.de/video/Y3JpZDovL3Nwb3J0c2NoYXUuZGUvZGIxMWQ4NmMtNjA3OS00NzVmLTkzN2ItNDc4ZTE4OGU1Mjgz"
-  },
   {
    "id": "ard-stream-Y3JpZDovL3Nwb3J0c2NoYXUuZGUvZTdhZjc3ODctYjhmYy00MTFhLWI2OTEtMTRlZmRjZjVlODIy",
    "provider": "ARD",
