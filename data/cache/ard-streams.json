@@ -1,19 +1,6 @@
 {
- "fetchedAt": "2026-12-31T12:17:03.100Z",
+ "fetchedAt": "2026-12-31T19:54:05.621Z",
  "items": [
-  {
-   "id": "ard-stream-Y3JpZDovL3Nwb3J0c2NoYXUuZGUvZTdhZjc3ODctYjhmYy00MTFhLWI2OTEtMTRlZmRjZjVlODIy",
-   "provider": "ARD",
-   "channel": "Das Erste",
-   "title": "Springen der Frauen und Quali der Männer in Garmisch-Partenkirchen",
-   "sport": "skispringen",
-   "sports": [
-    "skispringen"
-   ],
-   "umbrella": false,
-   "start": "2026-12-31T12:30:00.000Z",
-   "url": "https://www.ardmediathek.de/video/Y3JpZDovL3Nwb3J0c2NoYXUuZGUvZTdhZjc3ODctYjhmYy00MTFhLWI2OTEtMTRlZmRjZjVlODIy"
-  },
   {
    "id": "ard-stream-Y3JpZDovL3Nwb3J0c2NoYXUuZGUvYzg4NDEyYTItNjdmNi00M2JjLWIyZGItODYzOWJiNTQwZDBh",
    "provider": "ARD",

@@ -1,6 +1,19 @@
 {
- "fetchedAt": "2026-12-31T12:17:04.324Z",
+ "fetchedAt": "2026-12-31T19:54:06.793Z",
  "items": [
+  {
+   "id": "zdf-stream-livestream-live-skispringen-frauen-china-15-januar-2027-100",
+   "provider": "ZDF",
+   "channel": "ZDF",
+   "title": "Skispringen der Frauen am 15. Januar 2027",
+   "sport": "skispringen",
+   "sports": [
+    "skispringen"
+   ],
+   "umbrella": false,
+   "start": "2026-11-15T07:30:00.000Z",
+   "url": "https://www.zdf.de/video/livestreams/wintersport-biathlon-ski-alpin-skispringen-liveticker-ergebnisse-zeitplan-livestream-100/livestream-live-skispringen-frauen-china-15-januar-2027-100"
+  },
   {
    "id": "zdf-stream-livestream-live-biathlon-ski-alpin-langlauf-2-januar-2027-100",
    "provider": "ZDF",
@@ -182,6 +195,97 @@
    "umbrella": false,
    "start": "2027-01-14T13:05:00.000Z",
    "url": "https://www.zdf.de/video/livestreams/wintersport-biathlon-ski-alpin-skispringen-liveticker-ergebnisse-zeitplan-livestream-100/livestream-live-biathlon-einzel-maenner-antholz-14-januar-2027-100"
+  },
+  {
+   "id": "zdf-stream-livestream-live-para-ski-alpin-erste-laeufe-15-januar-2027-100",
+   "provider": "ZDF",
+   "channel": "ZDF",
+   "title": "Para Ski Alpin Frauen und Männer am 15. Januar, 1. Läufe",
+   "sport": "ski-alpin",
+   "sports": [
+    "ski-alpin"
+   ],
+   "umbrella": false,
+   "start": "2027-01-15T09:30:00.000Z",
+   "url": "https://www.zdf.de/video/livestreams/wintersport-biathlon-ski-alpin-skispringen-liveticker-ergebnisse-zeitplan-livestream-100/livestream-live-para-ski-alpin-erste-laeufe-15-januar-2027-100"
+  },
+  {
+   "id": "zdf-stream-livestream-ski-alpin-biathlon-15-januar-2027-100",
+   "provider": "ZDF",
+   "channel": "ZDF",
+   "title": "Ski Alpin und Biathlon am 15. Januar 2027",
+   "sport": "biathlon",
+   "sports": [
+    "biathlon"
+   ],
+   "umbrella": false,
+   "start": "2027-01-15T09:40:00.000Z",
+   "url": "https://www.zdf.de/video/livestreams/wintersport-biathlon-ski-alpin-skispringen-liveticker-ergebnisse-zeitplan-livestream-100/livestream-ski-alpin-biathlon-15-januar-2027-100"
+  },
+  {
+   "id": "zdf-stream-livestream-live-para-ski-alpin-zweite-laeufe-15-januar-2027-100",
+   "provider": "ZDF",
+   "channel": "ZDF",
+   "title": "Para Ski Alpin Frauen und Männer am 15. Januar, 2. Läufe",
+   "sport": "ski-alpin",
+   "sports": [
+    "ski-alpin"
+   ],
+   "umbrella": false,
+   "start": "2027-01-15T12:30:00.000Z",
+   "url": "https://www.zdf.de/video/livestreams/wintersport-biathlon-ski-alpin-skispringen-liveticker-ergebnisse-zeitplan-livestream-100/livestream-live-para-ski-alpin-zweite-laeufe-15-januar-2027-100"
+  },
+  {
+   "id": "zdf-stream-livestream-live-skeleton-frauen-2-lauf-koenigssee-15-januar-2027-100",
+   "provider": "ZDF",
+   "channel": "ZDF",
+   "title": "Skeleton in Königssee: Frauen, 2. Lauf am 15. Januar 2027",
+   "sport": "skeleton",
+   "sports": [
+    "skeleton"
+   ],
+   "umbrella": false,
+   "start": "2027-01-15T13:00:00.000Z",
+   "url": "https://www.zdf.de/video/livestreams/wintersport-biathlon-ski-alpin-skispringen-liveticker-ergebnisse-zeitplan-livestream-100/livestream-live-skeleton-frauen-2-lauf-koenigssee-15-januar-2027-100"
+  },
+  {
+   "id": "zdf-stream-livestream-live-skeleton-maenner-2-lauf-koenigssee-15-januar-2027-100",
+   "provider": "ZDF",
+   "channel": "ZDF",
+   "title": "Skeleton in Königssee: Männer, 2. Lauf am 15. Januar 2027",
+   "sport": "skeleton",
+   "sports": [
+    "skeleton"
+   ],
+   "umbrella": false,
+   "start": "2027-01-15T14:20:00.000Z",
+   "url": "https://www.zdf.de/video/livestreams/wintersport-biathlon-ski-alpin-skispringen-liveticker-ergebnisse-zeitplan-livestream-100/livestream-live-skeleton-maenner-2-lauf-koenigssee-15-januar-2027-100"
+  },
+  {
+   "id": "zdf-stream-livestream-live-skeleton-koenigssee-mixed-team-100",
+   "provider": "ZDF",
+   "channel": "ZDF",
+   "title": "Skeleton in Königssee: Mixed Team am 15. Januar 2027",
+   "sport": "skeleton",
+   "sports": [
+    "skeleton"
+   ],
+   "umbrella": false,
+   "start": "2027-01-15T16:30:00.000Z",
+   "url": "https://www.zdf.de/video/livestreams/wintersport-biathlon-ski-alpin-skispringen-liveticker-ergebnisse-zeitplan-livestream-100/livestream-live-skeleton-koenigssee-mixed-team-100"
+  },
+  {
+   "id": "zdf-stream-vierschanzentournee-scharfenberg-garmisch-podest-highlights-100",
+   "provider": "ZDF",
+   "channel": "ZDF",
+   "title": "Vierschanzentournee: Scharfenberg mit Podest-Coup",
+   "sport": "skispringen",
+   "sports": [
+    "skispringen"
+   ],
+   "umbrella": false,
+   "start": "2026-12-31T18:16:00.000Z",
+   "url": "https://www.zdf.de/video/livestreams/wintersport-biathlon-ski-alpin-skispringen-liveticker-ergebnisse-zeitplan-livestream-100/vierschanzentournee-scharfenberg-garmisch-podest-highlights-100"
   },
   {
    "id": "zdf-stream-skispringerinnen-vierschanzentournee-vor-zweitem-springen-100",
@@ -380,39 +484,6 @@
    "umbrella": false,
    "start": "2026-12-20T18:00:00.000Z",
    "url": "https://www.zdf.de/video/livestreams/wintersport-biathlon-ski-alpin-skispringen-liveticker-ergebnisse-zeitplan-livestream-100/bob-rodeln-cortina-20-dezember-highlights-100"
-  },
-  {
-   "id": "zdf-stream-skispringen-engelberg-reisch-highlights-100",
-   "provider": "ZDF",
-   "channel": "ZDF",
-   "title": "Reisch glänzt bei Tournee-Generalprobe",
-   "sport": null,
-   "sports": [],
-   "umbrella": false,
-   "start": "2026-12-19T20:58:00.000Z",
-   "url": "https://www.zdf.de/video/livestreams/wintersport-biathlon-ski-alpin-skispringen-liveticker-ergebnisse-zeitplan-livestream-100/skispringen-engelberg-reisch-highlights-100"
-  },
-  {
-   "id": "zdf-stream-nordische-kombination-armbruster-weltcupsieg-ramsau-highlights-100",
-   "provider": "ZDF",
-   "channel": "ZDF",
-   "title": "Armbruster nach 22 Monaten wieder siegreich",
-   "sport": null,
-   "sports": [],
-   "umbrella": false,
-   "start": "2026-12-19T18:46:00.000Z",
-   "url": "https://www.zdf.de/video/livestreams/wintersport-biathlon-ski-alpin-skispringen-liveticker-ergebnisse-zeitplan-livestream-100/nordische-kombination-armbruster-weltcupsieg-ramsau-highlights-100"
-  },
-  {
-   "id": "zdf-stream-wintersport-kompakt-13-dezember-2026-100",
-   "provider": "ZDF",
-   "channel": "ZDF",
-   "title": "Wintersport kompakt vom 13. Dezember",
-   "sport": null,
-   "sports": [],
-   "umbrella": true,
-   "start": "2026-12-13T16:32:00.000Z",
-   "url": "https://www.zdf.de/video/livestreams/wintersport-biathlon-ski-alpin-skispringen-liveticker-ergebnisse-zeitplan-livestream-100/wintersport-kompakt-13-dezember-2026-100"
   }
  ]
 }

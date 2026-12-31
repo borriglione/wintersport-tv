@@ -1,5 +1,5 @@
 {
- "fetchedAt": "2026-12-31T12:15:54.881Z",
+ "fetchedAt": "2026-12-31T19:52:54.524Z",
  "items": [
   {
    "id": "fis-AL131578",
@@ -1771,9 +1771,14 @@
    "gender": "Männer",
    "venue": "Saalbach",
    "country": "AUT",
-   "start": "2027-02-26T00:00:00Z",
-   "timeKnown": false,
-   "localTimes": [],
+   "start": "2027-02-26T10:30:00Z",
+   "timeKnown": true,
+   "localTimes": [
+    {
+     "label": "Run 1",
+     "time": "11:30"
+    }
+   ],
    "cancelled": false,
    "note": "",
    "minor": false,
@@ -3858,12 +3863,16 @@
    "gender": "Frauen",
    "venue": "Garmisch-Partenkirchen",
    "country": "GER",
-   "start": "2026-12-31T13:00:00Z",
+   "start": "2026-12-31T13:05:00Z",
    "timeKnown": true,
    "localTimes": [
     {
      "label": "Round 1",
-     "time": "14:00"
+     "time": "14:05"
+    },
+    {
+     "label": "Round 2",
+     "time": "15:20"
     }
    ],
    "cancelled": false,
@@ -7683,12 +7692,12 @@
    "gender": "Frauen",
    "venue": "Les Rousses",
    "country": "FRA",
-   "start": "2027-01-01T13:15:00Z",
+   "start": "2027-01-01T09:00:00Z",
    "timeKnown": true,
    "localTimes": [
     {
      "label": "Run 1",
-     "time": "14:15"
+     "time": "10:00"
     }
    ],
    "cancelled": false,
@@ -7707,12 +7716,12 @@
    "gender": "Männer",
    "venue": "Les Rousses",
    "country": "FRA",
-   "start": "2027-01-01T13:15:00Z",
+   "start": "2027-01-01T09:30:00Z",
    "timeKnown": true,
    "localTimes": [
     {
      "label": "Run 1",
-     "time": "14:15"
+     "time": "10:30"
     }
    ],
    "cancelled": false,
@@ -7731,12 +7740,12 @@
    "gender": "Männer",
    "venue": "Les Rousses",
    "country": "FRA",
-   "start": "2027-01-01T10:45:00Z",
+   "start": "2027-01-01T07:53:00Z",
    "timeKnown": true,
    "localTimes": [
     {
      "label": "Run 1",
-     "time": "11:45"
+     "time": "08:53"
     }
    ],
    "cancelled": false,
@@ -7755,12 +7764,12 @@
    "gender": "Frauen",
    "venue": "Les Rousses",
    "country": "FRA",
-   "start": "2027-01-01T10:45:00Z",
+   "start": "2027-01-01T07:30:00Z",
    "timeKnown": true,
    "localTimes": [
     {
      "label": "Run 1",
-     "time": "11:45"
+     "time": "08:30"
     }
    ],
    "cancelled": false,

@@ -1,23 +1,6 @@
 {
- "fetchedAt": "2026-12-31T12:17:00.693Z",
+ "fetchedAt": "2026-12-31T19:54:03.275Z",
  "items": [
-  {
-   "id": "srf-2027-01-01T14:05:00+01:00-SRF zwei",
-   "provider": "SRF",
-   "channel": "SRF zwei",
-   "program": "Langlauf – Tour de Ski, Sprint klassische Technik Frauen/Männer",
-   "sport": "langlauf",
-   "start": "2027-01-01T13:05:00.000Z",
-   "approx": false,
-   "title": "Tour de Ski, Sprint klassische Technik Frauen/Männer",
-   "details": "",
-   "venue": "",
-   "summary": false,
-   "blockStart": "2027-01-01T13:05:00.000Z",
-   "blockEnd": "2027-01-01T14:55:00.000Z",
-   "streamUrl": "https://www.srf.ch/play/tv/live?tvLiveId=c49c1d64-9f60-0001-1c36-43c288c01a10",
-   "geoBlocked": true
-  },
   {
    "id": "srf-2027-01-01T16:25:00+01:00-SRF zwei",
    "provider": "SRF",
