@@ -1,5 +1,5 @@
 {
- "fetchedAt": "2027-01-01T18:10:58.385Z",
+ "fetchedAt": "2027-01-01T23:33:16.615Z",
  "items": [
   {
    "pdfUrl": "https://assets.fis-ski.com/DB/v2/download/competition-attachment/aa575027-90df-4db6-aa34-a981edd0efb5.pdf",
@@ -400,54 +400,50 @@
      "id": "fis-AL131729",
      "start": "2027-01-22T10:30:00.000Z",
      "localTime": "11:30"
+    },
+    {
+     "id": "fis-AL131730",
+     "start": "2027-01-23T10:30:00.000Z",
+     "localTime": "11:30"
     }
    ]
   },
   {
-   "pdfUrl": "https://assets.fis-ski.com/DB/v2/download/competition-attachment/35f1c1e1-5e10-4803-8b7b-c0236301c1ec.pdf",
+   "pdfUrl": "https://assets.fis-ski.com/DB/v2/download/competition-attachment/27462e6d-2127-456d-874e-6a7441d81d26.pdf",
    "starts": [
     {
-     "date": "2026-12-31",
-     "time": "12:15",
-     "label": "Start Qualification",
-     "category": "QUA",
-     "gender": "Frauen",
-     "code": "IND",
-     "qualification": true
-    },
-    {
-     "date": "2026-12-31",
-     "time": "14:00",
-     "label": "Competition start",
+     "date": "2027-01-23",
+     "time": "10:00",
+     "label": "Start run 1",
      "category": "WC",
      "gender": "Frauen",
-     "code": "IND",
+     "code": "GS",
      "qualification": false
     },
     {
-     "date": "2026-12-31",
-     "time": "16:30",
-     "label": "Start Qualification",
-     "category": "QUA",
-     "gender": "Männer",
-     "code": "IND",
-     "qualification": true
+     "date": "2027-01-24",
+     "time": "09:30",
+     "label": "Start run 1",
+     "category": "WC",
+     "gender": "Frauen",
+     "code": "SL",
+     "qualification": false
     },
     {
-     "date": "2027-01-01",
-     "time": "16:30",
-     "label": "Competition start",
+     "date": "2027-01-24",
+     "time": "12:15",
+     "label": "Start run 2",
      "category": "WC",
-     "gender": "Männer",
-     "code": "IND",
+     "gender": "Frauen",
+     "code": "SL",
      "qualification": false
     }
    ],
    "corrections": [
     {
-     "id": "fis-JP7835",
-     "start": "2027-01-01T15:30:00.000Z",
-     "localTime": "16:30"
+     "id": "fis-AL131668",
+     "start": "2027-01-23T09:00:00.000Z",
+     "localTime": "10:00"
     }
    ]
   },
@@ -887,6 +883,11 @@
      "id": "fis-JP7860",
      "start": "2027-01-22T07:30:00.000Z",
      "localTime": "16:30"
+    },
+    {
+     "id": "fis-JP7862",
+     "start": "2027-01-23T07:15:00.000Z",
+     "localTime": "16:15"
     }
    ]
   },
@@ -1210,7 +1211,18 @@
      "qualification": false
     }
    ],
-   "corrections": []
+   "corrections": [
+    {
+     "id": "fis-NK3728",
+     "start": "2027-01-23T10:30:00.000Z",
+     "localTime": "11:30"
+    },
+    {
+     "id": "fis-NK3729",
+     "start": "2027-01-23T11:20:00.000Z",
+     "localTime": "12:20"
+    }
+   ]
   },
   {
    "pdfUrl": "https://assets.fis-ski.com/DB/v2/download/competition-attachment/04ce1602-62dd-4f79-a1ad-c2664f9b9df2.pdf",
@@ -1289,26 +1301,6 @@
     }
    ],
    "corrections": [
-    {
-     "id": "fis-CC52110",
-     "start": "2027-01-01T10:45:00.000Z",
-     "localTime": "11:45"
-    },
-    {
-     "id": "fis-CC52111",
-     "start": "2027-01-01T10:45:00.000Z",
-     "localTime": "11:45"
-    },
-    {
-     "id": "fis-CC52112",
-     "start": "2027-01-01T13:15:00.000Z",
-     "localTime": "14:15"
-    },
-    {
-     "id": "fis-CC52113",
-     "start": "2027-01-01T13:15:00.000Z",
-     "localTime": "14:15"
-    },
     {
      "id": "fis-CC52114",
      "start": "2027-01-02T09:15:00.000Z",
@@ -1571,7 +1563,28 @@
      "qualification": false
     }
    ],
-   "corrections": []
+   "corrections": [
+    {
+     "id": "fis-CC52132",
+     "start": "2027-01-23T11:45:00.000Z",
+     "localTime": "12:45"
+    },
+    {
+     "id": "fis-CC52133",
+     "start": "2027-01-23T11:45:00.000Z",
+     "localTime": "12:45"
+    },
+    {
+     "id": "fis-CC52134",
+     "start": "2027-01-23T14:15:00.000Z",
+     "localTime": "15:15"
+    },
+    {
+     "id": "fis-CC52135",
+     "start": "2027-01-23T14:15:00.000Z",
+     "localTime": "15:15"
+    }
+   ]
   },
   {
    "pdfUrl": "https://assets.fis-ski.com/DB/v2/download/competition-attachment/4421c400-b12b-495a-b6e6-2a0e7dee69b6.pdf",

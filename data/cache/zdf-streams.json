@@ -1,5 +1,5 @@
 {
- "fetchedAt": "2027-01-01T18:11:48.456Z",
+ "fetchedAt": "2027-01-01T23:34:04.890Z",
  "items": [
   {
    "id": "zdf-stream-livestream-live-biathlon-ski-alpin-langlauf-2-januar-2027-100",
@@ -301,6 +301,30 @@
    "url": "https://www.zdf.de/video/livestreams/wintersport-biathlon-ski-alpin-skispringen-liveticker-ergebnisse-zeitplan-livestream-100/livestream-wintersport-16-januar-2026-biathlon-ski-alpin-bob-rodeln-skicross-shortrack-100"
   },
   {
+   "id": "zdf-stream-tour-de-ski-langlauf-auftakt-sprints-highlights-100",
+   "provider": "ZDF",
+   "channel": "ZDF",
+   "title": "Tour de Ski: DSV-Athletinnen stark beim Sprint",
+   "sport": "langlauf",
+   "sports": [
+    "langlauf"
+   ],
+   "umbrella": false,
+   "start": "2027-01-01T18:43:00.000Z",
+   "url": "https://www.zdf.de/video/livestreams/wintersport-biathlon-ski-alpin-skispringen-liveticker-ergebnisse-zeitplan-livestream-100/tour-de-ski-langlauf-auftakt-sprints-highlights-100"
+  },
+  {
+   "id": "zdf-stream-vierschanzentournee-neujahrsspringen-highlights-100",
+   "provider": "ZDF",
+   "channel": "ZDF",
+   "title": "Deschwanden gewinnt Windlotterie in Garmisch",
+   "sport": null,
+   "sports": [],
+   "umbrella": false,
+   "start": "2027-01-01T18:41:00.000Z",
+   "url": "https://www.zdf.de/video/livestreams/wintersport-biathlon-ski-alpin-skispringen-liveticker-ergebnisse-zeitplan-livestream-100/vierschanzentournee-neujahrsspringen-highlights-100"
+  },
+  {
    "id": "zdf-stream-biathlon-schalke-highlights-102",
    "provider": "ZDF",
    "channel": "ZDF",
@@ -484,32 +508,6 @@
    "umbrella": false,
    "start": "2026-12-28T13:19:00.000Z",
    "url": "https://www.zdf.de/video/livestreams/wintersport-biathlon-ski-alpin-skispringen-liveticker-ergebnisse-zeitplan-livestream-100/ski-alpin-abfahrt-maenner-highlights-bormio-28-12-2026-100"
-  },
-  {
-   "id": "zdf-stream-relive-ski-alpin-riesenslalom-2-lauf-frauen-gosau-28-12-2026-100",
-   "provider": "ZDF",
-   "channel": "ZDF",
-   "title": "Frauen-Riesenslalom vom 28. Dezember, 2. Lauf",
-   "sport": "ski-alpin",
-   "sports": [
-    "ski-alpin"
-   ],
-   "umbrella": false,
-   "start": "2026-12-28T12:09:00.000Z",
-   "url": "https://www.zdf.de/video/livestreams/wintersport-biathlon-ski-alpin-skispringen-liveticker-ergebnisse-zeitplan-livestream-100/relive-ski-alpin-riesenslalom-2-lauf-frauen-gosau-28-12-2026-100"
-  },
-  {
-   "id": "zdf-stream-relive-ski-alpin-abfahrt-maenner-bormio-28-12-2026-100",
-   "provider": "ZDF",
-   "channel": "ZDF",
-   "title": "Abfahrt der Männer in Bormio vom 28. Dezember 2026",
-   "sport": "ski-alpin",
-   "sports": [
-    "ski-alpin"
-   ],
-   "umbrella": false,
-   "start": "2026-12-28T10:30:00.000Z",
-   "url": "https://www.zdf.de/video/livestreams/wintersport-biathlon-ski-alpin-skispringen-liveticker-ergebnisse-zeitplan-livestream-100/relive-ski-alpin-abfahrt-maenner-bormio-28-12-2026-100"
   }
  ]
 }
