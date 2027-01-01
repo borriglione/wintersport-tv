@@ -1,5 +1,5 @@
 {
- "fetchedAt": "2027-01-01T01:23:56.292Z",
+ "fetchedAt": "2027-01-01T09:44:22.998Z",
  "items": [
   {
    "sport": "ski-alpin",
@@ -47,7 +47,7 @@
    "start": "2027-01-02T10:25:00.000Z",
    "approx": true,
    "header": "Biathlon-Weltcup",
-   "title": "10 km Sprint Männer",
+   "title": "4 x 7,5 km Staffel Männer",
    "venue": "Pokljuka",
    "summary": false,
    "id": "zdf-44be42c6-a828-4dbb-8ebe-c201b3ef13f1-2027-01-02T10:25:00.000Z-biathlon",
@@ -105,7 +105,7 @@
    "start": "2027-01-02T13:05:00.000Z",
    "approx": true,
    "header": "Biathlon-Weltcup",
-   "title": "7,5 km Sprint Frauen",
+   "title": "4 x 6 km Staffel Frauen",
    "venue": "Pokljuka",
    "summary": false,
    "id": "zdf-cb88a5a7-8ad2-4297-9592-3e02c2093ff3-2027-01-02T13:05:00.000Z-biathlon",
@@ -124,7 +124,7 @@
    "start": "2027-01-03T10:15:00.000Z",
    "approx": false,
    "header": "Biathlon-Weltcup",
-   "title": "4 x 7,5 km Staffel Männer",
+   "title": "10 km Sprint Männer",
    "venue": "Pokljuka",
    "summary": false,
    "id": "zdf-8f68e81c-d9af-46fd-9277-13a74216abe0-2027-01-03T10:15:00.000Z-biathlon",
@@ -182,7 +182,7 @@
    "start": "2027-01-03T13:05:00.000Z",
    "approx": true,
    "header": "Biathlon-Weltcup",
-   "title": "4 x 6 km Staffel Frauen",
+   "title": "7,5 km Sprint Frauen",
    "venue": "Pokljuka",
    "summary": false,
    "id": "zdf-66b2501a-ee19-4312-8734-ed217fbec182-2027-01-03T13:05:00.000Z-biathlon",

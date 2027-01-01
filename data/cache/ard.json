@@ -1,5 +1,5 @@
 {
- "fetchedAt": "2027-01-01T01:23:29.931Z",
+ "fetchedAt": "2027-01-01T09:43:52.900Z",
  "items": [
   {
    "sport": "skispringen",
@@ -360,6 +360,63 @@
    "program": "Sportschau",
    "blockStart": "2027-01-07T13:00:00.000Z",
    "blockEnd": "2027-01-07T15:00:00.000Z",
+   "streamUrl": "https://www.ardmediathek.de/sport-wintersport"
+  },
+  {
+   "sport": "biathlon",
+   "sports": [
+    "biathlon"
+   ],
+   "start": "2027-01-08T13:00:00.000Z",
+   "approx": true,
+   "header": "Biathlon-Weltcup",
+   "title": "4 x 7,5 km Staffel Frauen",
+   "venue": "Ruhpolding",
+   "summary": false,
+   "id": "ard-6b0d491c4ecbbd4135e026f6-2027-01-08T13:00:00.000Z-biathlon",
+   "provider": "ARD",
+   "channel": "Das Erste",
+   "program": "Sportschau",
+   "blockStart": "2027-01-08T13:00:00.000Z",
+   "blockEnd": "2027-01-08T16:00:00.000Z",
+   "streamUrl": "https://www.ardmediathek.de/sport-wintersport"
+  },
+  {
+   "sport": "langlauf",
+   "sports": [
+    "langlauf"
+   ],
+   "start": "2027-01-08T14:45:00.000Z",
+   "approx": true,
+   "header": "Langlauf-Weltcup",
+   "title": "15 km Skiathlon Männer",
+   "venue": "Val di Fiemme",
+   "summary": false,
+   "id": "ard-6b0d491c4ecbbd4135e026f6-2027-01-08T14:45:00.000Z-langlauf",
+   "provider": "ARD",
+   "channel": "Das Erste",
+   "program": "Sportschau",
+   "blockStart": "2027-01-08T13:00:00.000Z",
+   "blockEnd": "2027-01-08T16:00:00.000Z",
+   "streamUrl": "https://www.ardmediathek.de/sport-wintersport"
+  },
+  {
+   "sport": "langlauf",
+   "sports": [
+    "langlauf"
+   ],
+   "start": "2027-01-08T15:30:00.000Z",
+   "approx": true,
+   "header": "Langlauf-Weltcup",
+   "title": "15 km Skiathlon Frauen",
+   "venue": "Val di Fiemme",
+   "summary": true,
+   "id": "ard-6b0d491c4ecbbd4135e026f6-2027-01-08T15:30:00.000Z-langlauf",
+   "provider": "ARD",
+   "channel": "Das Erste",
+   "program": "Sportschau",
+   "blockStart": "2027-01-08T13:00:00.000Z",
+   "blockEnd": "2027-01-08T16:00:00.000Z",
    "streamUrl": "https://www.ardmediathek.de/sport-wintersport"
   }
  ]

@@ -1,5 +1,5 @@
 {
- "fetchedAt": "2027-01-01T01:24:07.419Z",
+ "fetchedAt": "2027-01-01T09:44:33.221Z",
  "items": [
   {
    "id": "zdf-stream-livestream-live-skispringen-frauen-china-15-januar-2027-100",
@@ -275,6 +275,19 @@
    "url": "https://www.zdf.de/video/livestreams/wintersport-biathlon-ski-alpin-skispringen-liveticker-ergebnisse-zeitplan-livestream-100/livestream-live-skeleton-koenigssee-mixed-team-100"
   },
   {
+   "id": "zdf-stream-biathlon-schalke-highlights-102",
+   "provider": "ZDF",
+   "channel": "ZDF",
+   "title": "Kein deutsches Biathlon-Podest auf Schalke",
+   "sport": "biathlon",
+   "sports": [
+    "biathlon"
+   ],
+   "umbrella": false,
+   "start": "2026-12-31T18:17:00.000Z",
+   "url": "https://www.zdf.de/video/livestreams/wintersport-biathlon-ski-alpin-skispringen-liveticker-ergebnisse-zeitplan-livestream-100/biathlon-schalke-highlights-102"
+  },
+  {
    "id": "zdf-stream-vierschanzentournee-scharfenberg-garmisch-podest-highlights-100",
    "provider": "ZDF",
    "channel": "ZDF",
@@ -471,19 +484,6 @@
    "umbrella": false,
    "start": "2026-12-28T10:30:00.000Z",
    "url": "https://www.zdf.de/video/livestreams/wintersport-biathlon-ski-alpin-skispringen-liveticker-ergebnisse-zeitplan-livestream-100/relive-ski-alpin-abfahrt-maenner-bormio-28-12-2026-100"
-  },
-  {
-   "id": "zdf-stream-bob-rodeln-cortina-20-dezember-highlights-100",
-   "provider": "ZDF",
-   "channel": "ZDF",
-   "title": "Bob und Rodeln: Siegerpodeste in deutscher Hand",
-   "sport": "bob",
-   "sports": [
-    "bob"
-   ],
-   "umbrella": false,
-   "start": "2026-12-20T18:00:00.000Z",
-   "url": "https://www.zdf.de/video/livestreams/wintersport-biathlon-ski-alpin-skispringen-liveticker-ergebnisse-zeitplan-livestream-100/bob-rodeln-cortina-20-dezember-highlights-100"
   }
  ]
 }

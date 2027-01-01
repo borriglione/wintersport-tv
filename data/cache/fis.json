@@ -1,5 +1,5 @@
 {
- "fetchedAt": "2027-01-01T01:23:01.360Z",
+ "fetchedAt": "2027-01-01T09:43:11.926Z",
  "items": [
   {
    "id": "fis-AL131578",
@@ -7692,12 +7692,12 @@
    "gender": "Frauen",
    "venue": "Les Rousses",
    "country": "FRA",
-   "start": "2027-01-01T09:00:00Z",
+   "start": "2027-01-01T09:13:00Z",
    "timeKnown": true,
    "localTimes": [
     {
      "label": "Run 1",
-     "time": "10:00"
+     "time": "10:13"
     }
    ],
    "cancelled": false,
@@ -7716,12 +7716,12 @@
    "gender": "Männer",
    "venue": "Les Rousses",
    "country": "FRA",
-   "start": "2027-01-01T09:30:00Z",
+   "start": "2027-01-01T09:32:00Z",
    "timeKnown": true,
    "localTimes": [
     {
      "label": "Run 1",
-     "time": "10:30"
+     "time": "10:32"
     }
    ],
    "cancelled": false,
