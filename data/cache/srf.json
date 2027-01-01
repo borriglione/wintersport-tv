@@ -1,5 +1,5 @@
 {
- "fetchedAt": "2026-12-31T19:54:03.275Z",
+ "fetchedAt": "2027-01-01T01:24:04.165Z",
  "items": [
   {
    "id": "srf-2027-01-01T16:25:00+01:00-SRF zwei",
@@ -389,6 +389,57 @@
    "summary": false,
    "blockStart": "2027-01-07T13:10:00.000Z",
    "blockEnd": "2027-01-07T14:30:00.000Z",
+   "streamUrl": "https://www.srf.ch/play/tv/live?tvLiveId=c49c1d64-9f60-0001-1c36-43c288c01a10",
+   "geoBlocked": true
+  },
+  {
+   "id": "srf-2027-01-08T12:50:00+01:00-SRF zwei",
+   "provider": "SRF",
+   "channel": "SRF zwei",
+   "program": "Langlauf – Tour de Ski, 15 km Skiathlon Frauen",
+   "sport": "langlauf",
+   "start": "2027-01-08T11:50:00.000Z",
+   "approx": false,
+   "title": "Tour de Ski, 15 km Skiathlon Frauen",
+   "details": "",
+   "venue": "",
+   "summary": false,
+   "blockStart": "2027-01-08T11:50:00.000Z",
+   "blockEnd": "2027-01-08T13:10:00.000Z",
+   "streamUrl": "https://www.srf.ch/play/tv/live?tvLiveId=c49c1d64-9f60-0001-1c36-43c288c01a10",
+   "geoBlocked": true
+  },
+  {
+   "id": "srf-2027-01-08T14:10:00+01:00-SRF zwei",
+   "provider": "SRF",
+   "channel": "SRF zwei",
+   "program": "Biathlon – Sprint Frauen",
+   "sport": "biathlon",
+   "start": "2027-01-08T13:10:00.000Z",
+   "approx": false,
+   "title": "Sprint Frauen",
+   "details": "",
+   "venue": "",
+   "summary": false,
+   "blockStart": "2027-01-08T13:10:00.000Z",
+   "blockEnd": "2027-01-08T14:25:00.000Z",
+   "streamUrl": "https://www.srf.ch/play/tv/live?tvLiveId=c49c1d64-9f60-0001-1c36-43c288c01a10",
+   "geoBlocked": true
+  },
+  {
+   "id": "srf-2027-01-08T15:25:00+01:00-SRF zwei",
+   "provider": "SRF",
+   "channel": "SRF zwei",
+   "program": "Langlauf – Tour de Ski, 15 km Skiathlon Männer",
+   "sport": "langlauf",
+   "start": "2027-01-08T14:25:00.000Z",
+   "approx": false,
+   "title": "Tour de Ski, 15 km Skiathlon Männer",
+   "details": "",
+   "venue": "",
+   "summary": false,
+   "blockStart": "2027-01-08T14:25:00.000Z",
+   "blockEnd": "2027-01-08T15:25:00.000Z",
    "streamUrl": "https://www.srf.ch/play/tv/live?tvLiveId=c49c1d64-9f60-0001-1c36-43c288c01a10",
    "geoBlocked": true
   }

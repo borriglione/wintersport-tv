@@ -1,25 +1,6 @@
 {
- "fetchedAt": "2026-12-31T19:53:29.819Z",
+ "fetchedAt": "2027-01-01T01:23:29.931Z",
  "items": [
-  {
-   "sport": "biathlon",
-   "sports": [
-    "biathlon"
-   ],
-   "start": "2026-12-30T17:00:00.000Z",
-   "approx": false,
-   "header": "",
-   "title": "Die Verfolgung beim Biathlon auf Schalke in voller Länge.",
-   "venue": "",
-   "summary": false,
-   "id": "ard-6afebb388c2a1b8be2b54d1d-2026-12-30T17:00:00.000Z-biathlon",
-   "provider": "ARD",
-   "channel": "Das Erste",
-   "program": "Sportschau",
-   "blockStart": "2026-12-30T17:00:00.000Z",
-   "blockEnd": "2026-12-30T19:00:00.000Z",
-   "streamUrl": "https://www.ardmediathek.de/sport-wintersport"
-  },
   {
    "sport": "skispringen",
    "sports": [
