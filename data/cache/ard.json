@@ -1,5 +1,5 @@
 {
- "fetchedAt": "2027-01-01T09:43:52.900Z",
+ "fetchedAt": "2027-01-01T18:11:12.246Z",
  "items": [
   {
    "sport": "skispringen",
@@ -82,32 +82,13 @@
    "sports": [
     "skispringen"
    ],
-   "start": "2027-01-01T13:00:00.000Z",
-   "approx": false,
+   "start": "2027-01-01T13:45:00.000Z",
+   "approx": true,
    "header": "Vierschanzentournee",
    "title": "Berichte und Hintergründe aus Garmisch-Partenkirchen",
    "venue": "",
    "summary": false,
-   "id": "ard-6b040c00b6372f08832a3652-2027-01-01T13:00:00.000Z-skispringen",
-   "provider": "ARD",
-   "channel": "Das Erste",
-   "program": "Sportschau",
-   "blockStart": "2027-01-01T13:00:00.000Z",
-   "blockEnd": "2027-01-01T18:00:00.000Z",
-   "streamUrl": "https://www.ardmediathek.de/sport-wintersport"
-  },
-  {
-   "sport": "langlauf",
-   "sports": [
-    "langlauf"
-   ],
-   "start": "2027-01-01T13:15:00.000Z",
-   "approx": true,
-   "header": "Langlauf-Weltcup",
-   "title": "Sprint Frauen und Männer",
-   "venue": "Les Rousses",
-   "summary": false,
-   "id": "ard-6b040c00b6372f08832a3652-2027-01-01T13:15:00.000Z-langlauf",
+   "id": "ard-6b040c00b6372f08832a3652-2027-01-01T13:45:00.000Z-skispringen",
    "provider": "ARD",
    "channel": "Das Erste",
    "program": "Sportschau",
@@ -135,17 +116,36 @@
    "streamUrl": "https://www.ardmediathek.de/sport-wintersport"
   },
   {
+   "sport": "langlauf",
+   "sports": [
+    "langlauf"
+   ],
+   "start": "2027-01-01T16:45:00.000Z",
+   "approx": true,
+   "header": "Langlauf-Weltcup",
+   "title": "Sprint Frauen und Männer",
+   "venue": "Les Rousses",
+   "summary": false,
+   "id": "ard-6b040c00b6372f08832a3652-2027-01-01T16:45:00.000Z-langlauf",
+   "provider": "ARD",
+   "channel": "Das Erste",
+   "program": "Sportschau",
+   "blockStart": "2027-01-01T13:00:00.000Z",
+   "blockEnd": "2027-01-01T18:00:00.000Z",
+   "streamUrl": "https://www.ardmediathek.de/sport-wintersport"
+  },
+  {
    "sport": "skispringen",
    "sports": [
     "skispringen"
    ],
-   "start": "2027-01-02T14:25:00.000Z",
-   "approx": false,
+   "start": "2027-01-02T14:30:00.000Z",
+   "approx": true,
    "header": "Vierschanzentournee",
    "title": "1. und 2. Durchgang Frauen",
    "venue": "Innsbruck",
    "summary": false,
-   "id": "ard-6b040c01b5156aec78675cd0-2027-01-02T14:25:00.000Z-skispringen",
+   "id": "ard-6b040c01b5156aec78675cd0-2027-01-02T14:30:00.000Z-skispringen",
    "provider": "ARD",
    "channel": "Das Erste",
    "program": "Sportschau",
@@ -177,13 +177,13 @@
    "sports": [
     "skispringen"
    ],
-   "start": "2027-01-02T16:35:00.000Z",
+   "start": "2027-01-02T16:45:00.000Z",
    "approx": true,
    "header": "Vierschanzentournee",
    "title": "Qualifikation Männer",
    "venue": "Innsbruck",
    "summary": false,
-   "id": "ard-6b040c01b5156aec78675cd0-2027-01-02T16:35:00.000Z-skispringen",
+   "id": "ard-6b040c01b5156aec78675cd0-2027-01-02T16:45:00.000Z-skispringen",
    "provider": "ARD",
    "channel": "Das Erste",
    "program": "Sportschau",

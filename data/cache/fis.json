@@ -1,5 +1,5 @@
 {
- "fetchedAt": "2027-01-01T09:43:11.926Z",
+ "fetchedAt": "2027-01-01T18:10:44.143Z",
  "items": [
   {
    "id": "fis-AL131578",
@@ -3891,12 +3891,16 @@
    "gender": "Männer",
    "venue": "Garmisch-Partenkirchen",
    "country": "GER",
-   "start": "2027-01-01T15:30:00Z",
+   "start": "2027-01-01T14:15:00Z",
    "timeKnown": true,
    "localTimes": [
     {
      "label": "Round 1",
-     "time": "16:30"
+     "time": "15:15"
+    },
+    {
+     "label": "Round 2",
+     "time": "16:49"
     }
    ],
    "cancelled": false,
@@ -3915,9 +3919,14 @@
    "gender": "Frauen",
    "venue": "Innsbruck",
    "country": "AUT",
-   "start": "2027-01-02T00:00:00Z",
-   "timeKnown": false,
-   "localTimes": [],
+   "start": "2027-01-02T12:30:00Z",
+   "timeKnown": true,
+   "localTimes": [
+    {
+     "label": "Round 1",
+     "time": "13:30"
+    }
+   ],
    "cancelled": false,
    "note": "",
    "minor": true,
@@ -3934,9 +3943,14 @@
    "gender": "Männer",
    "venue": "Innsbruck",
    "country": "AUT",
-   "start": "2027-01-02T00:00:00Z",
-   "timeKnown": false,
-   "localTimes": [],
+   "start": "2027-01-02T16:45:00Z",
+   "timeKnown": true,
+   "localTimes": [
+    {
+     "label": "Round 1",
+     "time": "17:45"
+    }
+   ],
    "cancelled": false,
    "note": "",
    "minor": true,
@@ -3953,9 +3967,14 @@
    "gender": "Frauen",
    "venue": "Innsbruck",
    "country": "AUT",
-   "start": "2027-01-02T00:00:00Z",
-   "timeKnown": false,
-   "localTimes": [],
+   "start": "2027-01-02T14:30:00Z",
+   "timeKnown": true,
+   "localTimes": [
+    {
+     "label": "Round 1",
+     "time": "15:30"
+    }
+   ],
    "cancelled": false,
    "note": "",
    "minor": false,
@@ -3972,9 +3991,14 @@
    "gender": "Männer",
    "venue": "Innsbruck",
    "country": "AUT",
-   "start": "2027-01-03T00:00:00Z",
-   "timeKnown": false,
-   "localTimes": [],
+   "start": "2027-01-03T15:30:00Z",
+   "timeKnown": true,
+   "localTimes": [
+    {
+     "label": "Round 1",
+     "time": "16:30"
+    }
+   ],
    "cancelled": false,
    "note": "",
    "minor": false,
@@ -3991,9 +4015,14 @@
    "gender": "Frauen",
    "venue": "Bischofshofen",
    "country": "AUT",
-   "start": "2027-01-05T00:00:00Z",
-   "timeKnown": false,
-   "localTimes": [],
+   "start": "2027-01-05T11:15:00Z",
+   "timeKnown": true,
+   "localTimes": [
+    {
+     "label": "Round 1",
+     "time": "12:15"
+    }
+   ],
    "cancelled": false,
    "note": "",
    "minor": true,
@@ -4010,9 +4039,14 @@
    "gender": "Männer",
    "venue": "Bischofshofen",
    "country": "AUT",
-   "start": "2027-01-05T00:00:00Z",
-   "timeKnown": false,
-   "localTimes": [],
+   "start": "2027-01-05T15:40:00Z",
+   "timeKnown": true,
+   "localTimes": [
+    {
+     "label": "Round 1",
+     "time": "16:40"
+    }
+   ],
    "cancelled": false,
    "note": "",
    "minor": true,
@@ -4029,9 +4063,14 @@
    "gender": "Frauen",
    "venue": "Bischofshofen",
    "country": "AUT",
-   "start": "2027-01-05T00:00:00Z",
-   "timeKnown": false,
-   "localTimes": [],
+   "start": "2027-01-05T13:15:00Z",
+   "timeKnown": true,
+   "localTimes": [
+    {
+     "label": "Round 1",
+     "time": "14:15"
+    }
+   ],
    "cancelled": false,
    "note": "",
    "minor": false,
@@ -4048,9 +4087,14 @@
    "gender": "Männer",
    "venue": "Bischofshofen",
    "country": "AUT",
-   "start": "2027-01-06T00:00:00Z",
-   "timeKnown": false,
-   "localTimes": [],
+   "start": "2027-01-06T15:30:00Z",
+   "timeKnown": true,
+   "localTimes": [
+    {
+     "label": "Round 1",
+     "time": "16:30"
+    }
+   ],
    "cancelled": false,
    "note": "",
    "minor": false,
@@ -7692,12 +7736,12 @@
    "gender": "Frauen",
    "venue": "Les Rousses",
    "country": "FRA",
-   "start": "2027-01-01T09:13:00Z",
+   "start": "2027-01-01T10:09:00Z",
    "timeKnown": true,
    "localTimes": [
     {
      "label": "Run 1",
-     "time": "10:13"
+     "time": "11:09"
     }
    ],
    "cancelled": false,
@@ -7716,12 +7760,12 @@
    "gender": "Männer",
    "venue": "Les Rousses",
    "country": "FRA",
-   "start": "2027-01-01T09:32:00Z",
+   "start": "2027-01-01T10:41:00Z",
    "timeKnown": true,
    "localTimes": [
     {
      "label": "Run 1",
-     "time": "10:32"
+     "time": "11:41"
     }
    ],
    "cancelled": false,

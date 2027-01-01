@@ -1,17 +1,6 @@
 {
- "fetchedAt": "2027-01-01T09:44:32.357Z",
+ "fetchedAt": "2027-01-01T18:11:47.508Z",
  "items": [
-  {
-   "id": "ard-stream-Y3JpZDovL3Nwb3J0c2NoYXUuZGUvYzg4NDEyYTItNjdmNi00M2JjLWIyZGItODYzOWJiNTQwZDBh",
-   "provider": "ARD",
-   "channel": "Das Erste",
-   "title": "Wintersport im Ersten",
-   "sport": null,
-   "sports": [],
-   "umbrella": true,
-   "start": "2027-01-01T13:00:00.000Z",
-   "url": "https://www.ardmediathek.de/video/Y3JpZDovL3Nwb3J0c2NoYXUuZGUvYzg4NDEyYTItNjdmNi00M2JjLWIyZGItODYzOWJiNTQwZDBh"
-  },
   {
    "id": "ard-stream-Y3JpZDovL3Nwb3J0c2NoYXUuZGUvMjQyM2IxMGQtOTgzYy00NDMxLTkxNzItMjNjMmVkY2IyNGZl",
    "provider": "ARD",
@@ -22,20 +11,18 @@
     "skispringen"
    ],
    "umbrella": false,
-   "start": "2027-01-02T12:30:00.000Z",
+   "start": "2027-01-02T12:27:00.000Z",
    "url": "https://www.ardmediathek.de/video/Y3JpZDovL3Nwb3J0c2NoYXUuZGUvMjQyM2IxMGQtOTgzYy00NDMxLTkxNzItMjNjMmVkY2IyNGZl"
   },
   {
    "id": "ard-stream-Y3JpZDovL3Nwb3J0c2NoYXUuZGUvY2YwNmM5MmMtYmQyMC00ZGUwLTgxMjctY2VjOWQwYzM0YjZk",
    "provider": "ARD",
    "channel": "Das Erste",
-   "title": "Springen der Frauen und Qualifikation der Männer in Innsbruck",
-   "sport": "skispringen",
-   "sports": [
-    "skispringen"
-   ],
-   "umbrella": false,
-   "start": "2027-01-02T16:00:00.000Z",
+   "title": "Wintersport im Ersten",
+   "sport": null,
+   "sports": [],
+   "umbrella": true,
+   "start": "2027-01-02T14:24:00.000Z",
    "url": "https://www.ardmediathek.de/video/Y3JpZDovL3Nwb3J0c2NoYXUuZGUvY2YwNmM5MmMtYmQyMC00ZGUwLTgxMjctY2VjOWQwYzM0YjZk"
   },
   {
