@@ -1,5 +1,5 @@
 {
- "fetchedAt": "2027-01-02T06:01:48.386Z",
+ "fetchedAt": "2027-01-02T13:37:16.607Z",
  "items": [
   {
    "sport": "ski-alpin",
@@ -17,7 +17,7 @@
    "channel": "ZDF",
    "program": "ZDFsportstudio live",
    "blockStart": "2027-01-02T08:50:00.000Z",
-   "blockEnd": "2027-01-02T11:50:00.000Z",
+   "blockEnd": "2027-01-02T11:55:00.000Z",
    "streamUrl": "https://www.zdf.de/livestreams/wintersport-biathlon-ski-alpin-skispringen-liveticker-ergebnisse-zeitplan-livestream-100"
   },
   {
@@ -36,7 +36,7 @@
    "channel": "ZDF",
    "program": "ZDFsportstudio live",
    "blockStart": "2027-01-02T08:50:00.000Z",
-   "blockEnd": "2027-01-02T11:50:00.000Z",
+   "blockEnd": "2027-01-02T11:55:00.000Z",
    "streamUrl": "https://www.zdf.de/livestreams/wintersport-biathlon-ski-alpin-skispringen-liveticker-ergebnisse-zeitplan-livestream-100"
   },
   {
@@ -55,7 +55,7 @@
    "channel": "ZDF",
    "program": "ZDFsportstudio live",
    "blockStart": "2027-01-02T08:50:00.000Z",
-   "blockEnd": "2027-01-02T11:50:00.000Z",
+   "blockEnd": "2027-01-02T11:55:00.000Z",
    "streamUrl": "https://www.zdf.de/livestreams/wintersport-biathlon-ski-alpin-skispringen-liveticker-ergebnisse-zeitplan-livestream-100"
   },
   {
@@ -83,17 +83,17 @@
    "sports": [
     "ski-alpin"
    ],
-   "start": "2027-01-02T11:55:00.000Z",
+   "start": "2027-01-02T12:05:00.000Z",
    "approx": true,
    "header": "Alpiner Ski-Weltcup",
    "title": "Riesenslalom Männer, 2. Lauf",
    "venue": "Kranjska Gora",
    "summary": false,
-   "id": "zdf-cb88a5a7-8ad2-4297-9592-3e02c2093ff3-2027-01-02T11:55:00.000Z-ski-alpin",
+   "id": "zdf-cb88a5a7-8ad2-4297-9592-3e02c2093ff3-2027-01-02T12:05:00.000Z-ski-alpin",
    "provider": "ZDF",
    "channel": "ZDF",
    "program": "ZDFsportstudio live",
-   "blockStart": "2027-01-02T11:52:00.000Z",
+   "blockStart": "2027-01-02T12:05:00.000Z",
    "blockEnd": "2027-01-02T14:30:00.000Z",
    "streamUrl": "https://www.zdf.de/livestreams/wintersport-biathlon-ski-alpin-skispringen-liveticker-ergebnisse-zeitplan-livestream-100"
   },
@@ -112,7 +112,7 @@
    "provider": "ZDF",
    "channel": "ZDF",
    "program": "ZDFsportstudio live",
-   "blockStart": "2027-01-02T11:52:00.000Z",
+   "blockStart": "2027-01-02T12:05:00.000Z",
    "blockEnd": "2027-01-02T14:30:00.000Z",
    "streamUrl": "https://www.zdf.de/livestreams/wintersport-biathlon-ski-alpin-skispringen-liveticker-ergebnisse-zeitplan-livestream-100"
   },

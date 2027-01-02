@@ -1,5 +1,5 @@
 {
- "fetchedAt": "2027-01-02T06:01:59.820Z",
+ "fetchedAt": "2027-01-02T13:37:24.561Z",
  "items": [
   {
    "id": "zdf-stream-livestream-live-biathlon-ski-alpin-langlauf-2-januar-2027-100",
@@ -13,19 +13,6 @@
    "umbrella": false,
    "start": "2027-01-02T08:50:00.000Z",
    "url": "https://www.zdf.de/video/livestreams/wintersport-biathlon-ski-alpin-skispringen-liveticker-ergebnisse-zeitplan-livestream-100/livestream-live-biathlon-ski-alpin-langlauf-2-januar-2027-100"
-  },
-  {
-   "id": "zdf-stream-livestream-live-ski-alpin-riesenslalom-maenner-1-lauf-kranjska-gora-2-januar-2027-100",
-   "provider": "ZDF",
-   "channel": "ZDF",
-   "title": "Männer-Riesenslalom in Kranjska Gora am 2. Januar, 1 Lauf",
-   "sport": "ski-alpin",
-   "sports": [
-    "ski-alpin"
-   ],
-   "umbrella": false,
-   "start": "2027-01-02T09:00:00.000Z",
-   "url": "https://www.zdf.de/video/livestreams/wintersport-biathlon-ski-alpin-skispringen-liveticker-ergebnisse-zeitplan-livestream-100/livestream-live-ski-alpin-riesenslalom-maenner-1-lauf-kranjska-gora-2-januar-2027-100"
   },
   {
    "id": "zdf-stream-livestream-live-langlauf-massenstart-frauen-2-januar-2027-100",
@@ -275,19 +262,6 @@
    "url": "https://www.zdf.de/video/livestreams/wintersport-biathlon-ski-alpin-skispringen-liveticker-ergebnisse-zeitplan-livestream-100/livestream-live-skeleton-koenigssee-mixed-team-100"
   },
   {
-   "id": "zdf-stream-livestream-live-skispringen-frauen-16-dezember-2027-100",
-   "provider": "ZDF",
-   "channel": "ZDF",
-   "title": "Skispringen Frauen am 16. Januar",
-   "sport": "skispringen",
-   "sports": [
-    "skispringen"
-   ],
-   "umbrella": false,
-   "start": "2027-01-16T07:30:00.000Z",
-   "url": "https://www.zdf.de/video/livestreams/wintersport-biathlon-ski-alpin-skispringen-liveticker-ergebnisse-zeitplan-livestream-100/livestream-live-skispringen-frauen-16-dezember-2027-100"
-  },
-  {
    "id": "zdf-stream-livestream-wintersport-16-januar-2026-biathlon-ski-alpin-bob-rodeln-skicross-shortrack-100",
    "provider": "ZDF",
    "channel": "ZDF",
@@ -299,6 +273,45 @@
    "umbrella": false,
    "start": "2027-01-16T08:45:00.000Z",
    "url": "https://www.zdf.de/video/livestreams/wintersport-biathlon-ski-alpin-skispringen-liveticker-ergebnisse-zeitplan-livestream-100/livestream-wintersport-16-januar-2026-biathlon-ski-alpin-bob-rodeln-skicross-shortrack-100"
+  },
+  {
+   "id": "zdf-stream-ski-alpin-riesenslalom-maenner-kranjska-gora-highlights-02-01-2027-100",
+   "provider": "ZDF",
+   "channel": "ZDF",
+   "title": "Showdown im Riesenslalom mit Anton Grammel",
+   "sport": "ski-alpin",
+   "sports": [
+    "ski-alpin"
+   ],
+   "umbrella": false,
+   "start": "2027-01-02T13:19:00.000Z",
+   "url": "https://www.zdf.de/video/livestreams/wintersport-biathlon-ski-alpin-skispringen-liveticker-ergebnisse-zeitplan-livestream-100/ski-alpin-riesenslalom-maenner-kranjska-gora-highlights-02-01-2027-100"
+  },
+  {
+   "id": "zdf-stream-relive-biathlon-staffel-maenner-pokljuka-02-01-2027-100",
+   "provider": "ZDF",
+   "channel": "ZDF",
+   "title": "Biathlon-Staffel der Männer aus Pokljuka",
+   "sport": "biathlon",
+   "sports": [
+    "biathlon"
+   ],
+   "umbrella": false,
+   "start": "2027-01-02T09:52:00.000Z",
+   "url": "https://www.zdf.de/video/livestreams/wintersport-biathlon-ski-alpin-skispringen-liveticker-ergebnisse-zeitplan-livestream-100/relive-biathlon-staffel-maenner-pokljuka-02-01-2027-100"
+  },
+  {
+   "id": "zdf-stream-biathlon-staffel-maenner-pokljuka-highlights-02-01-2027-100",
+   "provider": "ZDF",
+   "channel": "ZDF",
+   "title": "Biathlon-Staffel Vierte, Tschechien mit Coup",
+   "sport": "biathlon",
+   "sports": [
+    "biathlon"
+   ],
+   "umbrella": false,
+   "start": "2027-01-02T12:32:00.000Z",
+   "url": "https://www.zdf.de/video/livestreams/wintersport-biathlon-ski-alpin-skispringen-liveticker-ergebnisse-zeitplan-livestream-100/biathlon-staffel-maenner-pokljuka-highlights-02-01-2027-100"
   },
   {
    "id": "zdf-stream-tour-de-ski-langlauf-auftakt-sprints-highlights-100",
@@ -325,6 +338,19 @@
    "url": "https://www.zdf.de/video/livestreams/wintersport-biathlon-ski-alpin-skispringen-liveticker-ergebnisse-zeitplan-livestream-100/vierschanzentournee-neujahrsspringen-highlights-100"
   },
   {
+   "id": "zdf-stream-livestream-live-skispringen-frauen-16-dezember-2027-100",
+   "provider": "ZDF",
+   "channel": "ZDF",
+   "title": "Tour de Ski: 20-km-Massenstart der Frauen am 2. Januar",
+   "sport": "langlauf",
+   "sports": [
+    "langlauf"
+   ],
+   "umbrella": false,
+   "start": "2027-01-02T09:20:00.000Z",
+   "url": "https://www.zdf.de/video/livestreams/wintersport-biathlon-ski-alpin-skispringen-liveticker-ergebnisse-zeitplan-livestream-100/livestream-live-skispringen-frauen-16-dezember-2027-100"
+  },
+  {
    "id": "zdf-stream-biathlon-schalke-highlights-102",
    "provider": "ZDF",
    "channel": "ZDF",
@@ -349,6 +375,19 @@
    "umbrella": false,
    "start": "2026-12-31T18:16:00.000Z",
    "url": "https://www.zdf.de/video/livestreams/wintersport-biathlon-ski-alpin-skispringen-liveticker-ergebnisse-zeitplan-livestream-100/vierschanzentournee-scharfenberg-garmisch-podest-highlights-100"
+  },
+  {
+   "id": "zdf-stream-livestream-live-ski-alpin-riesenslalom-maenner-1-lauf-kranjska-gora-2-januar-2027-100",
+   "provider": "ZDF",
+   "channel": "ZDF",
+   "title": "Männer-Riesenslalom in Kranjska Gora vom 2. Januar, 1. Lauf",
+   "sport": "ski-alpin",
+   "sports": [
+    "ski-alpin"
+   ],
+   "umbrella": false,
+   "start": "2027-01-02T09:00:00.000Z",
+   "url": "https://www.zdf.de/video/livestreams/wintersport-biathlon-ski-alpin-skispringen-liveticker-ergebnisse-zeitplan-livestream-100/livestream-live-ski-alpin-riesenslalom-maenner-1-lauf-kranjska-gora-2-januar-2027-100"
   },
   {
    "id": "zdf-stream-skispringerinnen-vierschanzentournee-vor-zweitem-springen-100",
@@ -471,43 +510,6 @@
    "umbrella": false,
    "start": "2026-12-28T17:13:00.000Z",
    "url": "https://www.zdf.de/video/livestreams/wintersport-biathlon-ski-alpin-skispringen-liveticker-ergebnisse-zeitplan-livestream-100/skispringen-frauen-vierschanzentournee-highlights-oberstdorf-28-12-2026-100"
-  },
-  {
-   "id": "zdf-stream-skispringen-russen-rueckkehr-neutrale-athleten-100",
-   "provider": "ZDF",
-   "channel": "ZDF",
-   "title": "Russen zurück bei der Vierschanzentournee",
-   "sport": "skispringen",
-   "sports": [
-    "skispringen"
-   ],
-   "umbrella": false,
-   "start": "2026-12-28T17:05:00.000Z",
-   "url": "https://www.zdf.de/video/livestreams/wintersport-biathlon-ski-alpin-skispringen-liveticker-ergebnisse-zeitplan-livestream-100/skispringen-russen-rueckkehr-neutrale-athleten-100"
-  },
-  {
-   "id": "zdf-stream-entwicklung-skispringen-frauen-28-12-2026-100",
-   "provider": "ZDF",
-   "channel": "ZDF",
-   "title": "Von Sprüngen im Rock zur Vierschanzentournee",
-   "sport": "skispringen",
-   "sports": [
-    "skispringen"
-   ],
-   "umbrella": false,
-   "start": "2026-12-28T14:10:00.000Z",
-   "url": "https://www.zdf.de/video/livestreams/wintersport-biathlon-ski-alpin-skispringen-liveticker-ergebnisse-zeitplan-livestream-100/entwicklung-skispringen-frauen-28-12-2026-100"
-  },
-  {
-   "id": "zdf-stream-ski-alpin-abfahrt-maenner-highlights-bormio-28-12-2026-100",
-   "provider": "ZDF",
-   "channel": "ZDF",
-   "title": "Bormio: Odermatt rockt die Stelvio, Jocher gut",
-   "sport": null,
-   "sports": [],
-   "umbrella": false,
-   "start": "2026-12-28T13:19:00.000Z",
-   "url": "https://www.zdf.de/video/livestreams/wintersport-biathlon-ski-alpin-skispringen-liveticker-ergebnisse-zeitplan-livestream-100/ski-alpin-abfahrt-maenner-highlights-bormio-28-12-2026-100"
   }
  ]
 }
